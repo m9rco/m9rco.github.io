@@ -1,22 +1,22 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R35",
-  "latest_verified_build": "d4e5d308",
+  "latest_verified_milestone": "R39",
+  "latest_verified_build": "f56386e3",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R35",
-    "build": "d4e5d308",
-    "url": "/shots/r35-compare.jpg",
-    "width": 1920,
-    "height": 944,
-    "alt": "R35 版本演进对照拼图",
-    "caption": "《把星火带回家》R35 最新双端实拍 · USB 小米实测（d4e5d308）",
-    "summary": "首关《把星火带回家》现已演进到 R35（d4e5d308）：",
-    "evidence_url": "/src/project/week/evidence/2026-12-08-2235-map1-r35-d4e5d308-core-polish-ui-hierarchy-move-pad-gold-shield-public"
+    "milestone": "R39",
+    "build": "f56386e3",
+    "url": "/shots/r36b-compare.jpg",
+    "width": 1602,
+    "height": 868,
+    "alt": "R36b 版本演进对照拼图",
+    "caption": "《把星火带回家》R39 最新双端实拍 · USB 小米实测（f56386e3）",
+    "summary": "首关《把星火带回家》现已演进到 R39（f56386e3）：主图「地图名称001」官方能力对齐与界面去冗余升级摘要（2026-12-09）",
+    "evidence_url": "/src/project/week/evidence/2026-12-08-2342-map1-r36b-17d97e4a-native-def-wheel-slim-lobby-public"
   },
   "counts": {
     "screenshots_and_sheets": 42,
