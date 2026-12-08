@@ -7,12 +7,103 @@
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "counts": {
-    "screenshots_and_sheets": 13,
-    "videos": 6,
-    "screenshots_total_kb": 4162.2,
-    "videos_total_mb": 8.43
+    "screenshots_and_sheets": 20,
+    "videos": 8,
+    "screenshots_total_kb": 6134.8,
+    "videos_total_mb": 12.66
   },
   "screenshots": [
+    {
+      "id": "r28b-world-details",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "comparison-sheet",
+      "title": "R27b → R28b 全图场景细节与世界观自洽精修对照",
+      "caption": "2026-12-08 USB 小米同机位实拍：移除跳板与穿帮灯柱，补崖顶山泉、暖木断桥、绿猪瞭望哨塔和阵营围栏。",
+      "url": "/shots/r28b-world-details.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1600,
+      "height": 1440,
+      "size_kb": 597.4
+    },
+    {
+      "id": "r28b-idle-zero-flicker",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "sequence-sheet",
+      "title": "R28b 无跳板草地指挥位 16 帧零闪烁对照",
+      "caption": "连续 16 帧原片证实主角与伙伴在无跳板草地上姿态稳定，待机零翻转零闪烁。",
+      "url": "/shots/r28b-idle-zero-flicker.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1840,
+      "height": 1240,
+      "size_kb": 558.6
+    },
+    {
+      "id": "r28b-room1-win",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "win-panel",
+      "title": "R28b 1 号房低平一发三星 460 分与合作热切入口",
+      "caption": "前门 TNT 弱点触发连锁破坏与三星结算，结算卡提供「再来一次」及「挑战 2 号房」。",
+      "url": "/shots/r28b-room1-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 79.3
+    },
+    {
+      "id": "r28b-room2-tnt-blast",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "sequence-sheet",
+      "title": "R28b 2 号房屋顶 TNT 五连破与满槽返弹",
+      "caption": "一键热切进 2 号房，高抛引爆屋顶 TNT 触发五连破与满破坏槽返弹。",
+      "url": "/shots/r28b-room2-tnt-blast.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 2400,
+      "height": 720,
+      "size_kb": 458.5
+    },
+    {
+      "id": "r28b-ghost-ready",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "screenshot",
+      "title": "R28b 持久幽灵弹道就位",
+      "caption": "紧凑动作流驱动的上一发幽灵弹道稳定显示，辅助对照本发落点。",
+      "url": "/shots/r28b-ghost-ready.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-0938-map1-r27b-7cd9c769-ab2-prod-modules-ground-commander-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 99.7
+    },
+    {
+      "id": "r28b-lr-lose",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "lose-panel",
+      "title": "R28b 三发落溪失败面板",
+      "caption": "刻意耗光三发后显示「三发都没碰到塔」的失败结算与「再来一次」。",
+      "url": "/shots/r28b-lr-lose.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 76.8
+    },
+    {
+      "id": "r28b-lr-restart",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "kind": "restart-screenshot",
+      "title": "R28b 胜后觉醒皇冠重开复位",
+      "caption": "点击「再来一次」后塔块、弹药、破坏槽与觉醒外观均回到开局状态。",
+      "url": "/shots/r28b-lr-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 102.3
+    },
     {
       "id": "r26c-room1-aim",
       "milestone": "R26c",
@@ -184,6 +275,34 @@
     }
   ],
   "videos": [
+    {
+      "id": "r28b-multiroom-play",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "title": "R28b · 1 号房三星 → 热切 2 号房屋顶 TNT 五连破返弹",
+      "caption": "2026-12-08 USB 小米实录：低平一发三星 460 分，胜后一键热切 2 号房，高抛引爆屋顶 TNT 五连破并满槽返弹。",
+      "url": "/videos/r28b-multiroom-play.mp4",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 55.0,
+      "size_kb": 2252.3,
+      "size_mb": 2.2
+    },
+    {
+      "id": "r28b-lose-win-restart",
+      "milestone": "R28b",
+      "build": "7cd9c769",
+      "title": "R28b · 三发落溪失败 → 败后/胜后双面板重开闭环",
+      "caption": "同版真机连贯验证：三发落水失败卡、败后重开、首发返蛋三星 740 分与胜后觉醒皇冠重开。",
+      "url": "/videos/r28b-lose-win-restart.mp4",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1030-map1-r28b-7cd9c769-world-details-immersion-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 62.6,
+      "size_kb": 2074.3,
+      "size_mb": 2.03
+    },
     {
       "id": "r26c-multiroom-play",
       "milestone": "R26c",
