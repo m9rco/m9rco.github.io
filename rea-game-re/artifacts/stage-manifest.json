@@ -3,8 +3,8 @@
   "map_name": "地图名称001",
   "latest_verified_milestone": "R31",
   "latest_verified_build": "f123bbcc",
-  "aim_verified_milestone": "R30",
-  "aim_verified_build": "ce795c11",
+  "aim_verified_milestone": "R31",
+  "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
@@ -19,10 +19,10 @@
     "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public"
   },
   "counts": {
-    "screenshots_and_sheets": 33,
-    "videos": 13,
-    "screenshots_total_kb": 11321.8,
-    "videos_total_mb": 22.95
+    "screenshots_and_sheets": 35,
+    "videos": 14,
+    "screenshots_total_kb": 12367.7,
+    "videos_total_mb": 26.72
   },
   "screenshots": [
     {
@@ -52,6 +52,32 @@
       "size_kb": 491.1
     },
     {
+      "id": "r31-aim-matrix",
+      "milestone": "R31",
+      "build": "f123bbcc",
+      "kind": "comparison-sheet",
+      "title": "R31 同版真机四向瞄准矩阵",
+      "caption": "R31 同版手势角度、力度与可逆回窝对照。",
+      "url": "/shots/r31-aim-matrix.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
+      "width": 1762,
+      "height": 936,
+      "size_kb": 416.2
+    },
+    {
+      "id": "r31-aim-logs-live",
+      "milestone": "R31",
+      "build": "f123bbcc",
+      "kind": "sequence-sheet",
+      "title": "R31 硬件触摸机内日志逐屏实拍",
+      "caption": "R31 机内日志零错零警与真实手势读数。",
+      "url": "/shots/r31-aim-logs-live.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
+      "width": 1600,
+      "height": 2044,
+      "size_kb": 388.7
+    },
+    {
       "id": "r31-gauntlet-lr",
       "milestone": "R31",
       "build": "f123bbcc",
@@ -60,9 +86,9 @@
       "caption": "同一真机版本连贯展现 1/2/3 号房切换、房间 1/3 失败卡与败后重开 1 发 640 分三星。",
       "url": "/shots/r31-gauntlet-lr.jpg",
       "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
-      "width": 1920,
-      "height": 720,
-      "size_kb": 395.3
+      "width": 1762,
+      "height": 1371,
+      "size_kb": 638.0
     },
     {
       "id": "r31-room3-aim",
@@ -75,7 +101,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
       "width": 1600,
       "height": 720,
-      "size_kb": 104.6
+      "size_kb": 102.7
     },
     {
       "id": "r31-win-card",
@@ -88,7 +114,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
       "width": 1600,
       "height": 720,
-      "size_kb": 79.9
+      "size_kb": 80.1
     },
     {
       "id": "r31-idle-zero-flicker",
@@ -466,9 +492,23 @@
       "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 66.2,
-      "size_kb": 2150.1,
-      "size_mb": 2.1
+      "duration_s": 111.4,
+      "size_kb": 4463.1,
+      "size_mb": 4.36
+    },
+    {
+      "id": "r31-aim-matrix",
+      "milestone": "R31",
+      "build": "f123bbcc",
+      "title": "R31 · 同版软拐点真机硬件触摸瞄准与可逆取消",
+      "caption": "USB 小米同版四向瞄准实录（f123bbcc）：验证回窝取消、浅短落谷、回缩减力与陡长高抛。",
+      "url": "/videos/r31-aim-matrix.mp4",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 37.9,
+      "size_kb": 1508.1,
+      "size_mb": 1.47
     },
     {
       "id": "r31-lose-win-restart",
@@ -480,9 +520,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 62.6,
-      "size_kb": 2055.3,
-      "size_mb": 2.01
+      "duration_s": 62.5,
+      "size_kb": 2092.3,
+      "size_mb": 2.04
     },
     {
       "id": "r30-multiroom-play",
