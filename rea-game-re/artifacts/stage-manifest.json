@@ -1,30 +1,95 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R31",
-  "latest_verified_build": "f123bbcc",
+  "latest_verified_milestone": "R32b",
+  "latest_verified_build": "63d525f8",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R31",
-    "build": "f123bbcc",
-    "url": "/shots/r31-compare-clumsy-actions.jpg",
-    "width": 1920,
-    "height": 880,
-    "alt": "R30 → R31 多人协作拉巨弓、6 段笨拙吃力动作与 1 发 640 分三星对照",
-    "caption": "《把星火带回家》R31 最新双端实拍 · USB 小米实测（f123bbcc）",
-    "summary": "首关《把星火带回家》现已演进到 R31（f123bbcc）：2–4 名玩家进入左岸营地后按顺序站上金色指挥石操作弹弓，其余队友在营地排队待命（非当前射手无法误抢拉弓，屏幕会给出清晰提示）；每发重装自动轮转交棒，附带换棒欢呼小跳与防挂机 18 秒超时自动交棒、断线即时交棒保护。",
-    "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public"
+    "milestone": "R32b",
+    "build": "63d525f8",
+    "url": "/shots/r32b-versus-flow.jpg",
+    "width": 1848,
+    "height": 1479,
+    "alt": "R32b 1v1 / 2v2 攻防模式自由堆叠与总分结算 6 格实拍",
+    "caption": "《把星火带回家》R32b 最新双端实拍 · USB 小米实测（63d525f8）",
+    "summary": "首关《把星火带回家》现已演进到 R32b（63d525f8）：首屏左上蓝天空域新增「对抗模式 / 退出对抗」按钮，随时在对抗赛与合作闯关之间切换，互不干扰。",
+    "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public"
   },
   "counts": {
-    "screenshots_and_sheets": 35,
-    "videos": 14,
-    "screenshots_total_kb": 12367.7,
-    "videos_total_mb": 26.72
+    "screenshots_and_sheets": 40,
+    "videos": 13,
+    "screenshots_total_kb": 13409.7,
+    "videos_total_mb": 24.75
   },
   "screenshots": [
+    {
+      "id": "r32b-versus-flow",
+      "milestone": "R32b",
+      "build": "63d525f8",
+      "kind": "comparison-sheet",
+      "title": "R32b 1v1 / 2v2 攻防模式自由堆叠与总分结算 6 格实拍",
+      "caption": "2026-12-08 USB 小米真机：双排材质栏自由叠出 7 块 3 层堡垒（含双层冰墙），两发破堡弹出 525 比 15 总分卡并一键回合作复原。",
+      "url": "/shots/r32b-versus-flow.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public",
+      "width": 1848,
+      "height": 1479,
+      "size_kb": 697.8
+    },
+    {
+      "id": "r32b-versus-result",
+      "milestone": "R32b",
+      "build": "63d525f8",
+      "kind": "versus-panel",
+      "title": "R32b 攻防对抗总分结算卡（525 比 15）",
+      "caption": "官方 EUI 结算卡按进攻破坏与防守存活合计总分判定攻防两局胜负。",
+      "url": "/shots/r32b-versus-result.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 83.9
+    },
+    {
+      "id": "r32b-coop-win",
+      "milestone": "R32b",
+      "build": "63d525f8",
+      "kind": "win-panel",
+      "title": "R32b 合作场一发引爆前门炸药三星 580 分",
+      "caption": "回到合作闯关后一发返弹三星，损坏槽与余弹在结算卡上可核对。",
+      "url": "/shots/r32b-coop-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 81.6
+    },
+    {
+      "id": "r32b-coop-lose",
+      "milestone": "R32b",
+      "build": "63d525f8",
+      "kind": "lose-panel",
+      "title": "R32b 合作场三发落谷弹尽失败卡",
+      "caption": "三发短拉落谷后弹出 0 星失败结算与居中再来一次按钮。",
+      "url": "/shots/r32b-coop-lose.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 75.0
+    },
+    {
+      "id": "r32b-back-coop",
+      "milestone": "R32b",
+      "build": "63d525f8",
+      "kind": "restart-screenshot",
+      "title": "R32b 对抗结算后一键回合作闯关复原",
+      "caption": "点击结算卡返回合作模式后整塔、弹药与前门 TNT 均回到开局状态。",
+      "url": "/shots/r32b-back-coop.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 103.7
+    },
     {
       "id": "r31-compare-clumsy-actions",
       "milestone": "R31",
@@ -483,6 +548,21 @@
   ],
   "videos": [
     {
+      "id": "r32b-versus-free-stack",
+      "milestone": "R32b",
+      "build": "63d525f8",
+      "title": "R32b · 1v1 / 2v2 攻防自由堆叠、破堡与总分结算实录",
+      "caption": "USB 小米同版实录（63d525f8）：真实触控自由叠出 7 块 3 层堡垒、两发破堡弹出 525 比 15 总分卡并一键复原合作模式。",
+      "url": "/videos/r32b-versus-free-stack.mp4",
+      "poster_url": "/shots/r32b-versus-flow.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-2020-map1-r32b-63d525f8-versus-1v1-2v2-free-stack-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 73.3,
+      "size_kb": 2306.5,
+      "size_mb": 2.25
+    },
+    {
       "id": "r31-multiroom-play",
       "milestone": "R31",
       "build": "f123bbcc",
@@ -513,21 +593,6 @@
       "size_mb": 1.47
     },
     {
-      "id": "r31-lose-win-restart",
-      "milestone": "R31",
-      "build": "f123bbcc",
-      "title": "R31 · 三发失败 → 败后重开 → 1 发返蛋三星与觉醒重开",
-      "caption": "USB 小米同版全链路实录（f123bbcc）：展示落谷动作、失败与胜利双面板重开。",
-      "url": "/videos/r31-lose-win-restart.mp4",
-      "poster_url": "/shots/r31-gauntlet-lr.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
-      "width": 1280,
-      "height": 576,
-      "duration_s": 62.5,
-      "size_kb": 2092.3,
-      "size_mb": 2.04
-    },
-    {
       "id": "r30-multiroom-play",
       "milestone": "R30",
       "build": "ce795c11",
@@ -556,21 +621,6 @@
       "duration_s": 53.0,
       "size_kb": 1789.3,
       "size_mb": 1.75
-    },
-    {
-      "id": "r29b-multiroom-play",
-      "milestone": "R29b",
-      "build": "16217289",
-      "title": "R29b · 多房连破、角色反馈与三星通关实录",
-      "caption": "USB 小米同版实录（16217289）：主图 「地图名称001」 已完成 R29b 角色反馈与细节精修，经电脑 44 项双门禁与手机两场同版实拍零错误零警告闭环。全部玩法物理、四大核心模块与玩家触摸输入链保持保真。",
-      "url": "/videos/r29b-multiroom-play.mp4",
-      "poster_url": "/shots/r29b-compare-side-player.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-08-1128-map1-r29b-16217289-side-player-action-feedback-public",
-      "width": 1280,
-      "height": 576,
-      "duration_s": 56.9,
-      "size_kb": 2232.6,
-      "size_mb": 2.18
     },
     {
       "id": "r28b-multiroom-play",
