@@ -20,9 +20,9 @@
   },
   "counts": {
     "screenshots_and_sheets": 74,
-    "videos": 21,
+    "videos": 22,
     "screenshots_total_kb": 28278.2,
-    "videos_total_mb": 36.48
+    "videos_total_mb": 39.1
   },
   "screenshots": [
     {
@@ -989,6 +989,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r50-lose-win-restart",
+      "milestone": "R50",
+      "build": "94d12976",
+      "title": "R50 · 三发失败 → 败后重开 → 1 发返蛋三星与觉醒重开",
+      "caption": "USB 小米同版全链路实录（94d12976）：展示落谷动作、失败与胜利双面板重开。",
+      "url": "/videos/r50-lose-win-restart.mp4",
+      "poster_url": "",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 45.9,
+      "size_kb": 2681.1,
+      "size_mb": 2.62
+    },
     {
       "id": "r49-live-keyframes",
       "milestone": "R49b",
