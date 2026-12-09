@@ -1,6 +1,6 @@
 {
-  "schema_version": 7,
-  "generated_at": "2026-12-09 21:33 BJT",
+  "schema_version": 8,
+  "generated_at": "2026-12-09 23:15 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
@@ -473,6 +473,74 @@
       "eggy_name": "16_theme_mureka95_slingshot_gada_eggy_60s.mp3",
       "eggy_duration_s": 59.0,
       "eggy_size_kb": 807.5
+    },
+    {
+      "id": "17_mureka95_cyber_trap_arena",
+      "title": "17 · 赛博重炮街头 Trap 战歌【Mureka-9.5 炸场酷炫 · 推荐】",
+      "badge": "Mureka-9.5 · 140 BPM 街头重炮",
+      "recommended": true,
+      "description": "彻底告别可爱风！Mureka-Music-v9.5 打造 140 BPM 硬核赛博街头 Trap：泰科重鼓配低吼史诗号角，0:12 起爆深沉 808 重低音滑奏与清脆 Trap 军鼓，兼具街头拽酷与大场镇场气势。",
+      "prompt": "Badass hard-hitting cyberpunk sports arena trap instrumental, 140 BPM, thunderous deep 808 sub-bass glides, menacing epic low brass horn hits, razor-sharp trap hi-hats and punchy snare cracks, aggressive swaggering synth hook right from beat one, esports championship walkout hype, zero cute or pastel sounds, massive clean modern studio master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/17_bgm_mureka95_cyber_trap_arena_full.mp3",
+      "full_name": "17_bgm_mureka95_cyber_trap_arena_full.mp3",
+      "full_duration_s": 176.4,
+      "full_size_kb": 2757.2,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/17_bgm_mureka95_cyber_trap_arena_eggy_60s.mp3",
+      "eggy_name": "17_bgm_mureka95_cyber_trap_arena_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "18_mureka95_electro_rock_anthem",
+      "title": "18 · 燃爆电音摇滚竞技场【Mureka-9.5 炸场酷炫 · 推荐】",
+      "badge": "Mureka-9.5 · 132 BPM 电竞神曲",
+      "recommended": true,
+      "description": "Mureka-Music-v9.5 生成 132 BPM 电竞总决赛级别电音摇滚战歌：暴烈失真电吉他 Riff 咬死体育馆踩鼓节拍，0:20 全力爆发摇滚电音混合副歌，适合红蓝对撞与炸塔高潮！",
+      "prompt": "Explosive stadium electro-rock esports championship anthem instrumental, 132 BPM, crunching distorted power electric guitar riff locked with thunderous arena stomp drums, soaring dark analog synth lead, cinematic epic string tension into massive jaw-dropping rock-EDM drop, unstoppable cool heroic energy, not cute, huge punchy studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/18_bgm_mureka95_electro_rock_anthem_full.mp3",
+      "full_name": "18_bgm_mureka95_electro_rock_anthem_full.mp3",
+      "full_duration_s": 166.6,
+      "full_size_kb": 2604.1,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/18_bgm_mureka95_electro_rock_anthem_eggy_60s.mp3",
+      "eggy_name": "18_bgm_mureka95_electro_rock_anthem_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "19_mureka95_drift_phonk_club",
+      "title": "19 · 暗黑潮流 Drift Phonk 贝斯浩室【Mureka-9.5 炸场酷炫】",
+      "badge": "Mureka-9.5 · 128 BPM 暗黑潮酷",
+      "recommended": false,
+      "description": "Mureka-Music-v9.5 生成 128 BPM 地下潮流 Drift Phonk × Bass House：失真潮流 Sub-Bass 脉冲搭配金属牛铃主音与干脆夜店拍手律动，戴墨镜出战拉满酷炫拽感。",
+      "prompt": "Ultra cool stylish bass-house and dark drift phonk club banger instrumental, 128 BPM, slick driving distorted sub-bassline groove, iconic dark metallic cowbell synth riff, crisp snapping underground house drums, badass cinematic swagger and adrenaline rush, no childish or kawaii melodies, sleek festival mainstage master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/19_bgm_mureka95_drift_phonk_club_full.mp3",
+      "full_name": "19_bgm_mureka95_drift_phonk_club_full.mp3",
+      "full_duration_s": 168.6,
+      "full_size_kb": 2635.6,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/19_bgm_mureka95_drift_phonk_club_eggy_60s.mp3",
+      "eggy_name": "19_bgm_mureka95_drift_phonk_club_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "20_mureka95_dnb_hyper_nexus",
+      "title": "20 · 极速未来 Drum & Bass 炸场【Mureka-9.5 炸场酷炫】",
+      "badge": "Mureka-9.5 · 172 BPM 极速神经",
+      "recommended": false,
+      "description": "Mureka-Music-v9.5 生成 172 BPM 高速 Neuro-DnB 科幻战场原声：低沉战号铺陈后于 0:14 全面引爆闪电碎拍军鼓与滚雷 Reese 贝斯，星火魔鬼蛋一发穿塔极速炸裂感拉满！",
+      "prompt": "Showstopping high-velocity futuristic neuro-dancefloor Drum and Bass BGM, 172 BPM, blistering tight crisp DnB breakbeat drums, massive roaring warm Reese sub-bass, sweeping dark sci-fi synth arpeggios and explosive multi-layer drop, intense cinematic climax excitement, non-cute badass action soundtrack, pristine wide stereo mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/20_bgm_mureka95_dnb_hyper_nexus_full.mp3",
+      "full_name": "20_bgm_mureka95_dnb_hyper_nexus_full.mp3",
+      "full_duration_s": 178.2,
+      "full_size_kb": 2785.3,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/20_bgm_mureka95_dnb_hyper_nexus_eggy_60s.mp3",
+      "eggy_name": "20_bgm_mureka95_dnb_hyper_nexus_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
     }
   ],
   "copy": {
@@ -578,13 +646,13 @@
       },
       {
         "label": "自定义音频上传限制",
-        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v7 全部 16 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v8 全部 20 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
       }
     ]
   },
   "totals": {
     "images_count": 19,
-    "audio_tracks": 16,
-    "dir_total_mb": 54.87
+    "audio_tracks": 20,
+    "dir_total_mb": 68.4
   }
 }
