@@ -1,87 +1,87 @@
 {
-  "schema_version": 2,
-  "generated_at": "2026-12-09 14:02 BJT",
+  "schema_version": 3,
+  "generated_at": "2026-12-09 14:20 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
       "id": "01_guichu_meme",
       "title": "扯蛋大弹弓！（纯正蛋仔3D画风）",
-      "description": "1:1 主封面第1格首选 · 黄蛋呆毛与紫黑尖角墨镜魔鬼蛋双双上膛 + 对岸TNT冰块绿猪要塞",
+      "description": "1:1 主封面第1格首选 · 黄蛋呆毛与尖角墨镜魔鬼蛋双双上膛 + 黄金流星蛋冲向符文绿猪要塞",
       "recommended": true,
       "width": 1024,
       "height": 1024,
-      "size_kb": 237.8,
+      "size_kb": 240.5,
       "url": "/publish-kit/images/covers_square_1x1/01_cover_1x1_guichu_meme_viral_1024x1024.jpg",
       "clean_url": "/publish-kit/images/covers_square_1x1/01_cover_1x1_guichu_meme_clean_1024x1024.jpg",
-      "clean_size_kb": 204.3,
+      "clean_size_kb": 203.2,
       "short_label": "① 鬼畜爆款"
     },
     {
       "category": "covers_square_1x1",
       "id": "02_slingshot_cosmos",
-      "title": "别拉啦 要飞啦!（蛋仔绳索颜艺）",
-      "description": "1:1 主封面第1格 · 奶白Y字弹弓扯脸包子脸黄蛋仔 × 坏笑魔鬼蛋 × 瀑布惊恐绿猪",
+      "title": "别拉啦 要飞啦!（实机角色全还原）",
+      "description": "1:1 主封面第1格 · 奶白Y字弹弓拉扯Q弹黄蛋 × 头盔蛋 & 海盗X眼蛋起哄 × 瀑布崖顶惊恐绿猪",
       "recommended": false,
       "width": 1024,
       "height": 1024,
-      "size_kb": 251.0,
+      "size_kb": 240.1,
       "url": "/publish-kit/images/covers_square_1x1/02_cover_1x1_slingshot_viral_1024x1024.jpg",
       "clean_url": "/publish-kit/images/covers_square_1x1/02_cover_1x1_slingshot_clean_1024x1024.jpg",
-      "clean_size_kb": 218.2,
+      "clean_size_kb": 198.3,
       "short_label": "② 扯脸飞天"
     },
     {
       "category": "covers_square_1x1",
       "id": "03_red_vs_blue_fright",
-      "title": "惊魂夜 红蓝攻防（双蛋对阵图）",
-      "description": "1:1 主封面第1格 · 墨镜魔鬼蛋与红头巾黄蛋拉弓强攻 VS 安全帽蓝蛋举冰护猪",
+      "title": "惊魂夜 红蓝攻防（觉醒魔鬼蛋版）",
+      "description": "1:1 主封面第1格 · 星徽觉醒魔鬼蛋轰出呆萌豆豆眼黄蛋 VS 蓝帽蛋举箱冰盾护抖猪",
       "recommended": false,
       "width": 1024,
       "height": 1024,
-      "size_kb": 269.1,
+      "size_kb": 237.0,
       "url": "/publish-kit/images/covers_square_1x1/03_cover_1x1_red_vs_blue_viral_1024x1024.jpg",
       "clean_url": "/publish-kit/images/covers_square_1x1/03_cover_1x1_red_vs_blue_clean_1024x1024.jpg",
-      "clean_size_kb": 243.6,
+      "clean_size_kb": 201.9,
       "short_label": "③ 红蓝攻防"
     },
     {
       "category": "banners_landscape_16x9",
       "id": "01_boom_splash",
       "title": "一蛋清屏！绿猪飞天",
-      "description": "16:9 详情页第2格推荐 · 蛋仔版愤怒的小鸟 · 撞碎木箱冰块与TNT瞬间（含无字底图）",
+      "description": "16:9 详情页第2格推荐 · 黄蛋物理破防撞碎木箱符文石冰块 · 三只眩晕绿猪齐飞（含无字底图）",
       "recommended": true,
       "width": 1344,
       "height": 768,
-      "size_kb": 263.2,
+      "size_kb": 271.2,
       "url": "/publish-kit/images/banners_landscape_16x9/01_banner_boom_viral_1344x768.jpg",
       "clean_url": "/publish-kit/images/banners_landscape_16x9/01_banner_boom_clean_1344x768.jpg",
-      "clean_size_kb": 220.4
+      "clean_size_kb": 226.9
     },
     {
       "category": "banners_landscape_16x9",
       "id": "02_three_rooms_island",
       "title": "3大主题房 · 落日爆破工坊",
-      "description": "16:9 详情页第3格推荐 · 落日断崖双塔全景 × 黄蛋魔鬼蛋上膛 × 塔顶挑衅绿猪（含无字底图）",
+      "description": "16:9 详情页第3格推荐 · 落日断崖双塔全景 × 魔鬼蛋拉弓蓄力 × 塔顶招手绿猪（含无字底图）",
       "recommended": true,
       "width": 1344,
       "height": 768,
-      "size_kb": 225.2,
+      "size_kb": 261.8,
       "url": "/publish-kit/images/banners_landscape_16x9/02_banner_island_trio_viral_1344x768.jpg",
       "clean_url": "/publish-kit/images/banners_landscape_16x9/02_banner_island_trio_clean_1344x768.jpg",
-      "clean_size_kb": 177.8
+      "clean_size_kb": 215.5
     },
     {
       "category": "banners_landscape_16x9",
       "id": "03_modes_red_blue",
       "title": "红队拉弓破防 × 蓝队连夜筑城",
-      "description": "16:9 详情页第4格推荐 · 红蓝攻防实景对阵 · 魔鬼蛋拉弓 vs 双蛋抬木箱冰块叠堡护猪",
+      "description": "16:9 详情页第4格推荐 · 红蓝攻防实景对阵 · 魔鬼蛋轰炸 vs 双蓝帽蛋举箱举冰急救绿猪",
       "recommended": false,
       "width": 1344,
       "height": 768,
-      "size_kb": 245.7,
+      "size_kb": 262.8,
       "url": "/publish-kit/images/banners_landscape_16x9/03_banner_red_blue_duel_viral_1344x768.jpg",
       "clean_url": "/publish-kit/images/banners_landscape_16x9/03_banner_red_blue_duel_clean_1344x768.jpg",
-      "clean_size_kb": 186.0
+      "clean_size_kb": 210.1
     },
     {
       "category": "banners_landscape_16x9",
@@ -100,40 +100,40 @@
       "category": "promo_vertical_3x4",
       "id": "01_vertical_slingshot",
       "title": "竖版爆款 · 快松手 要绷不住了!",
-      "description": "3:4 小红书 / 抖音首图推荐 · 巨型大脸蛋仔被弹弓皮兜夹扁尖叫 × 魔鬼蛋坏笑补刀",
+      "description": "3:4 小红书 / 抖音首图推荐 · 呆毛黄蛋挤成包子脸被魔鬼蛋从背后暗算拉弓",
       "recommended": true,
       "width": 960,
       "height": 1280,
-      "size_kb": 227.2,
+      "size_kb": 246.5,
       "url": "/publish-kit/images/promo_vertical_3x4/01_vertical_slingshot_viral_960x1280.jpg",
       "clean_url": "/publish-kit/images/promo_vertical_3x4/01_vertical_slingshot_clean_960x1280.jpg",
-      "clean_size_kb": 184.8
+      "clean_size_kb": 203.7
     },
     {
       "category": "promo_vertical_3x4",
       "id": "02_vertical_red_vs_blue",
       "title": "竖版对抗 · 红攻 VS 蓝守",
-      "description": "3:4 竖版对比海报 · 烈焰魔鬼蛋拉弓蓄力 vs 惊魂夜蓝帽蛋仔抱箱护哭哭绿猪",
+      "description": "3:4 竖版对比海报 · 烈焰觉醒魔鬼蛋蓄力拉弓 vs 惊魂夜符文门前蓝蛋抱冰护哭哭绿猪",
       "recommended": false,
       "width": 960,
       "height": 1280,
-      "size_kb": 253.1,
+      "size_kb": 222.4,
       "url": "/publish-kit/images/promo_vertical_3x4/02_vertical_red_vs_blue_viral_960x1280.jpg",
       "clean_url": "/publish-kit/images/promo_vertical_3x4/02_vertical_red_vs_blue_clean_960x1280.jpg",
-      "clean_size_kb": 233.2
+      "clean_size_kb": 196.6
     },
     {
       "category": "promo_vertical_3x4",
       "id": "03_vertical_eggy_squad",
       "title": "竖版成团曲 · 蛋仔弹弓成团曲!",
-      "description": "3:4 蛋仔成团曲视觉联动 · 黄蛋比耶跳 × 魔鬼蛋耍酷 × 头盔蛋背木箱摔跤",
+      "description": "3:4 蛋仔成团曲视觉联动 · 蛋小黄蹦跳 × 魔鬼蛋C位 × 头盔蛋搬四木箱踉跄",
       "recommended": true,
       "width": 960,
       "height": 1280,
-      "size_kb": 235.7,
+      "size_kb": 240.3,
       "url": "/publish-kit/images/promo_vertical_3x4/03_vertical_eggy_squad_viral_960x1280.jpg",
       "clean_url": "/publish-kit/images/promo_vertical_3x4/03_vertical_eggy_squad_clean_960x1280.jpg",
-      "clean_size_kb": 189.7
+      "clean_size_kb": 195.5
     }
   ],
   "raw_images": [
@@ -141,63 +141,63 @@
       "name": "01_square_guichu_meme_clean.jpg",
       "width": 1024,
       "height": 1024,
-      "size_kb": 204.3,
+      "size_kb": 203.2,
       "url": "/publish-kit/images/raw/01_square_guichu_meme_clean.jpg"
     },
     {
       "name": "02_square_slingshot_pinch_clean.jpg",
       "width": 1024,
       "height": 1024,
-      "size_kb": 218.2,
+      "size_kb": 198.3,
       "url": "/publish-kit/images/raw/02_square_slingshot_pinch_clean.jpg"
     },
     {
       "name": "03_square_red_vs_blue_clean.jpg",
       "width": 1024,
       "height": 1024,
-      "size_kb": 243.6,
+      "size_kb": 201.9,
       "url": "/publish-kit/images/raw/03_square_red_vs_blue_clean.jpg"
     },
     {
       "name": "04_landscape_boom_clean.jpg",
       "width": 1344,
       "height": 768,
-      "size_kb": 220.4,
+      "size_kb": 226.9,
       "url": "/publish-kit/images/raw/04_landscape_boom_clean.jpg"
     },
     {
       "name": "05_landscape_sunset_island_clean.jpg",
       "width": 1344,
       "height": 768,
-      "size_kb": 177.8,
+      "size_kb": 215.5,
       "url": "/publish-kit/images/raw/05_landscape_sunset_island_clean.jpg"
     },
     {
       "name": "06_landscape_red_blue_duel_clean.jpg",
       "width": 1344,
       "height": 768,
-      "size_kb": 186.0,
+      "size_kb": 210.1,
       "url": "/publish-kit/images/raw/06_landscape_red_blue_duel_clean.jpg"
     },
     {
       "name": "07_vertical_slingshot_chaos_clean.jpg",
       "width": 960,
       "height": 1280,
-      "size_kb": 184.8,
+      "size_kb": 203.7,
       "url": "/publish-kit/images/raw/07_vertical_slingshot_chaos_clean.jpg"
     },
     {
       "name": "08_vertical_red_vs_blue_clean.jpg",
       "width": 960,
       "height": 1280,
-      "size_kb": 233.2,
+      "size_kb": 196.6,
       "url": "/publish-kit/images/raw/08_vertical_red_vs_blue_clean.jpg"
     },
     {
       "name": "09_vertical_eggy_squad_clean.jpg",
       "width": 960,
       "height": 1280,
-      "size_kb": 189.7,
+      "size_kb": 195.5,
       "url": "/publish-kit/images/raw/09_vertical_eggy_squad_clean.jpg"
     }
   ],
@@ -381,6 +381,6 @@
   "totals": {
     "images_count": 19,
     "audio_tracks": 4,
-    "dir_total_mb": 14.66
+    "dir_total_mb": 14.67
   }
 }

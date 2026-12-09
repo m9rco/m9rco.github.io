@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R44",
-  "latest_verified_build": "cb5823b7",
+  "latest_verified_milestone": "R45",
+  "latest_verified_build": "57301b6b",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R44",
-    "build": "cb5823b7",
+    "milestone": "R45",
+    "build": "57301b6b",
     "url": "/shots/r42-dossier-compare.jpg",
     "width": 1600,
     "height": 1274,
     "alt": "R41b → R42 白底气泡升暗金战术档案卡前后对照",
-    "caption": "《把星火带回家》R44 最新双端实拍 · USB 小米实测（cb5823b7）",
-    "summary": "首关《把星火带回家》现已演进到 R44（cb5823b7）：明亮清爽的晴空晨光与碧蓝溪流，前门炸药箱亮起醒目暖金描边；",
+    "caption": "《把星火带回家》R45 最新双端实拍 · USB 小米实测（57301b6b）",
+    "summary": "首关《把星火带回家》现已演进到 R45（57301b6b）：- 电脑端 13 项全量自动校验与 144 个界面节点自动化对齐巡检全部零报错通过，手机端完成最新正式版四端同步与两场全流程实拍（含 5 大改进点 2× 局部前后对照图与合作胜败双重开，累计 645 条机内日志零错误零警告）。",
     "evidence_url": "/src/project/week/evidence/2026-12-09-1248-map1-r42-15a20520-fright-night-dark-dossiers-public"
   },
   "counts": {
