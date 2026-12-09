@@ -10,21 +10,60 @@
   "hero": {
     "milestone": "R50",
     "build": "94d12976",
-    "url": "/shots/r49-water-sling-collage.jpg",
+    "url": "/shots/r50-polish-fixes-collage.jpg",
     "width": 1600,
-    "height": 532,
-    "alt": "R49b 峡谷活水、贴身弹弓与五关阶梯深度打磨六格拼图",
+    "height": 784,
+    "alt": "R49b → R50 AAA 细节打磨前后四格实机对照",
     "caption": "《把星火带回家》R50 最新双端实拍 · USB 小米实测（94d12976）",
     "summary": "首关《把星火带回家》现已演进到 R50（94d12976）：12 月 9 日 20:08 · 主图「地图名称001」R50 细节精雕与穿帮清零公开摘要",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public"
   },
   "counts": {
-    "screenshots_and_sheets": 74,
-    "videos": 22,
-    "screenshots_total_kb": 28278.2,
-    "videos_total_mb": 39.1
+    "screenshots_and_sheets": 77,
+    "videos": 23,
+    "screenshots_total_kb": 29169.6,
+    "videos_total_mb": 46.69
   },
   "screenshots": [
+    {
+      "id": "r50-water-sling-collage",
+      "milestone": "R50",
+      "build": "94d12976",
+      "kind": "sequence-sheet",
+      "title": "R50 流水缎带、圆角拉弓胶囊、滑轨铁盾与实踏五关六格总览",
+      "caption": "6 道青白瀑布流水缎带与错落微倾河纹双帧流动、圆角暗岩玻璃胶囊拉弓 11081、3–5 关全脚踏实草台前哨冰墙，以及 4/5 关河床立柱滑轨+锻铁端盖+顶冠信标巡防铁盾。",
+      "url": "/shots/r50-water-sling-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
+      "width": 1600,
+      "height": 532,
+      "size_kb": 293.0
+    },
+    {
+      "id": "r50-polish-fixes-collage",
+      "milestone": "R50",
+      "build": "94d12976",
+      "kind": "comparison-sheet",
+      "title": "R49b → R50 AAA 细节打磨前后四格实机对照",
+      "caption": "直方绿底改圆角暗岩玻璃胶囊、瀑布白珠改纤长流水缎带、阶梯横纹改错落斜波、第 4 关悬空铁盾补河床滑轨立柱与金属端盖、前哨冰墙内移踏实草台。",
+      "url": "/shots/r50-polish-fixes-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
+      "width": 1600,
+      "height": 784,
+      "size_kb": 350.7
+    },
+    {
+      "id": "r50-coop-regression-collage",
+      "milestone": "R50",
+      "build": "94d12976",
+      "kind": "sequence-sheet",
+      "title": "R50 合作胜败结算与双重开六格回归实拍拼图",
+      "caption": "春樱 1 关 1 发炸药三星 655 分 +371 金币（余额 431）、三发短拉落谷保留余额失败卡及胜败双面板重开全过，720 条机内日志零错零警。",
+      "url": "/shots/r50-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
+      "width": 1600,
+      "height": 532,
+      "size_kb": 247.7
+    },
     {
       "id": "r49-water-sling-collage",
       "milestone": "R49b",
@@ -996,7 +1035,7 @@
       "title": "R50 · 三发失败 → 败后重开 → 1 发返蛋三星与觉醒重开",
       "caption": "USB 小米同版全链路实录（94d12976）：展示落谷动作、失败与胜利双面板重开。",
       "url": "/videos/r50-lose-win-restart.mp4",
-      "poster_url": "",
+      "poster_url": "/shots/r50-coop-regression-collage.jpg",
       "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
       "width": 1280,
       "height": 576,
@@ -1005,64 +1044,19 @@
       "size_mb": 2.62
     },
     {
-      "id": "r49-live-keyframes",
-      "milestone": "R49b",
-      "build": "25bd28c5",
-      "title": "R49b · 峡谷活水、贴身弹弓与五关阶梯关键帧实录",
-      "caption": "USB 小米同版两场真机实拍关键帧集锦（25bd28c5）：瀑布活水 T0/T2 对比、双向弯叉与拉弓瞄准、第 2 关真双塔、第 4 关巡防铁盾、第 5 关猪王终局与胜败双重开，718 条日志零错零警。",
-      "url": "/videos/r49-live-keyframes.mp4",
-      "poster_url": "/shots/r49-water-sling-collage.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public",
+      "id": "r50-live-showcase",
+      "milestone": "R50",
+      "build": "94d12976",
+      "title": "R50 · 流水缎带、圆角拉弓胶囊、滑轨铁盾与五关热切真机实录",
+      "caption": "USB 小米同版连续 38.7 秒实机录屏（94d12976）：3D 盛夏主厅入场、春樱 1 关 6 道瀑布流水缎带与错落河纹、圆角暗岩玻璃胶囊拉弓与回窝取消，并连切金秋双塔、凛冬实踏冰墙、4 关红枫河床滑轨铁盾上下巡防与 5 关雷暴猪王。",
+      "url": "/videos/r50-live-showcase.mp4",
+      "poster_url": "/shots/r50-water-sling-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 48.0,
-      "size_kb": 676.7,
-      "size_mb": 0.66
-    },
-    {
-      "id": "r48-live-keyframes",
-      "milestone": "R48c",
-      "build": "048a602a",
-      "title": "R48c · 四季六境与零光污染关键帧实录",
-      "caption": "USB 小米同版两场真机实拍关键帧集锦（048a602a）：盛夏主厅、春樱/金秋/凛冬/红枫/寒松五关四季实时换装与零光污染崖壁，1 发三星 670 分、失败卡与双重开，705 条日志零错零警。",
-      "url": "/videos/r48-live-keyframes.mp4",
-      "poster_url": "/shots/r48-glare-fix-compare.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public",
-      "width": 1280,
-      "height": 576,
-      "duration_s": 41.0,
-      "size_kb": 677.1,
-      "size_mb": 0.66
-    },
-    {
-      "id": "r47-live-keyframes",
-      "milestone": "R47",
-      "build": "a009d2f7",
-      "title": "R47 · 闯关星级、猪王狂怒与四技视效关键帧实录",
-      "caption": "USB 小米同版两场真机实拍关键帧集锦（a009d2f7）：1 关首通赏金 640 分、大厅进度星标、星夜冰冠平梁与霜裂亲手连爆、猪王血条二阶段、工坊三连升级与胜败双重开，946 条日志零错零警。",
-      "url": "/videos/r47-live-keyframes.mp4",
-      "poster_url": "/shots/r47-campaign-frost-collage.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1655-map1-r47-a009d2f7-campaign-stars-boss-p2-skill-vfx-domino-public",
-      "width": 1280,
-      "height": 576,
-      "duration_s": 43.0,
-      "size_kb": 601.5,
-      "size_mb": 0.59
-    },
-    {
-      "id": "r46b-live-keyframes",
-      "milestone": "R46b",
-      "build": "566b0640",
-      "title": "R46b · 五关四技、工坊零裁切与连环爆破关键帧实录",
-      "caption": "USB 小米同版两场真机实拍关键帧集锦（566b0640）：1–5 关阶梯与平梁、2/3/4 关现场切爆裂/霜裂/陨石蛋、工坊 60 币升级零裁切、1 发三星 580 分赚 309 金币、失败卡与双重开，667 条日志零错零警。",
-      "url": "/videos/r46b-live-keyframes.mp4",
-      "poster_url": "/shots/r46-5stages-climate-compare.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public",
-      "width": 1280,
-      "height": 576,
-      "duration_s": 53.0,
-      "size_kb": 789.8,
-      "size_mb": 0.77
+      "duration_s": 38.6,
+      "size_kb": 1944.9,
+      "size_mb": 1.9
     },
     {
       "id": "r44-3d-weather-fade",
@@ -1075,9 +1069,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-1350-map1-r44-cb5823b7-3d-weather-fade-combo-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 47.9,
-      "size_kb": 2346.3,
-      "size_mb": 2.29
+      "duration_s": 42.6,
+      "size_kb": 2136.4,
+      "size_mb": 2.09
     },
     {
       "id": "r43-cinematic-orbit",
@@ -1090,9 +1084,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-1320-map1-r43-f03c8bf7-cinematic-orbit-feel-reinforce-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 41.6,
-      "size_kb": 1787.1,
-      "size_mb": 1.75
+      "duration_s": 37.2,
+      "size_kb": 1604.0,
+      "size_mb": 1.57
     },
     {
       "id": "r42-dossier-hud",
@@ -1105,9 +1099,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-1248-map1-r42-15a20520-fright-night-dark-dossiers-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 75.2,
-      "size_kb": 3326.4,
-      "size_mb": 3.25
+      "duration_s": 70.6,
+      "size_kb": 3136.9,
+      "size_mb": 3.06
     },
     {
       "id": "r41b-fright-hud",
@@ -1120,9 +1114,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-1212-map1-r41b-15b9982e-fright-night-entry-hall-hud-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 40.7,
-      "size_kb": 1192.2,
-      "size_mb": 1.16
+      "duration_s": 36.7,
+      "size_kb": 1010.7,
+      "size_mb": 0.99
     },
     {
       "id": "r40-polish-showcase",
@@ -1135,9 +1129,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-1105-map1-r40-94dc47d3-pixel-polish-room-cycle-rating-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 85.9,
-      "size_kb": 3509.6,
-      "size_mb": 3.43
+      "duration_s": 81.4,
+      "size_kb": 3304.1,
+      "size_mb": 3.23
     },
     {
       "id": "r39-official-api",
@@ -1150,9 +1144,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-0215-map1-r39-f56386e3-official-api-room-camp-dedup-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 78.0,
-      "size_kb": 2368.1,
-      "size_mb": 2.31
+      "duration_s": 73.8,
+      "size_kb": 2214.4,
+      "size_mb": 2.16
     },
     {
       "id": "r38-station-lobby",
@@ -1165,9 +1159,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-0138-map1-r38-2718c673-station-3d-prep-hall-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 83.7,
-      "size_kb": 2434.6,
-      "size_mb": 2.38
+      "duration_s": 79.4,
+      "size_kb": 2253.3,
+      "size_mb": 2.2
     },
     {
       "id": "r37b-official-ui",
@@ -1180,9 +1174,9 @@
       "evidence_url": "/src/project/week/evidence/2026-12-09-0058-map1-r37b-dc038d49-official-eui-panels-public",
       "width": 1280,
       "height": 576,
-      "duration_s": 84.7,
-      "size_kb": 2380.1,
-      "size_mb": 2.32
+      "duration_s": 80.5,
+      "size_kb": 2176.5,
+      "size_mb": 2.13
     },
     {
       "id": "r32b-versus-free-stack",
@@ -1198,6 +1192,66 @@
       "duration_s": 73.3,
       "size_kb": 2306.5,
       "size_mb": 2.25
+    },
+    {
+      "id": "r31-multiroom-play",
+      "milestone": "R31",
+      "build": "f123bbcc",
+      "title": "R31 · 多房连破、角色反馈与三星通关实录",
+      "caption": "USB 小米同版实录（f123bbcc）：2–4 名玩家进入左岸营地后按顺序站上金色指挥石操作弹弓，其余队友在营地排队待命（非当前射手无法误抢拉弓，屏幕会给出清晰提示）；每发重装自动轮转交棒，附带换棒欢呼小跳与防挂机 18 秒超时自动交棒、断线即时交棒保护。",
+      "url": "/videos/r31-multiroom-play.mp4",
+      "poster_url": "/shots/r31-room3-aim.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 111.4,
+      "size_kb": 4463.1,
+      "size_mb": 4.36
+    },
+    {
+      "id": "r31-aim-matrix",
+      "milestone": "R31",
+      "build": "f123bbcc",
+      "title": "R31 · 同版软拐点真机硬件触摸瞄准与可逆取消",
+      "caption": "USB 小米同版四向瞄准实录（f123bbcc）：验证回窝取消、浅短落谷、回缩减力与陡长高抛。",
+      "url": "/videos/r31-aim-matrix.mp4",
+      "poster_url": "/shots/r31-aim-matrix.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 37.9,
+      "size_kb": 1508.1,
+      "size_mb": 1.47
+    },
+    {
+      "id": "r30-multiroom-play",
+      "milestone": "R30",
+      "build": "ce795c11",
+      "title": "R30 · 多房连破、角色反馈与三星通关实录",
+      "caption": "USB 小米同版实录（ce795c11）：主图 「地图名称001」 已完成 R30 深度细节精修，经电脑 45 项双门禁与手机四场同版实拍零错误零警告闭环，并补齐软拐点力度曲线下的同版硬件触摸瞄准矩阵，使全部 6 项主图验收统一对齐至最新版本。",
+      "url": "/videos/r30-multiroom-play.mp4",
+      "poster_url": "/shots/r30-compare-cast-tracking.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1208-map1-r30-ce795c11-cast-tracking-softknee-aim-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 57.1,
+      "size_kb": 2316.2,
+      "size_mb": 2.26
+    },
+    {
+      "id": "r30-aim-matrix",
+      "milestone": "R30",
+      "build": "ce795c11",
+      "title": "R30 · 同版软拐点真机硬件触摸瞄准与可逆取消",
+      "caption": "USB 小米同版四向瞄准实录（ce795c11）：验证回窝取消、浅短落谷、回缩减力与陡长高抛。",
+      "url": "/videos/r30-aim-matrix.mp4",
+      "poster_url": "/shots/r30-aim-matrix.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1208-map1-r30-ce795c11-cast-tracking-softknee-aim-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 53.0,
+      "size_kb": 1789.3,
+      "size_mb": 1.75
     },
     {
       "id": "r28b-multiroom-play",

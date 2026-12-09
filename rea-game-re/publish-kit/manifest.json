@@ -1,6 +1,6 @@
 {
-  "schema_version": 5,
-  "generated_at": "2026-12-09 20:07 BJT",
+  "schema_version": 6,
+  "generated_at": "2026-12-09 21:03 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
@@ -337,6 +337,74 @@
       "eggy_name": "08_bgm_mureka9_genki_jpop_eggy_60s.mp3",
       "eggy_duration_s": 56.0,
       "eggy_size_kb": 766.5
+    },
+    {
+      "id": "09_mureka95_eggy_hyper_party",
+      "title": "09 · 蛋仔庆典元气泡泡派对【Mureka-9.5 旗舰 · 纯音乐】",
+      "badge": "Mureka-9.5 · 146 BPM 旗舰首选",
+      "recommended": true,
+      "description": "刚开通的旗舰 Mureka-Music-v9.5 生成 146 BPM 蛋仔派对岛节日主旋律：闪亮电音铃铛直入耳膜 + Q弹橡胶贝斯 Drop + 拍手欢呼点缀，质感明显更饱满立体，已切除 AI 尾声水印。",
+      "prompt": "Ultra upbeat joyful Eggy Party arcade island festival BGM, 146 BPM, sparkling kawaii synth-bell melody hook from beat one, snappy happy handclaps, bouncy rubber-synth bassline, celebratory cheering energy, crystal clear studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/09_bgm_mureka95_eggy_hyper_party_full.mp3",
+      "full_name": "09_bgm_mureka95_eggy_hyper_party_full.mp3",
+      "full_duration_s": 187.3,
+      "full_size_kb": 2927.8,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/09_bgm_mureka95_eggy_hyper_party_eggy_60s.mp3",
+      "eggy_name": "09_bgm_mureka95_eggy_hyper_party_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "10_mureka95_candy_bounce_island",
+      "title": "10 · 糖果海滩弹跳木琴【Mureka-9.5 旗舰 · 纯音乐】",
+      "badge": "Mureka-9.5 · 138 BPM 晴朗软萌",
+      "recommended": false,
+      "description": "Mureka-Music-v9.5 生成 138 BPM 明媚晴空糖果岛 BGM：清脆钢鼓与马林巴跳音配拨弦律动 + 元气口哨旋律，干净灵动不吵耳，非常适合主岛日常游玩或合作闯关循环。",
+      "prompt": "Bright sparkling candy-pop and kawaii chiptune daytime game island BGM, 138 BPM, crisp marimba and steelpan plucks, playful pizzicato strings, cute whistle synth hook, buoyant bubblegum future-bass bounce, pure carefree sunshine joy, studio master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/10_bgm_mureka95_candy_bounce_island_full.mp3",
+      "full_name": "10_bgm_mureka95_candy_bounce_island_full.mp3",
+      "full_duration_s": 182.5,
+      "full_size_kb": 2852.7,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/10_bgm_mureka95_candy_bounce_island_eggy_60s.mp3",
+      "eggy_name": "10_bgm_mureka95_candy_bounce_island_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "11_mureka95_skyline_slingshot_sprint",
+      "title": "11 · 弹射冲刺超燃竞速【Mureka-9.5 旗舰 · 纯音乐】",
+      "badge": "Mureka-9.5 · 156 BPM 极速高能",
+      "recommended": true,
+      "description": "Mureka-Music-v9.5 生成 156 BPM 高燃日系街机赛车/冲刺电音：高扬八度芯片合成器与亮丽 Supersaw 齐奏，配欢快击掌与牛铃加花，上头冲刺感十足，推荐用于红蓝攻防高潮战歌！",
+      "prompt": "High-energy euphoric kawaii arcade kart racing instrumental, 156 BPM, soaring octave chiptune and bright supersaw lead, punchy four-on-the-floor happy drums, cheerful handclaps and cowbell fills, thrilling uplifting genki momentum from start to finish",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/11_bgm_mureka95_skyline_slingshot_sprint_full.mp3",
+      "full_name": "11_bgm_mureka95_skyline_slingshot_sprint_full.mp3",
+      "full_duration_s": 163.0,
+      "full_size_kb": 2547.8,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/11_bgm_mureka95_skyline_slingshot_sprint_eggy_60s.mp3",
+      "eggy_name": "11_bgm_mureka95_skyline_slingshot_sprint_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "12_mureka95_funky_egg_parade",
+      "title": "12 · 搞怪放克铜管大巡游【Mureka-9.5 旗舰 · 纯音乐】",
+      "badge": "Mureka-9.5 · 134 BPM 整活大铜管",
+      "recommended": false,
+      "description": "Mureka-Music-v9.5 生成 134 BPM 俏皮大铜管放克巡游 BGM：炸裂明亮小号合奏 + 弹跳 Slap Bass + 断奏钢琴与牛铃派对鼓点，兼具欢乐喜剧张力与精致编曲，非常适合沙雕乱斗时刻！",
+      "prompt": "Playful mischievous funky brass-pop and cartoon party parade BGM, 134 BPM, punchy bright brass horn riffs, upbeat staccato clavinet and electric piano, bouncy slap bassline, infectious clap groove, comical cheerful game chaos vibes, crisp studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/12_bgm_mureka95_funky_egg_parade_full.mp3",
+      "full_name": "12_bgm_mureka95_funky_egg_parade_full.mp3",
+      "full_duration_s": 202.2,
+      "full_size_kb": 3160.5,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/12_bgm_mureka95_funky_egg_parade_eggy_60s.mp3",
+      "eggy_name": "12_bgm_mureka95_funky_egg_parade_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
     }
   ],
   "copy": {
@@ -442,13 +510,13 @@
       },
       {
         "label": "自定义音频上传限制",
-        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v5 全部 8 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v6 全部 12 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
       }
     ]
   },
   "totals": {
     "images_count": 19,
-    "audio_tracks": 8,
-    "dir_total_mb": 27.97
+    "audio_tracks": 12,
+    "dir_total_mb": 42.19
   }
 }
