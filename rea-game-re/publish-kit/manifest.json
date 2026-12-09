@@ -1,6 +1,6 @@
 {
-  "schema_version": 6,
-  "generated_at": "2026-12-09 21:03 BJT",
+  "schema_version": 7,
+  "generated_at": "2026-12-09 21:33 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
@@ -405,6 +405,74 @@
       "eggy_name": "12_bgm_mureka95_funky_egg_parade_eggy_60s.mp3",
       "eggy_duration_s": 56.0,
       "eggy_size_kb": 766.5
+    },
+    {
+      "id": "13_mureka95_breezy_nylon_plaza",
+      "title": "13 · 微风蛋仔广场吉他轻舞【Mureka-9.5 柔和耐听 · 首选】",
+      "badge": "Mureka-9.5 · 112 BPM 柔和不吵耳",
+      "recommended": true,
+      "description": "Mureka-Music-v9.5 专为长玩循环打造的柔和版 BGM（112 BPM）：暖色尼龙吉他指弹 + 舒缓 Rhodes 电钢 + 轻柔木琴沙锤，高音柔和、零刺耳鼓击，最适合日常地图久听不累。",
+      "prompt": "Warm gentle cozy Nintendo-style sunny island plaza game BGM, 112 BPM, soft nylon-string acoustic guitar fingerpicking, mellow marimba and warm Rhodes chords, subtle soft brush shaker, easy on the ears, smooth rounded highs, no harsh brass, no heavy EDM drops, relaxing joyful loopable background music",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/13_bgm_mureka95_breezy_nylon_plaza_full.mp3",
+      "full_name": "13_bgm_mureka95_breezy_nylon_plaza_full.mp3",
+      "full_duration_s": 186.6,
+      "full_size_kb": 2916.8,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/13_bgm_mureka95_breezy_nylon_plaza_eggy_60s.mp3",
+      "eggy_name": "13_bgm_mureka95_breezy_nylon_plaza_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "14_mureka95_cozy_celesta_lounge",
+      "title": "14 · 软萌棉花糖钢琴小品【Mureka-9.5 柔和耐听 · 纯音乐】",
+      "badge": "Mureka-9.5 · 108 BPM 轻柔瞄准",
+      "recommended": false,
+      "description": "Mureka-Music-v9.5 生成 108 BPM 暖冬云朵小品：丝滑毛毡钢琴与温柔罗兹电钢铺底，穿插浅浅钢片琴星点与刷鼓律动，拉弓瞄准专注思考时零耳压。",
+      "prompt": "Soft cheerful pastel cozy game lobby instrumental, 108 BPM, silky felt piano and warm Rhodes electric piano, delicate music-box celesta sparkles, gentle mellow bass, ultra soft brushed drum groove, non-fatiguing, calm sunny cheerful mood, warm clean mix without loud cymbals or harsh synths",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/14_bgm_mureka95_cozy_celesta_lounge_full.mp3",
+      "full_name": "14_bgm_mureka95_cozy_celesta_lounge_full.mp3",
+      "full_duration_s": 162.9,
+      "full_size_kb": 2546.6,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/14_bgm_mureka95_cozy_celesta_lounge_eggy_60s.mp3",
+      "eggy_name": "14_bgm_mureka95_cozy_celesta_lounge_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "15_mureka95_pastel_cloud_waltz",
+      "title": "15 · 云朵松饼轻快八音盒波萨【Mureka-9.5 柔和耐听 · 纯音乐】",
+      "badge": "Mureka-9.5 · 116 BPM 轻盈波萨",
+      "recommended": false,
+      "description": "Mureka-Music-v9.5 生成 116 BPM 午后轻快波萨诺瓦风：温润尤克里里和弦配空气感长笛与柔和拨弦，明快有弹性却完全不吵耳。",
+      "prompt": "Lighthearted gentle acoustic bossa-nova casual puzzle game BGM, 116 BPM, soft warm ukulele chords, airy mellow flute melody, rounded pizzicato strings, soft woodblock clicks, breezy happy sunny afternoon vibe, gentle volume dynamics, comfortable for long play sessions",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/15_bgm_mureka95_pastel_cloud_waltz_full.mp3",
+      "full_name": "15_bgm_mureka95_pastel_cloud_waltz_full.mp3",
+      "full_duration_s": 176.6,
+      "full_size_kb": 2760.5,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/15_bgm_mureka95_pastel_cloud_waltz_eggy_60s.mp3",
+      "eggy_name": "15_bgm_mureka95_pastel_cloud_waltz_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "16_theme_mureka95_slingshot_gada",
+      "title": "16 ·《蛋仔弹弓 Gada 主题曲》【Mureka-9.5 旗舰 · 对标 2116434306《蛋仔成团曲》】",
+      "badge": "Mureka-9.5 · 128 BPM 主题曲旗舰",
+      "recommended": true,
+      "description": "对标网易云音乐 ID 2116434306《蛋仔成团曲》（作词:蛋仔派对 / 作曲:TMKJ / 编曲:刘嘉颖 / 制作人:张光磊）波尔卡电音弹跳与萌系洗脑人声制作；105s 完整版含「准备发车」前奏至尾声，59s 工坊版精准截取正歌「鸡蛋鸭蛋星火蛋」接副歌「左拉右瞄咻一下 / 三颗星星带回家 / 搞定啦！」全程高甜！",
+      "prompt": "Adorable super catchy bubbly Mandarin game theme song in polka-electro-pop bounce style, 128 BPM, bright cute sweet youthful female lead and unison chant chorus, playful bouncy accordion and plucky toy synth groove, cheerful giggles and cute expressive ad-libs, clean crisp vocal mix, not noisy or harsh",
+      "lyrics": "[Intro]\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\n嘎哒嘎哒 嘎咯哒 蛋仔准备发车啦\n\n[Hook]\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\neggygy 啾啾eggy\neggy eggy 拉弓啦\n咔咔 我的小揪揪\n魔鬼蛋也要起飞啦\n\n[Verse]\neggygy 啾啾eggy\neggy eggy eggy 呀\neggygygy 鸡蛋鸭蛋星火蛋\n绿猪躲在木箱后面笑哈哈\n搞快点 搞快点 来不及了呀\neggy eggy 啾啾eggy 瞄准那座塔\n\n[Chorus]\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\n左拉右瞄咻一下 飞过断崖拆它家\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\n蓝队举箱放护盾 红队冲刺哐当炸\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\n三颗星星带回家 全员一起嘎咯哒\n呵哈哈哈 搞定啦\n\n[Outro]\n嘎哒嘎哒 嘎咯哒 嘎哒 嘎咯哒\n嘎哒嘎哒 嘎咯哒 我的小揪揪",
+      "full_url": "/publish-kit/audio/full/16_theme_mureka95_slingshot_gada_full.mp3",
+      "full_name": "16_theme_mureka95_slingshot_gada_full.mp3",
+      "full_duration_s": 105.3,
+      "full_size_kb": 1646.6,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/16_theme_mureka95_slingshot_gada_eggy_60s.mp3",
+      "eggy_name": "16_theme_mureka95_slingshot_gada_eggy_60s.mp3",
+      "eggy_duration_s": 59.0,
+      "eggy_size_kb": 807.5
     }
   ],
   "copy": {
@@ -510,13 +578,13 @@
       },
       {
         "label": "自定义音频上传限制",
-        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v6 全部 12 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v7 全部 16 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
       }
     ]
   },
   "totals": {
     "images_count": 19,
-    "audio_tracks": 12,
-    "dir_total_mb": 42.19
+    "audio_tracks": 16,
+    "dir_total_mb": 54.87
   }
 }
