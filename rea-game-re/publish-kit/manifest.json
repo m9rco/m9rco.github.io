@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-09 13:28 BJT",
+  "images": [
+    {
+      "category": "covers_square_1x1",
+      "id": "01_guichu_meme",
+      "title": "拿蛋仔当炮弹?!（主推鬼畜爆款风）",
+      "description": "1:1 主封面第1格 · 暴走红血丝魔鬼蛋 × 嚣张吐舌绿猪",
+      "recommended": true,
+      "width": 1080,
+      "height": 1080,
+      "size_kb": 538.1,
+      "url": "/publish-kit/images/covers_square_1x1/01_cover_1x1_guichu_meme_viral_1080x1080.jpg",
+      "clean_url": "/publish-kit/images/covers_square_1x1/01_cover_1x1_guichu_meme_clean_1080x1080.jpg",
+      "clean_size_kb": 425.2
+    },
+    {
+      "category": "covers_square_1x1",
+      "id": "02_slingshot_cosmos",
+      "title": "别拉了!! 再拉蛋仔真飞出宇宙了!",
+      "description": "1:1 主封面第1格 · 奶瓷白Y形大弹弓扯脸颜艺 × 断崖瀑布",
+      "recommended": false,
+      "width": 1080,
+      "height": 1080,
+      "size_kb": 479.0,
+      "url": "/publish-kit/images/covers_square_1x1/02_cover_1x1_slingshot_viral_1080x1080.jpg",
+      "clean_url": "/publish-kit/images/covers_square_1x1/02_cover_1x1_slingshot_clean_1080x1080.jpg",
+      "clean_size_kb": 404.0
+    },
+    {
+      "category": "covers_square_1x1",
+      "id": "03_red_vs_blue_fright",
+      "title": "你搭我砸穿！（逃出惊魂夜红蓝对抗）",
+      "description": "1:1 主封面第1格 · 暗金框景 × 墨镜红蛋拉弓 VS 蓝蛋举箱开护盾",
+      "recommended": false,
+      "width": 1080,
+      "height": 1080,
+      "size_kb": 525.1,
+      "url": "/publish-kit/images/covers_square_1x1/03_cover_1x1_red_vs_blue_viral_1080x1080.jpg",
+      "clean_url": "/publish-kit/images/covers_square_1x1/03_cover_1x1_red_vs_blue_clean_1080x1080.jpg",
+      "clean_size_kb": 473.4
+    },
+    {
+      "category": "banners_landscape_16x9",
+      "id": "01_boom_splash",
+      "title": "一发入魂！轰碎绿猪堡垒！",
+      "description": "16:9 详情页第2格推荐 · 爆裂拆塔概念大片（含无字底图）",
+      "recommended": true,
+      "width": 1920,
+      "height": 1080,
+      "size_kb": 805.0,
+      "url": "/publish-kit/images/banners_landscape_16x9/01_banner_boom_viral_1920x1080.jpg",
+      "clean_url": "/publish-kit/images/banners_landscape_16x9/01_banner_boom_clean_1920x1080.jpg",
+      "clean_size_kb": 718.8
+    },
+    {
+      "category": "banners_landscape_16x9",
+      "id": "02_real_gameplay",
+      "title": "R42 真实手机实机全家福展示",
+      "description": "16:9 详情页第3格推荐 · 全视野拉弓 + 三星解锁星火蛋 + 暗金终局卡",
+      "recommended": true,
+      "width": 1920,
+      "height": 1080,
+      "size_kb": 755.9,
+      "url": "/publish-kit/images/banners_landscape_16x9/02_banner_real_gameplay_showcase_1920x1080.jpg",
+      "clean_url": null,
+      "clean_size_kb": null
+    },
+    {
+      "category": "banners_landscape_16x9",
+      "id": "03_modes_dossiers",
+      "title": "双模式四格全流程攻略图",
+      "description": "16:9 详情页第4格推荐 · 主厅选边 → 蓝队钢铁要塞 → 红队拆堡 → 红蓝结算",
+      "recommended": false,
+      "width": 1920,
+      "height": 1080,
+      "size_kb": 892.0,
+      "url": "/publish-kit/images/banners_landscape_16x9/03_banner_modes_and_dossiers_1920x1080.jpg",
+      "clean_url": null,
+      "clean_size_kb": null
+    },
+    {
+      "category": "promo_vertical_3x4",
+      "id": "01_vertical_slingshot",
+      "title": "竖版爆款 · 别拉了!! 飞出宇宙",
+      "description": "3:4 竖版宣发封面 · 适合小红书/抖音/B站动态首图",
+      "recommended": true,
+      "width": 1080,
+      "height": 1440,
+      "size_kb": 605.5,
+      "url": "/publish-kit/images/promo_vertical_3x4/01_vertical_slingshot_viral_1080x1440.jpg",
+      "clean_url": "/publish-kit/images/promo_vertical_3x4/01_vertical_slingshot_clean_1080x1440.jpg",
+      "clean_size_kb": 487.3
+    },
+    {
+      "category": "promo_vertical_3x4",
+      "id": "02_vertical_fright_duel",
+      "title": "竖版惊魂夜 · 你搭我砸穿！",
+      "description": "3:4 竖版宣发封面 · 暗金红蓝攻防撕裂对决风",
+      "recommended": false,
+      "width": 1080,
+      "height": 1440,
+      "size_kb": 684.0,
+      "url": "/publish-kit/images/promo_vertical_3x4/02_vertical_red_vs_blue_viral_1080x1440.jpg",
+      "clean_url": "/publish-kit/images/promo_vertical_3x4/02_vertical_red_vs_blue_clean_1080x1440.jpg",
+      "clean_size_kb": 605.7
+    }
+  ],
+  "raw_images": [
+    {
+      "name": "01_landscape_boom_showcase_clean.jpg",
+      "width": 1344,
+      "height": 756,
+      "size_kb": 441.2,
+      "url": "/publish-kit/images/raw/01_landscape_boom_showcase_clean.jpg"
+    },
+    {
+      "name": "02_vertical_slingshot_chaos_clean.jpg",
+      "width": 864,
+      "height": 1152,
+      "size_kb": 356.5,
+      "url": "/publish-kit/images/raw/02_vertical_slingshot_chaos_clean.jpg"
+    },
+    {
+      "name": "03_vertical_red_vs_blue_fright_clean.jpg",
+      "width": 864,
+      "height": 1152,
+      "size_kb": 447.3,
+      "url": "/publish-kit/images/raw/03_vertical_red_vs_blue_fright_clean.jpg"
+    },
+    {
+      "name": "04_square_guichu_meme_clean.jpg",
+      "width": 1024,
+      "height": 1024,
+      "size_kb": 397.2,
+      "url": "/publish-kit/images/raw/04_square_guichu_meme_clean.jpg"
+    }
+  ],
+  "audio": [
+    {
+      "id": "01_slingshot_comedy",
+      "title": "01 · 弹弓喜剧主旋律（纯音乐）",
+      "badge": "推荐地图默认 BGM / 合作闯关",
+      "recommended": true,
+      "description": "拨弦马林巴 × 俏皮铜管 × Q 弹电音贝斯，还原弹弓物理喜剧感与蛋仔萌贱节奏。",
+      "prompt": "Quirky mischievous bouncy cartoon arcade instrumental, cheeky pizzicato strings, goofy brass stabs, bouncy rubbery electro bass, playful xylophone, 124 BPM",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/01_bgm_slingshot_comedy_full.mp3",
+      "full_name": "01_bgm_slingshot_comedy_full.mp3",
+      "full_duration_s": 75.08,
+      "full_size_kb": 1175.4,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/01_bgm_slingshot_comedy_eggy_60s.mp3",
+      "eggy_name": "01_bgm_slingshot_comedy_eggy_60s.mp3",
+      "eggy_duration_s": 58.0,
+      "eggy_size_kb": 794.0
+    },
+    {
+      "id": "02_fright_night_battle",
+      "title": "02 · 惊魂夜攻防战歌（纯音乐）",
+      "badge": "红蓝攻防模式 / 剪辑踩点",
+      "recommended": false,
+      "description": "134 BPM 悬疑电摇摆铜管贝斯，兼顾《逃出惊魂夜》战术紧迫感与弹射整活反差。",
+      "prompt": "Energetic playful gothic electro-swing and arcade synth-rock battle instrumental, suspenseful brass stabs, quirky pizzicato, 134 BPM groove",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/02_bgm_fright_night_battle_full.mp3",
+      "full_name": "02_bgm_fright_night_battle_full.mp3",
+      "full_duration_s": 157.56,
+      "full_size_kb": 2464.0,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/02_bgm_fright_night_battle_eggy_60s.mp3",
+      "eggy_name": "02_bgm_fright_night_battle_eggy_60s.mp3",
+      "eggy_duration_s": 58.0,
+      "eggy_size_kb": 794.0
+    },
+    {
+      "id": "03_guichu_meme_song",
+      "title": "03 · 别拉了绿猪鬼畜神曲（中文人声）",
+      "badge": "抖音 / 小红书 / B站宣发首选",
+      "recommended": true,
+      "description": "腾讯 TokenHub MiniMax Music v3.0 原创生成，洗脑中文快嘴说唱 + 鬼畜绿猪剧情。",
+      "prompt": "Hyper-energetic quirky Chinese cartoon pop-rap, hilarious mischievous arcade electronic swing, bouncy 8-bit chiptune brass, cheerful male vocal, 132 BPM",
+      "lyrics": "[Intro]\n(咚咚锵) 各位蛋仔注意啦！前方绿猪出没！\n[Verse]\n断崖左边架起大弹弓\n魔鬼蛋它自己往里冲\n皮筋拉满手别抖 看准对岸木头楼\n绿猪还在吐舌头 下一秒直接飞出宇宙\n[Pre-Chorus]\n红队喊着让我一发全炸穿\n蓝队举起木箱狂叠保平安\n补冰加盾再来个大风吹\n绿猪吓得原地转圈掉眼泪\n[Chorus]\n别拉了 别拉了 蛋仔真要飞上天\n砰的一声 轰隆一声 三星带回家\n你搭堡垒我来砸 笑到肚子都抽筋\n星火魔鬼蛋出击 全场欢呼第一名\n[Outro]\n别笑了绿猪 下一发就到你！哈哈哈！",
+      "full_url": "/publish-kit/audio/full/03_theme_guichu_meme_song_full.mp3",
+      "full_name": "03_theme_guichu_meme_song_full.mp3",
+      "full_duration_s": 50.81,
+      "full_size_kb": 796.2,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/03_theme_guichu_meme_song_eggy_60s.mp3",
+      "eggy_name": "03_theme_guichu_meme_song_eggy_60s.mp3",
+      "eggy_duration_s": 50.81,
+      "eggy_size_kb": 795.1
+    }
+  ],
+  "copy": {
+    "names": [
+      {
+        "tag": "主推爆款",
+        "text": "别拉了！蛋仔真要飞出宇宙了",
+        "len": 13
+      },
+      {
+        "tag": "鬼畜悬疑",
+        "text": "拿蛋仔当炮弹？这届绿猪太嚣张",
+        "len": 14
+      },
+      {
+        "tag": "挑衅吸睛",
+        "text": "绿猪快跑！我塞蛋仔进弹弓轰堡垒",
+        "len": 15
+      },
+      {
+        "tag": "红蓝对抗",
+        "text": "你搭堡我拉弓！蛋仔轰炸大乱斗",
+        "len": 14
+      },
+      {
+        "tag": "惊魂夜风",
+        "text": "逃出惊魂夜：把星火蛋发射回家",
+        "len": 14
+      }
+    ],
+    "descriptions": [
+      {
+        "tag": "主推全能（≤45字）",
+        "text": "拉弓射蛋轰穿绿猪堡垒！单人三关冲三星解锁星火蛋，多人红蓝互换举箱叠堡三技能硬扛！",
+        "len": 40,
+        "limit": 45
+      },
+      {
+        "tag": "鬼畜整活（≤45字）",
+        "text": "鬼畜弹弓物理整活！单人拉满魔鬼蛋三连破猪堡，多人红队轰塔蓝队举箱筑堡，笑到停不下来！",
+        "len": 42,
+        "limit": 45
+      },
+      {
+        "tag": "直白简洁（≤45字）",
+        "text": "把蛋仔塞进大弹弓瞄准轰炸绿猪堡！可单人三关热切闯关，可多人红蓝攻防你搭我拆！",
+        "len": 38,
+        "limit": 45
+      },
+      {
+        "tag": "惊魂夜风（≤45字）",
+        "text": "经典弹弓撞塔×惊魂夜暗金风！支持单人闯三关与红蓝攻防：你举箱叠堡，我一发炸穿！",
+        "len": 39,
+        "limit": 45
+      }
+    ],
+    "thanks": [
+      {
+        "tag": "版本 A（≤90字）",
+        "text": "感谢每一位拉弓狠人蛋与筑堡建筑师！绿猪还在笑，蛋仔已经飞了！点个赞藏，星火魔鬼蛋带你三连破爆全场！",
+        "len": 49,
+        "limit": 90
+      },
+      {
+        "tag": "版本 B（≤90字）",
+        "text": "谢谢你来当这届弹弓手与建塔工匠！胜负算我的，快乐全给你！点个点赞收藏支持，下个版本继续加料整活！",
+        "len": 48,
+        "limit": 90
+      }
+    ],
+    "social_titles": [
+      {
+        "platform": "抖音 / 小红书",
+        "text": "【蛋仔工坊】救命！谁把我塞进弹弓当炮弹轰绿猪啊？！"
+      },
+      {
+        "platform": "B站 / 双人整活",
+        "text": "建议改名《友尽弹弓》！蓝队辛辛苦苦搭的堡垒，我红队一发魔鬼蛋直接送走"
+      },
+      {
+        "platform": "情怀联动向",
+        "text": "用蛋仔《逃出惊魂夜》画风还原童年经典弹弓！还能红蓝互相拆家？！"
+      }
+    ],
+    "social_body": "我宣布这是我在蛋仔工坊玩过最上头的物理整活图！！\n- 1人也能爽玩：1号木堡→2号双塔→3号重堡三关零加载热切，一发三星还能解锁「星火魔鬼蛋」金纹觉醒！\n- 2-4人彻底疯了：开局自由选红蓝阵营！红队在左崖疯狂拉弹弓轰炸+空中冲刺，蓝队直接拿蛋仔原生轮盘搬箱子堆堡垒，还能放「补冰 / 护盾 / 气浪」强行反杀护猪！\n- 最离谱的是连结算界面都做成了《逃出惊魂夜》暗金档案卡！快拉上你的蛋搭子来试试，看谁先笑死在断崖！",
+    "pinned_comment": "【作者置顶攻略 · 1分钟上手】\n1. 合作闯关（支持单人）：按住弹弓上的魔鬼蛋往左下拉即可瞄准，飞行途中有几率触发空中冲刺！破完 1 号木堡右上点切换挑战 2/3 号房，首次一发三星会永久解锁「星火魔鬼蛋」外观！\n2. 攻防对抗（单人演练 / 2-4人开黑）：开局右侧黄卡选「攻防对抗」，蓝队可举箱建堡并用补冰/护盾/气浪保猪，红队两局攻防互换看谁总分高！\n觉得好玩别忘了给地图点个【点赞收藏】+ 评论区晒出你的最高分！",
+    "field_notes": [
+      {
+        "label": "地图名称 / 地图类型 / 话题选择",
+        "rule": "发布后不可修改，勿含 Angry Birds / Rovio 等原作商标字样，地图类型切勿保留默认「竞速-跑酷」"
+      },
+      {
+        "label": "最少游玩人数",
+        "rule": "必须保持 1（保住详情页原生「单人游玩」和「创建房间」入口）"
+      },
+      {
+        "label": "地图权限与规则",
+        "rule": "公开可见 · 保持 match_is_open=1（匹配）与 chat_allow_team_chat=True（阵营单独聊天）"
+      },
+      {
+        "label": "封面槽位实测比例",
+        "rule": "第1格主封面 = 1:1 正方形（146×146 px 槽位）；第2–4格详情图 = ~16:9 横图；上传前勾选「我承诺本地图封面与内容高度相关」"
+      },
+      {
+        "label": "自定义音频上传限制",
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站提供的 eggy_60s 版本已通过 ffprobe 实测 ≤58.00s 且 ≤814.2 KB）"
+      }
+    ]
+  },
+  "totals": {
+    "images_count": 12,
+    "audio_tracks": 3,
+    "dir_total_mb": 16.47
+  }
+}
