@@ -20,9 +20,9 @@
   },
   "counts": {
     "screenshots_and_sheets": 77,
-    "videos": 23,
+    "videos": 25,
     "screenshots_total_kb": 29169.6,
-    "videos_total_mb": 46.69
+    "videos_total_mb": 50.91
   },
   "screenshots": [
     {
@@ -1029,21 +1029,6 @@
   ],
   "videos": [
     {
-      "id": "r50-lose-win-restart",
-      "milestone": "R50",
-      "build": "94d12976",
-      "title": "R50 · 三发失败 → 败后重开 → 1 发返蛋三星与觉醒重开",
-      "caption": "USB 小米同版全链路实录（94d12976）：展示落谷动作、失败与胜利双面板重开。",
-      "url": "/videos/r50-lose-win-restart.mp4",
-      "poster_url": "/shots/r50-coop-regression-collage.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
-      "width": 1280,
-      "height": 576,
-      "duration_s": 45.9,
-      "size_kb": 2681.1,
-      "size_mb": 2.62
-    },
-    {
       "id": "r50-live-showcase",
       "milestone": "R50",
       "build": "94d12976",
@@ -1057,6 +1042,21 @@
       "duration_s": 38.6,
       "size_kb": 1944.9,
       "size_mb": 1.9
+    },
+    {
+      "id": "r50-lose-win-restart",
+      "milestone": "R50",
+      "build": "94d12976",
+      "title": "R50 · 春樱 1 发三星 655 分 → 胜后重开 → 三发落谷失败与败后重开实录",
+      "caption": "USB 小米同版连续 45.9 秒实机录屏（94d12976）：春樱 1 关低平 1 发炸药三星 655 分 +371 币、秒切重开完整复位并保留金币余额、三发短拉落谷绯红失败卡与败后重开全链路。",
+      "url": "/videos/r50-lose-win-restart.mp4",
+      "poster_url": "/shots/r50-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-2008-map1-r50-94d12976-aaa-craft-polish-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 45.9,
+      "size_kb": 2681.1,
+      "size_mb": 2.62
     },
     {
       "id": "r44-3d-weather-fade",
@@ -1224,6 +1224,21 @@
       "size_mb": 1.47
     },
     {
+      "id": "r31-lose-win-restart",
+      "milestone": "R31",
+      "build": "f123bbcc",
+      "title": "R31 · 三发失败 → 败后重开 → 1 发返蛋三星与觉醒重开",
+      "caption": "USB 小米同版全链路实录（f123bbcc）：展示落谷动作、失败与胜利双面板重开。",
+      "url": "/videos/r31-lose-win-restart.mp4",
+      "poster_url": "/shots/r31-gauntlet-lr.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1715-map1-r31-f123bbcc-mp-coop-clumsy-actions-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 62.5,
+      "size_kb": 2092.3,
+      "size_mb": 2.04
+    },
+    {
       "id": "r30-multiroom-play",
       "milestone": "R30",
       "build": "ce795c11",
@@ -1252,6 +1267,21 @@
       "duration_s": 53.0,
       "size_kb": 1789.3,
       "size_mb": 1.75
+    },
+    {
+      "id": "r29b-multiroom-play",
+      "milestone": "R29b",
+      "build": "16217289",
+      "title": "R29b · 多房连破、角色反馈与三星通关实录",
+      "caption": "USB 小米同版实录（16217289）：主图 「地图名称001」 已完成 R29b 角色反馈与细节精修，经电脑 44 项双门禁与手机两场同版实拍零错误零警告闭环。全部玩法物理、四大核心模块与玩家触摸输入链保持保真。",
+      "url": "/videos/r29b-multiroom-play.mp4",
+      "poster_url": "/shots/r29b-compare-side-player.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-08-1128-map1-r29b-16217289-side-player-action-feedback-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 56.9,
+      "size_kb": 2232.6,
+      "size_mb": 2.18
     },
     {
       "id": "r28b-multiroom-play",
