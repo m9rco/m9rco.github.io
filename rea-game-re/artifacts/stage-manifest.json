@@ -1,68 +1,68 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R46",
-  "latest_verified_build": "5fe7e4d0",
+  "latest_verified_milestone": "R46b",
+  "latest_verified_build": "566b0640",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R46",
-    "build": "5fe7e4d0",
+    "milestone": "R46b",
+    "build": "566b0640",
     "url": "/shots/r46-5stages-climate-compare.jpg",
     "width": 1600,
-    "height": 1256,
-    "alt": "R46 五关阶梯难度与五套真 3D 气候对照拼图",
-    "caption": "《把星火带回家》R46 最新双端实拍 · USB 小米实测（5fe7e4d0）",
-    "summary": "首关《把星火带回家》现已演进到 R46（5fe7e4d0）：- 合作闯关由原先 3 关拓展为 5 关递进挑战：1 关「晴空木堡」（6 块经典教学）、2 关「落日双塔」（9 块晚霞双塔与屋顶爆破彩蛋）、3 关「星夜冰堡」（11 块冰石堡垒与首现双炸药连锁）、4 关「赤峡悬城」（13 块赤红峡谷高空悬堡）以及 5 关。",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-1545-map1-r46-5fe7e4d0-5stages-4skills-coins-ab2-physics-public"
+    "height": 1338,
+    "alt": "R46b 五关阶梯难度与五套真 3D 气候对照拼图",
+    "caption": "《把星火带回家》R46b 最新双端实拍 · USB 小米实测（566b0640）",
+    "summary": "首关《把星火带回家》现已演进到 R46b（566b0640）：- 电脑端 14 项全量自动校验与 171 个界面节点对齐巡检全部零报错通过，手机端完成最新正式版四端同步与两场全流程实拍（覆盖五关阶梯、现场逐一点击切换爆裂/霜裂/陨石蛋、工坊无裁切显示与 60 币升级冲刺蛋至 2 级、一发三星赚取 309 金币及重开。",
+    "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public"
   },
   "counts": {
     "screenshots_and_sheets": 66,
-    "videos": 17,
-    "screenshots_total_kb": 24763.2,
-    "videos_total_mb": 33.8
+    "videos": 18,
+    "screenshots_total_kb": 24841.9,
+    "videos_total_mb": 34.57
   },
   "screenshots": [
     {
       "id": "r46-5stages-climate-compare",
-      "milestone": "R46",
-      "build": "5fe7e4d0",
+      "milestone": "R46b",
+      "build": "566b0640",
       "kind": "comparison-sheet",
-      "title": "R46 五关阶梯难度与五套真 3D 气候对照拼图",
+      "title": "R46b 五关阶梯难度与五套真 3D 气候对照拼图",
       "caption": "晴空木堡 6 块 → 落日双塔 9 块 → 星夜冰堡 11 块 → 赤峡悬城 13 块 → 雷暴要塞 16 块三层铁石重塞与 150 血装甲猪王。",
       "url": "/shots/r46-5stages-climate-compare.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1545-map1-r46-5fe7e4d0-5stages-4skills-coins-ab2-physics-public",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public",
       "width": 1600,
-      "height": 1256,
-      "size_kb": 588.7
+      "height": 1338,
+      "size_kb": 576.1
     },
     {
       "id": "r46-skills-workshop-collage",
-      "milestone": "R46",
-      "build": "5fe7e4d0",
+      "milestone": "R46b",
+      "build": "566b0640",
       "kind": "sequence-sheet",
-      "title": "R46 四系技能切换、星火技能工坊升级与金币结算六格拼图",
+      "title": "R46b 四系技能切换、星火技能工坊升级与金币结算六格拼图",
       "caption": "冲刺穿木 / 爆裂破石 / 霜裂易伤 / 陨石砸顶四技可切，60 币升冲刺蛋至 2 级，一发三星赚 309 金币并重开保留余额。",
       "url": "/shots/r46-skills-workshop-collage.jpg",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1545-map1-r46-5fe7e4d0-5stages-4skills-coins-ab2-physics-public",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public",
       "width": 1600,
-      "height": 1256,
-      "size_kb": 501.3
+      "height": 1338,
+      "size_kb": 479.1
     },
     {
       "id": "r46-pixel-audit-2x",
-      "milestone": "R46",
-      "build": "5fe7e4d0",
+      "milestone": "R46b",
+      "build": "566b0640",
       "kind": "comparison-sheet",
-      "title": "R46 五关与技能工坊 2× 像素级对照审计表",
+      "title": "R46b 五关与技能工坊 2× 像素级对照审计表",
       "caption": "五关气候与技能工坊界面的 2× 局部放大对照，171 个界面节点自动化对齐巡检零问题。",
       "url": "/shots/r46-pixel-audit-2x.png",
-      "evidence_url": "/src/project/week/evidence/2026-12-09-1545-map1-r46-5fe7e4d0-5stages-4skills-coins-ab2-physics-public",
-      "width": 1800,
-      "height": 1963,
-      "size_kb": 672.3
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public",
+      "width": 1600,
+      "height": 1796,
+      "size_kb": 785.8
     },
     {
       "id": "r45-ui-parity-compare",
@@ -885,6 +885,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r46b-live-keyframes",
+      "milestone": "R46b",
+      "build": "566b0640",
+      "title": "R46b · 五关四技、工坊零裁切与连环爆破关键帧实录",
+      "caption": "USB 小米同版两场真机实拍关键帧集锦（566b0640）：1–5 关阶梯与平梁、2/3/4 关现场切爆裂/霜裂/陨石蛋、工坊 60 币升级零裁切、1 发三星 580 分赚 309 金币、失败卡与双重开，667 条日志零错零警。",
+      "url": "/videos/r46b-live-keyframes.mp4",
+      "poster_url": "/shots/r46-5stages-climate-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 53.0,
+      "size_kb": 789.8,
+      "size_mb": 0.77
+    },
     {
       "id": "r44-3d-weather-fade",
       "milestone": "R44",
