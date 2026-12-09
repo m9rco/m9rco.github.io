@@ -10,21 +10,99 @@
   "hero": {
     "milestone": "R45",
     "build": "57301b6b",
-    "url": "/shots/r42-dossier-compare.jpg",
+    "url": "/shots/r45-ui-parity-compare.jpg",
     "width": 1600,
-    "height": 1274,
-    "alt": "R41b → R42 白底气泡升暗金战术档案卡前后对照",
+    "height": 1212,
+    "alt": "R44 → R45 全 6 大界面官方 UI 对齐重构前后对照",
     "caption": "《把星火带回家》R45 最新双端实拍 · USB 小米实测（57301b6b）",
     "summary": "首关《把星火带回家》现已演进到 R45（57301b6b）：- 电脑端 13 项全量自动校验与 144 个界面节点自动化对齐巡检全部零报错通过，手机端完成最新正式版四端同步与两场全流程实拍（含 5 大改进点 2× 局部前后对照图与合作胜败双重开，累计 645 条机内日志零错误零警告）。",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-1248-map1-r42-15a20520-fright-night-dark-dossiers-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-09-1425-map1-r45-57301b6b-official-ui-alignment-spec-public"
   },
   "counts": {
-    "screenshots_and_sheets": 57,
-    "videos": 15,
-    "screenshots_total_kb": 19997.6,
-    "videos_total_mb": 29.76
+    "screenshots_and_sheets": 63,
+    "videos": 17,
+    "screenshots_total_kb": 23000.9,
+    "videos_total_mb": 33.8
   },
   "screenshots": [
+    {
+      "id": "r45-ui-parity-compare",
+      "milestone": "R45",
+      "build": "57301b6b",
+      "kind": "comparison-sheet",
+      "title": "R44 → R45 全 6 大界面官方 UI 对齐重构前后对照",
+      "caption": "清除通知栏压扁图标与双层黑框、主厅去硬边黑带改通透暗岩浮舱、右上战斗 HUD 聚簇单一战术卡、建塔暗岩托盘暖金选中框。",
+      "url": "/shots/r45-ui-parity-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1425-map1-r45-57301b6b-official-ui-alignment-spec-public",
+      "width": 1600,
+      "height": 1212,
+      "size_kb": 384.9
+    },
+    {
+      "id": "r45-ui-parity-collage",
+      "milestone": "R45",
+      "build": "57301b6b",
+      "kind": "sequence-sheet",
+      "title": "R45 官方 UI 对齐与玩法融合六格实机拼图",
+      "caption": "晴空/落日/星夜三气候暗岩战术卡、通透主厅与暗岩浮舱、建塔暖金选中框、手动三连叠加固与合作胜败双重开同版实拍。",
+      "url": "/shots/r45-ui-parity-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1425-map1-r45-57301b6b-official-ui-alignment-spec-public",
+      "width": 1600,
+      "height": 1272,
+      "size_kb": 548.8
+    },
+    {
+      "id": "r44-weather-collage",
+      "milestone": "R44",
+      "build": "cb5823b7",
+      "kind": "sequence-sheet",
+      "title": "R44 真 3D 三房天光雾效与手动连叠六格实机拼图",
+      "caption": "晴空木堡 / 落日双塔 / 星夜重堡三种真 3D 光影一眼可辨，进场 UI 丝滑淡入与防守手动三连叠同版实拍。",
+      "url": "/shots/r44-weather-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1350-map1-r44-cb5823b7-3d-weather-fade-combo-public",
+      "width": 1600,
+      "height": 1272,
+      "size_kb": 537.5
+    },
+    {
+      "id": "r44-entry-fade-6frames",
+      "milestone": "R44",
+      "build": "cb5823b7",
+      "kind": "sequence-sheet",
+      "title": "R44 20fps 真机直录峡谷飞掠与主厅丝滑淡入 6 帧",
+      "caption": "从蓝色瀑布峡谷高空俯掠入画，双模式竖卡与底部技能坞由半透明柔和淡入凝实，主角正面微笑零快闪。",
+      "url": "/shots/r44-entry-fade-6frames.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1350-map1-r44-cb5823b7-3d-weather-fade-combo-public",
+      "width": 1600,
+      "height": 1272,
+      "size_kb": 500.7
+    },
+    {
+      "id": "r43-orbit-feel-collage",
+      "milestone": "R43",
+      "build": "f03c8bf7",
+      "kind": "sequence-sheet",
+      "title": "R43 电影级进场环绕、三房弱点彩蛋与木箱加固六格实机拼图",
+      "caption": "峡谷俯掠入厅环绕、主角正面微笑零快闪、三房暖金弱点描边与爆顶/破冰彩蛋、一键堡垒加固x3 同版实拍。",
+      "url": "/shots/r43-orbit-feel-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1320-map1-r43-f03c8bf7-cinematic-orbit-feel-reinforce-public",
+      "width": 1600,
+      "height": 1272,
+      "size_kb": 527.4
+    },
+    {
+      "id": "r43-entry-orbit-6frames",
+      "milestone": "R43",
+      "build": "f03c8bf7",
+      "kind": "sequence-sheet",
+      "title": "R43 电影级峡谷俯掠入厅环绕真机直录 6 帧",
+      "caption": "五次方缓动弧线由高空宽景平滑俯掠至 3D 模式主厅，主角正面微笑就位、零硬切零快闪。",
+      "url": "/shots/r43-entry-orbit-6frames.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1320-map1-r43-f03c8bf7-cinematic-orbit-feel-reinforce-public",
+      "width": 1600,
+      "height": 1272,
+      "size_kb": 504.0
+    },
     {
       "id": "r42-dossier-compare",
       "milestone": "R42",
@@ -768,6 +846,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r44-3d-weather-fade",
+      "milestone": "R44",
+      "build": "cb5823b7",
+      "title": "R44 · 真 3D 三房天光雾效与进场主厅丝滑淡入实录",
+      "caption": "USB 小米同版实录（cb5823b7）：晴空/落日/星夜三气候差异、20fps 进场淡入 6 帧、防守手动连叠加固与合作胜败双重开。",
+      "url": "/videos/r44-3d-weather-fade.mp4",
+      "poster_url": "/shots/r44-weather-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1350-map1-r44-cb5823b7-3d-weather-fade-combo-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 47.9,
+      "size_kb": 2346.3,
+      "size_mb": 2.29
+    },
+    {
+      "id": "r43-cinematic-orbit",
+      "milestone": "R43",
+      "build": "f03c8bf7",
+      "title": "R43 · 电影级进场环绕、单人手感与防守加固实录",
+      "caption": "USB 小米同版实录（f03c8bf7）：峡谷俯掠入厅环绕、主角正面微笑零快闪、三房弱点描边与爆顶/破冰彩蛋、连叠返材与木箱加固。",
+      "url": "/videos/r43-cinematic-orbit.mp4",
+      "poster_url": "/shots/r43-orbit-feel-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1320-map1-r43-f03c8bf7-cinematic-orbit-feel-reinforce-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 41.6,
+      "size_kb": 1787.1,
+      "size_mb": 1.75
+    },
     {
       "id": "r42-dossier-hud",
       "milestone": "R42",
