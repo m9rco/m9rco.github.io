@@ -10,21 +10,60 @@
   "hero": {
     "milestone": "R49b",
     "build": "25bd28c5",
-    "url": "/shots/r48-glare-fix-compare.jpg",
+    "url": "/shots/r49-polish-fixes-collage.jpg",
     "width": 1600,
-    "height": 1268,
-    "alt": "R46b → R48c 消除 2/4 关刺眼光污染前后对照",
+    "height": 784,
+    "alt": "R49b 五大穿帮点清零细节对照拼图",
     "caption": "《把星火带回家》R49b 最新双端实拍 · USB 小米实测（25bd28c5）",
     "summary": "首关《把星火带回家》现已演进到 R49b（25bd28c5）：12 月 9 日 19:42 · 主图「地图名称001」R49b 深度细节打磨公开摘要",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public"
   },
   "counts": {
-    "screenshots_and_sheets": 71,
-    "videos": 20,
-    "screenshots_total_kb": 27387.4,
-    "videos_total_mb": 35.82
+    "screenshots_and_sheets": 74,
+    "videos": 21,
+    "screenshots_total_kb": 28278.2,
+    "videos_total_mb": 36.48
   },
   "screenshots": [
+    {
+      "id": "r49-water-sling-collage",
+      "milestone": "R49b",
+      "build": "25bd28c5",
+      "kind": "sequence-sheet",
+      "title": "R49b 峡谷活水、贴身弹弓与五关阶梯深度打磨六格拼图",
+      "caption": "40 处瀑布/水纹/断板/旗帜活水随季节联动，蛋仔贴弓深棕皮兜与双向弯叉、7 点技能色引导抛物线，第 2 关真双塔与第 4/5 关巡防铁盾阶梯复杂度。",
+      "url": "/shots/r49-water-sling-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public",
+      "width": 1600,
+      "height": 532,
+      "size_kb": 291.9
+    },
+    {
+      "id": "r49-polish-fixes-collage",
+      "milestone": "R49b",
+      "build": "25bd28c5",
+      "kind": "comparison-sheet",
+      "title": "R49b 五大穿帮点清零细节对照拼图",
+      "caption": "3/4/5 关冰墙与炸药箱透光净空、猪王血条完整落框、移除孤星芒、切技暗岩迷你胶囊与四季关卡名统一。",
+      "url": "/shots/r49-polish-fixes-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public",
+      "width": 1600,
+      "height": 784,
+      "size_kb": 352.7
+    },
+    {
+      "id": "r49-coop-regression-collage",
+      "milestone": "R49b",
+      "build": "25bd28c5",
+      "kind": "sequence-sheet",
+      "title": "R49b 合作胜败结算与双重开六格回归实拍拼图",
+      "caption": "同版双场实拍覆盖胜卡、失败卡与胜败双重开复位，718 条机内日志零错零警，跨局金币余额完整保留。",
+      "url": "/shots/r49-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public",
+      "width": 1600,
+      "height": 532,
+      "size_kb": 246.2
+    },
     {
       "id": "r48-glare-fix-compare",
       "milestone": "R48c",
@@ -950,6 +989,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r49-live-keyframes",
+      "milestone": "R49b",
+      "build": "25bd28c5",
+      "title": "R49b · 峡谷活水、贴身弹弓与五关阶梯关键帧实录",
+      "caption": "USB 小米同版两场真机实拍关键帧集锦（25bd28c5）：瀑布活水 T0/T2 对比、双向弯叉与拉弓瞄准、第 2 关真双塔、第 4 关巡防铁盾、第 5 关猪王终局与胜败双重开，718 条日志零错零警。",
+      "url": "/videos/r49-live-keyframes.mp4",
+      "poster_url": "/shots/r49-water-sling-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1942-map1-r49b-25bd28c5-deep-polish-water-handfeel-stages-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 48.0,
+      "size_kb": 676.7,
+      "size_mb": 0.66
+    },
     {
       "id": "r48-live-keyframes",
       "milestone": "R48c",
