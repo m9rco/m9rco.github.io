@@ -10,21 +10,47 @@
   "hero": {
     "milestone": "R47",
     "build": "a009d2f7",
-    "url": "/shots/r46-5stages-climate-compare.jpg",
+    "url": "/shots/r47-campaign-frost-collage.jpg",
     "width": 1600,
     "height": 1338,
-    "alt": "R46b 五关阶梯难度与五套真 3D 气候对照拼图",
+    "alt": "R47 闯关星级首通赏金与星夜冰冠霜裂连爆六格拼图",
     "caption": "《把星火带回家》R47 最新双端实拍 · USB 小米实测（a009d2f7）",
     "summary": "首关《把星火带回家》现已演进到 R47（a009d2f7）：- 首次通关第 1–5 关分别额外获赠 40 / 60 / 80 / 100 / 150 首通赏金，五关全通再领 200 金币制霸大奖；",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-09-1655-map1-r47-a009d2f7-campaign-stars-boss-p2-skill-vfx-domino-public"
   },
   "counts": {
-    "screenshots_and_sheets": 66,
+    "screenshots_and_sheets": 68,
     "videos": 18,
-    "screenshots_total_kb": 24841.9,
+    "screenshots_total_kb": 25871.3,
     "videos_total_mb": 34.57
   },
   "screenshots": [
+    {
+      "id": "r47-campaign-frost-collage",
+      "milestone": "R47",
+      "build": "a009d2f7",
+      "kind": "comparison-sheet",
+      "title": "R47 闯关星级首通赏金与星夜冰冠霜裂连爆六格拼图",
+      "caption": "1 关一发三星 640 分首通后，大厅显示闯关进度 1/5 · 3/15★；3 关星夜冰冠顶梁稳固，亲手一发霜裂触发穿透、多米诺与双连锁炸药拿下 1080 分三星。",
+      "url": "/shots/r47-campaign-frost-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1655-map1-r47-a009d2f7-campaign-stars-boss-p2-skill-vfx-domino-public",
+      "width": 1600,
+      "height": 1338,
+      "size_kb": 505.4
+    },
+    {
+      "id": "r47-coop-regression-collage",
+      "milestone": "R47",
+      "build": "a009d2f7",
+      "kind": "sequence-sheet",
+      "title": "R47 合作胜败结算与双重开六格实拍拼图",
+      "caption": "合作一发三星 640 分暗金胜卡与三发落谷暗金绯红败卡，胜败后重开完整复原塔、四技与满弹并保留跨局金币余额。",
+      "url": "/shots/r47-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1655-map1-r47-a009d2f7-campaign-stars-boss-p2-skill-vfx-domino-public",
+      "width": 1600,
+      "height": 1338,
+      "size_kb": 524.0
+    },
     {
       "id": "r46-5stages-climate-compare",
       "milestone": "R46b",
