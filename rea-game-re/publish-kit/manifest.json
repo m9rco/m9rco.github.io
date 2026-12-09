@@ -1,6 +1,6 @@
 {
-  "schema_version": 4,
-  "generated_at": "2026-12-09 17:40 BJT",
+  "schema_version": 5,
+  "generated_at": "2026-12-09 20:07 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
@@ -269,6 +269,74 @@
       "eggy_name": "04_theme_eggy_squad_anthem_eggy_60s.mp3",
       "eggy_duration_s": 59.65,
       "eggy_size_kb": 816.5
+    },
+    {
+      "id": "05_mureka9_kawaii_arcade",
+      "title": "05 · 元气蛋仔街机卡哇伊舞曲【Mureka-9 新模候选 · 纯音乐】",
+      "badge": "Mureka-9 · 142 BPM 元气街机",
+      "recommended": true,
+      "description": "Mureka-Music-v9 生成 142 BPM 超欢快卡哇伊游戏街机纯音 BGM：木琴铃音跃动开局 + Q弹 Future-Bass 碎拍合成器与铜管点缀，节奏感极强且已精切去除末尾 AI 水印。",
+      "prompt": "Super bright cheerful upbeat kawaii anime party game BGM, 142 BPM, lively synth lead, bouncy electro-pop drums, joyful glittering chimes, carefree happy mood, modern arcade dance groove",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/05_bgm_mureka9_kawaii_arcade_full.mp3",
+      "full_name": "05_bgm_mureka9_kawaii_arcade_full.mp3",
+      "full_duration_s": 147.5,
+      "full_size_kb": 2305.8,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/05_bgm_mureka9_kawaii_arcade_eggy_60s.mp3",
+      "eggy_name": "05_bgm_mureka9_kawaii_arcade_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "06_mureka9_sunshine_chiptune",
+      "title": "06 · 蛋仔晴空尤克里里泡泡浴【Mureka-9 新模候选 · 纯音乐】",
+      "badge": "Mureka-9 · 136 BPM 阳光口哨",
+      "recommended": false,
+      "description": "Mureka-Music-v9 生成 136 BPM 灿烂晴空派对风：清脆尤克里里扫弦 + 快乐口哨主旋律 + 木琴跳音与击掌鼓点，轻松阳光治愈感拉满，适合日常休闲地图循环。",
+      "prompt": "Ultra cheerful radiant sunny Japanese anime game soundtrack, 136 BPM, bright acoustic ukulele strums blended with sparkly 8-bit chiptune melody, cute xylophone and toy flute hook, bouncy handclap groove, energetic happy skipping rhythm, pure carefree sunshine vibes, crisp studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/06_bgm_mureka9_sunshine_chiptune_full.mp3",
+      "full_name": "06_bgm_mureka9_sunshine_chiptune_full.mp3",
+      "full_duration_s": 151.9,
+      "full_size_kb": 2374.3,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/06_bgm_mureka9_sunshine_chiptune_eggy_60s.mp3",
+      "eggy_name": "06_bgm_mureka9_sunshine_chiptune_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "07_mureka9_carnival_bounce",
+      "title": "07 · 暴走马戏团铜管Bounce【Mureka-9 新模候选 · 纯音乐】",
+      "badge": "Mureka-9 · 144 BPM 嘉年华整活",
+      "recommended": false,
+      "description": "Mureka-Music-v9 生成 144 BPM 高能狂欢嘉年华 BGM：亮丽铜管号角开场配 Slap Bass 弹跳贝斯，穿插搞怪弹簧音效与 Future-Bounce Drop，适合红蓝抢滩与整活混乱对局！",
+      "prompt": "Joyful high-energy carnival party dance game BGM, 144 BPM, celebratory bright brass horn fanfares, super bouncy future bounce drop, sparkling glockenspiel arpeggios, infectious clap-beat drums, playful slap-bass groove, thrilling hilarious cheerful mood, loud crisp master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/07_bgm_mureka9_carnival_bounce_full.mp3",
+      "full_name": "07_bgm_mureka9_carnival_bounce_full.mp3",
+      "full_duration_s": 86.3,
+      "full_size_kb": 1349.4,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/07_bgm_mureka9_carnival_bounce_eggy_60s.mp3",
+      "eggy_name": "07_bgm_mureka9_carnival_bounce_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "08_mureka9_genki_jpop",
+      "title": "08 · 全员出击元气动漫OP【Mureka-9 新模候选 · 纯音乐】",
+      "badge": "Mureka-9 · 154 BPM 高燃元气",
+      "recommended": true,
+      "description": "Mureka-Music-v9 生成 154 BPM 高燃元气日系动漫 OP 风格：亮丽电钢和弦 + 高扬悦耳合成器主音 + 欢呼击掌鼓点，冲刺感与爽感极足，适合高能闯关 / 连击爆塔高潮！",
+      "prompt": "High-spirited genki J-Pop electronic anime game opening instrumental, 154 BPM, bright sparkling electric piano chords, soaring super-catchy melodic synth lead, upbeat energetic pop drums, happy handclaps, victorious sunny adrenaline boost, studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/08_bgm_mureka9_genki_jpop_full.mp3",
+      "full_name": "08_bgm_mureka9_genki_jpop_full.mp3",
+      "full_duration_s": 186.0,
+      "full_size_kb": 2907.4,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/08_bgm_mureka9_genki_jpop_eggy_60s.mp3",
+      "eggy_name": "08_bgm_mureka9_genki_jpop_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
     }
   ],
   "copy": {
@@ -374,13 +442,13 @@
       },
       {
         "label": "自定义音频上传限制",
-        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v4 全部 4 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v5 全部 8 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
       }
     ]
   },
   "totals": {
     "images_count": 19,
-    "audio_tracks": 4,
-    "dir_total_mb": 16.25
+    "audio_tracks": 8,
+    "dir_total_mb": 27.97
   }
 }
