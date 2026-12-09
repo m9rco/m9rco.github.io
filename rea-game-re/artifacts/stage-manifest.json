@@ -1,30 +1,69 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R47",
-  "latest_verified_build": "a009d2f7",
+  "latest_verified_milestone": "R49b",
+  "latest_verified_build": "25bd28c5",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R47",
-    "build": "a009d2f7",
-    "url": "/shots/r47-campaign-frost-collage.jpg",
+    "milestone": "R49b",
+    "build": "25bd28c5",
+    "url": "/shots/r48-glare-fix-compare.jpg",
     "width": 1600,
-    "height": 1338,
-    "alt": "R47 闯关星级首通赏金与星夜冰冠霜裂连爆六格拼图",
-    "caption": "《把星火带回家》R47 最新双端实拍 · USB 小米实测（a009d2f7）",
-    "summary": "首关《把星火带回家》现已演进到 R47（a009d2f7）：- 首次通关第 1–5 关分别额外获赠 40 / 60 / 80 / 100 / 150 首通赏金，五关全通再领 200 金币制霸大奖；",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-1655-map1-r47-a009d2f7-campaign-stars-boss-p2-skill-vfx-domino-public"
+    "height": 1268,
+    "alt": "R46b → R48c 消除 2/4 关刺眼光污染前后对照",
+    "caption": "《把星火带回家》R49b 最新双端实拍 · USB 小米实测（25bd28c5）",
+    "summary": "首关《把星火带回家》现已演进到 R49b（25bd28c5）：12 月 9 日 19:42 · 主图「地图名称001」R49b 深度细节打磨公开摘要",
+    "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public"
   },
   "counts": {
-    "screenshots_and_sheets": 68,
-    "videos": 18,
-    "screenshots_total_kb": 25871.3,
-    "videos_total_mb": 34.57
+    "screenshots_and_sheets": 71,
+    "videos": 20,
+    "screenshots_total_kb": 27387.4,
+    "videos_total_mb": 35.82
   },
   "screenshots": [
+    {
+      "id": "r48-glare-fix-compare",
+      "milestone": "R48c",
+      "build": "048a602a",
+      "kind": "comparison-sheet",
+      "title": "R46b → R48c 消除 2/4 关刺眼光污染前后对照",
+      "caption": "回调环境光与辉光阈值、撤除高饱和橙黄滤镜与浓雾后，2/4/5 关崖壁回归温润立体阴影，弹弓、蛋仔、塔块与炸药箱锐利可读不晃眼。",
+      "url": "/shots/r48-glare-fix-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public",
+      "width": 1600,
+      "height": 1268,
+      "size_kb": 543.0
+    },
+    {
+      "id": "r48-seasons-6env-collage",
+      "milestone": "R48c",
+      "build": "048a602a",
+      "kind": "sequence-sheet",
+      "title": "R48c 全图 95 处植被四季六境六格实拍拼图",
+      "caption": "盛夏主厅与对抗 / 春樱木堡 / 金秋双塔 / 凛冬冰堡 / 红枫赤峡 / 寒松雷堡，阔叶与松柏混交林每进一关呈现鲜明季节生态。",
+      "url": "/shots/r48-seasons-6env-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public",
+      "width": 1600,
+      "height": 1268,
+      "size_kb": 540.6
+    },
+    {
+      "id": "r48-coop-regression-collage",
+      "milestone": "R48c",
+      "build": "048a602a",
+      "kind": "sequence-sheet",
+      "title": "R48c 合作胜败结算与双重开六格回归实拍拼图",
+      "caption": "春樱 1 关一发三星 670 分 +376 金币、三发落谷失败卡与胜败双重开全过，跨局金币余额完整保留。",
+      "url": "/shots/r48-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public",
+      "width": 1600,
+      "height": 1268,
+      "size_kb": 432.5
+    },
     {
       "id": "r47-campaign-frost-collage",
       "milestone": "R47",
@@ -911,6 +950,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r48-live-keyframes",
+      "milestone": "R48c",
+      "build": "048a602a",
+      "title": "R48c · 四季六境与零光污染关键帧实录",
+      "caption": "USB 小米同版两场真机实拍关键帧集锦（048a602a）：盛夏主厅、春樱/金秋/凛冬/红枫/寒松五关四季实时换装与零光污染崖壁，1 发三星 670 分、失败卡与双重开，705 条日志零错零警。",
+      "url": "/videos/r48-live-keyframes.mp4",
+      "poster_url": "/shots/r48-glare-fix-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1842-map1-r48c-048a602a-glare-fix-seasonal-vegetation-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 41.0,
+      "size_kb": 677.1,
+      "size_mb": 0.66
+    },
+    {
+      "id": "r47-live-keyframes",
+      "milestone": "R47",
+      "build": "a009d2f7",
+      "title": "R47 · 闯关星级、猪王狂怒与四技视效关键帧实录",
+      "caption": "USB 小米同版两场真机实拍关键帧集锦（a009d2f7）：1 关首通赏金 640 分、大厅进度星标、星夜冰冠平梁与霜裂亲手连爆、猪王血条二阶段、工坊三连升级与胜败双重开，946 条日志零错零警。",
+      "url": "/videos/r47-live-keyframes.mp4",
+      "poster_url": "/shots/r47-campaign-frost-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-09-1655-map1-r47-a009d2f7-campaign-stars-boss-p2-skill-vfx-domino-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 43.0,
+      "size_kb": 601.5,
+      "size_mb": 0.59
+    },
     {
       "id": "r46b-live-keyframes",
       "milestone": "R46b",
