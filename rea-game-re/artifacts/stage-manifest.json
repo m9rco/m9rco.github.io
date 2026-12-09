@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R43",
-  "latest_verified_build": "f03c8bf7",
+  "latest_verified_milestone": "R44",
+  "latest_verified_build": "cb5823b7",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R43",
-    "build": "f03c8bf7",
+    "milestone": "R44",
+    "build": "cb5823b7",
     "url": "/shots/r42-dossier-compare.jpg",
     "width": 1600,
     "height": 1274,
     "alt": "R41b → R42 白底气泡升暗金战术档案卡前后对照",
-    "caption": "《把星火带回家》R43 最新双端实拍 · USB 小米实测（f03c8bf7）",
-    "summary": "首关《把星火带回家》现已演进到 R43（f03c8bf7）：主图「地图名称001」电影级进场环绕镜头、单人手感深雕与防守加固连击升级摘要（2026-12-09）",
+    "caption": "《把星火带回家》R44 最新双端实拍 · USB 小米实测（cb5823b7）",
+    "summary": "首关《把星火带回家》现已演进到 R44（cb5823b7）：明亮清爽的晴空晨光与碧蓝溪流，前门炸药箱亮起醒目暖金描边；",
     "evidence_url": "/src/project/week/evidence/2026-12-09-1248-map1-r42-15a20520-fright-night-dark-dossiers-public"
   },
   "counts": {
