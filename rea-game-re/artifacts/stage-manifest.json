@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R46b",
-  "latest_verified_build": "566b0640",
+  "latest_verified_milestone": "R47",
+  "latest_verified_build": "a009d2f7",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R46b",
-    "build": "566b0640",
+    "milestone": "R47",
+    "build": "a009d2f7",
     "url": "/shots/r46-5stages-climate-compare.jpg",
     "width": 1600,
     "height": 1338,
     "alt": "R46b 五关阶梯难度与五套真 3D 气候对照拼图",
-    "caption": "《把星火带回家》R46b 最新双端实拍 · USB 小米实测（566b0640）",
-    "summary": "首关《把星火带回家》现已演进到 R46b（566b0640）：- 电脑端 14 项全量自动校验与 171 个界面节点对齐巡检全部零报错通过，手机端完成最新正式版四端同步与两场全流程实拍（覆盖五关阶梯、现场逐一点击切换爆裂/霜裂/陨石蛋、工坊无裁切显示与 60 币升级冲刺蛋至 2 级、一发三星赚取 309 金币及重开。",
+    "caption": "《把星火带回家》R47 最新双端实拍 · USB 小米实测（a009d2f7）",
+    "summary": "首关《把星火带回家》现已演进到 R47（a009d2f7）：- 首次通关第 1–5 关分别额外获赠 40 / 60 / 80 / 100 / 150 首通赏金，五关全通再领 200 金币制霸大奖；",
     "evidence_url": "/src/project/week/evidence/2026-12-09-1620-map1-r46b-566b0640-polish-and-chain-tnt-fix-public"
   },
   "counts": {
