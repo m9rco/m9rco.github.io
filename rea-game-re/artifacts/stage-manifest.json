@@ -1,30 +1,69 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R67c",
-  "latest_verified_build": "704a5bfa",
+  "latest_verified_milestone": "R68d",
+  "latest_verified_build": "47ee9677",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R67c",
-    "build": "704a5bfa",
-    "url": "/shots/r67c-chapters-tabs-showcase.jpg",
-    "width": 1600,
-    "height": 600,
-    "alt": "R67c 三章分页真机直点切换 × 第 6 关 / 第 15 关实拍总览",
-    "caption": "《把星火带回家》R67c 最新双端实拍 · USB 小米实测（704a5bfa）",
-    "summary": "首关《把星火带回家》现已演进到 R67c（704a5bfa）：- 三章真机切换与第 6/15 关 6 格总览：见[阶段产物与录屏](/guide/artifacts)中的「R67c 三章分页真机直点切换 × 第 6 关 / 第 15 关实拍总览」。",
-    "evidence_url": "/src/project/week/evidence/2026-12-10-1532-map1-r67c-704a5bfa-chapter-tabs-fix32-closure-public"
+    "milestone": "R68d",
+    "build": "47ee9677",
+    "url": "/shots/r68d-dual-firstshot-showcase.jpg",
+    "width": 2400,
+    "height": 1080,
+    "alt": "R68d 大厅首屏聚焦 × 青色叉口错位 × 首发结算/重开双端总览",
+    "caption": "《把星火带回家》R68d 最新双端实拍 · USB 小米实测（47ee9677）",
+    "summary": "首关《把星火带回家》现已演进到 R68d（47ee9677）：- 玩家视角：从大厅「进入闯关」直达开局，青色叉口蛋与金色购物车明显错位；宽视口首发 210 分、窄视口一发三星 1290 分，同版手机首撞 95 分、弹量 3→2，续发通关 620 分并可「再来一次」完整复位。",
+    "evidence_url": "/src/project/week/evidence/2026-12-10-2100-map1-r68d-47ee9677-coldstart-cyan-stagger-public"
   },
   "counts": {
-    "screenshots_and_sheets": 96,
-    "videos": 27,
-    "screenshots_total_kb": 35323.0,
-    "videos_total_mb": 52.52
+    "screenshots_and_sheets": 99,
+    "videos": 29,
+    "screenshots_total_kb": 36329.0,
+    "videos_total_mb": 58.61
   },
   "screenshots": [
+    {
+      "id": "r68d-dual-firstshot-showcase",
+      "milestone": "R68d",
+      "build": "47ee9677",
+      "kind": "comparison-sheet",
+      "title": "R68d 大厅首屏聚焦 × 青色叉口错位 × 首发结算/重开双端总览",
+      "caption": "同版双端四格实拍：大厅「进入闯关」第 0 帧优先显现、电光青叉口蛋与左上金车明显错位，小米真指首撞 95 分（弹量 3→2）、通关 620 分并「再来一次」完整复位。",
+      "url": "/shots/r68d-dual-firstshot-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-2100-map1-r68d-47ee9677-coldstart-cyan-stagger-public",
+      "width": 2400,
+      "height": 1080,
+      "size_kb": 655.8
+    },
+    {
+      "id": "r68d-phone-s1-aim",
+      "milestone": "R68d",
+      "build": "47ee9677",
+      "kind": "screenshot",
+      "title": "R68d 第 1 关电光青叉口蛋与金车错位瞄准实拍",
+      "caption": "USB 小米同版冷开进入第 1 关：青色叉口蛋与左上原生金车拉开对角间距，导向文字与聚焦环清晰可读。",
+      "url": "/shots/r68d-phone-s1-aim.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-2100-map1-r68d-47ee9677-coldstart-cyan-stagger-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 225.7
+    },
+    {
+      "id": "r68d-phone-win-620",
+      "milestone": "R68d",
+      "build": "47ee9677",
+      "kind": "win-panel",
+      "title": "R68d 小米真指连续四发通关 620 分结算实拍",
+      "caption": "真机连续触控从首撞 95 分打到通关成功 620 分并解锁星火魔鬼蛋，余额 257 保留。",
+      "url": "/shots/r68d-phone-win-620.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-2100-map1-r68d-47ee9677-coldstart-cyan-stagger-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 124.5
+    },
     {
       "id": "r68-boss-throne-wide",
       "milestone": "R68",
@@ -1275,6 +1314,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r68d-lobby-first-shot",
+      "milestone": "R68d",
+      "build": "47ee9677",
+      "title": "R68d · 大厅冷开到电光青叉口首发 95 分真机连续实录",
+      "caption": "USB 小米同版连续真触控实录（47ee9677）：从大厅第 0 帧读到「进入闯关」，找到电光青叉口蛋并真指直拖，首撞破顶 95 分、弹量 3→2 后小跳重装。",
+      "url": "/videos/r68d-lobby-first-shot.mp4",
+      "poster_url": "/shots/r68d-dual-firstshot-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-2100-map1-r68d-47ee9677-coldstart-cyan-stagger-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 21.5,
+      "size_kb": 1755.2,
+      "size_mb": 1.71
+    },
+    {
+      "id": "r68d-lobby-to-restart",
+      "milestone": "R68d",
+      "build": "47ee9677",
+      "title": "R68d · 大厅冷开→首发→通关 620 分→再来一次全复位 65 秒真机实录",
+      "caption": "USB 小米同版连续真触控实录（47ee9677）：65 秒完整走完大厅冷开、电光青叉口首撞 95 分、续发通关 620 分与点击「再来一次」完整复位。",
+      "url": "/videos/r68d-lobby-to-restart.mp4",
+      "poster_url": "/shots/r68d-dual-firstshot-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-2100-map1-r68d-47ee9677-coldstart-cyan-stagger-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 65.0,
+      "size_kb": 4472.2,
+      "size_mb": 4.37
+    },
     {
       "id": "r66-coop-stage1-play",
       "milestone": "R66",
