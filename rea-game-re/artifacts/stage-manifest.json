@@ -10,21 +10,60 @@
   "hero": {
     "milestone": "R59c",
     "build": "044daeb3",
-    "url": "/shots/r53-water-ice-showcase.jpg",
+    "url": "/shots/r59-ux-inkwash-showcase.jpg",
     "width": 1600,
-    "height": 1670,
-    "alt": "R53b 官方动态瀑布、顺流活水与凛冬七块浮冰实机总览",
+    "height": 872,
+    "alt": "R59c 十大交互与全界面水墨表现层九格实机总览",
     "caption": "《把星火带回家》R59c 最新双端实拍 · USB 小米实测（044daeb3）",
     "summary": "首关《把星火带回家》现已演进到 R59c（044daeb3）：12 月 10 日 08:40 · 主图「扯蛋大弹弓」十大交互重塑与全界面水墨表现层全面精修公开摘要",
-    "evidence_url": "/src/project/week/evidence/2026-12-09-2346-map1-r53b-41ec7d01-audio-stop-splash-official-wf-winter-ice-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-10-0840-map1-r59c-044daeb3-ux-inkwash-presentation-overhaul-public"
   },
   "counts": {
-    "screenshots_and_sheets": 83,
+    "screenshots_and_sheets": 86,
     "videos": 25,
-    "screenshots_total_kb": 31418.6,
+    "screenshots_total_kb": 32519.2,
     "videos_total_mb": 50.91
   },
   "screenshots": [
+    {
+      "id": "r59-ux-inkwash-showcase",
+      "milestone": "R59c",
+      "build": "044daeb3",
+      "kind": "comparison-sheet",
+      "title": "R59c 十大交互与全界面水墨表现层九格实机总览",
+      "caption": "同版双端实拍：主厅水墨大钮扩容与切边音效、全站玄墨实底弹窗与洁净蓝天、七日签到解锁爆裂蛋、五关秘宝金箱、2D 侧视 45 秒单键筑城、3D 嘲讽厨师猪与皇冠猪王、左下角拉弓轮盘与直拖瞄准共存。",
+      "url": "/shots/r59-ux-inkwash-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-0840-map1-r59c-044daeb3-ux-inkwash-presentation-overhaul-public",
+      "width": 1600,
+      "height": 872,
+      "size_kb": 480.7
+    },
+    {
+      "id": "r59-presentation-before-after",
+      "milestone": "R59c",
+      "build": "044daeb3",
+      "kind": "comparison-sheet",
+      "title": "R54 → R59c 十大交互与表现层精修前后实机对照",
+      "caption": "同一 USB 小米实机前后对照：大钮光晕指引、弹窗实底化、空喇叭清零、爆裂蛋平衡与签到解锁、秘宝金箱、单键筑城、3D 猪仔与拉弓轮盘的逐项落地。",
+      "url": "/shots/r59-presentation-before-after.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-0840-map1-r59c-044daeb3-ux-inkwash-presentation-overhaul-public",
+      "width": 1600,
+      "height": 862,
+      "size_kb": 358.2
+    },
+    {
+      "id": "r59-coop-regression-collage",
+      "milestone": "R59c",
+      "build": "044daeb3",
+      "kind": "sequence-sheet",
+      "title": "R59c 小米双场 18 帧合作回归与胜败重开闭环",
+      "caption": "同版双场实拍覆盖七日签到领奖、2D 单键连叠筑城、轮盘满力触发猪仔惊恐、凛冬浮冰与寒松皇冠猪王，以及春樱一发三星 670 分 +376 金币、三发落谷失败与胜败双重开；两场机内日志合计 1,035 条零错零警。",
+      "url": "/shots/r59-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-0840-map1-r59c-044daeb3-ux-inkwash-presentation-overhaul-public",
+      "width": 1600,
+      "height": 602,
+      "size_kb": 261.7
+    },
     {
       "id": "r53-water-ice-showcase",
       "milestone": "R53b",
