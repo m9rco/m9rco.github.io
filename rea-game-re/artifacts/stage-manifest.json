@@ -1,30 +1,69 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R59c",
-  "latest_verified_build": "044daeb3",
+  "latest_verified_milestone": "R66",
+  "latest_verified_build": "f7a33931",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R59c",
-    "build": "044daeb3",
-    "url": "/shots/r59-ux-inkwash-showcase.jpg",
+    "milestone": "R66",
+    "build": "f7a33931",
+    "url": "/shots/r66-full-showcase-collage.jpg",
     "width": 1600,
-    "height": 872,
-    "alt": "R59c 十大交互与全界面水墨表现层九格实机总览",
-    "caption": "《把星火带回家》R59c 最新双端实拍 · USB 小米实测（044daeb3）",
-    "summary": "首关《把星火带回家》现已演进到 R59c（044daeb3）：12 月 10 日 08:40 · 主图「扯蛋大弹弓」十大交互重塑与全界面水墨表现层全面精修公开摘要",
-    "evidence_url": "/src/project/week/evidence/2026-12-10-0840-map1-r59c-044daeb3-ux-inkwash-presentation-overhaul-public"
+    "height": 646,
+    "alt": "R66 终章封箱全特性双端实机六格总览（15 关 Lv.1 / A/B 变体 / 集邮 / VS 机关）",
+    "caption": "《把星火带回家》R66 最新双端实拍 · USB 小米实测（f7a33931）",
+    "summary": "首关《把星火带回家》现已演进到 R66（f7a33931）：12 月 10 日 13:15 · 主图「扯蛋大弹弓」A/B 防背板变体、全 15 关 1 级调平、24 邮票与 VS 机关双端封箱公开摘要",
+    "evidence_url": "/src/project/week/evidence/2026-12-10-1315-map1-r66-f7a33931-dual-final-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 86,
-    "videos": 25,
-    "screenshots_total_kb": 32519.2,
-    "videos_total_mb": 50.91
+    "screenshots_and_sheets": 89,
+    "videos": 27,
+    "screenshots_total_kb": 33394.6,
+    "videos_total_mb": 52.52
   },
   "screenshots": [
+    {
+      "id": "r66-full-showcase-collage",
+      "milestone": "R66",
+      "build": "f7a33931",
+      "kind": "comparison-sheet",
+      "title": "R66 终章封箱全特性双端实机六格总览（15 关 Lv.1 / A/B 变体 / 集邮 / VS 机关）",
+      "caption": "同版双端实拍：24 张整活集邮卡册（1/24）、1 关 Lv.1 一发三星 1240 分（+590 金币/返弹/秘宝）、新开局 A→B 自动换阵、5 关 4 牌 Boss、VS 蓝队 2D 机关布防与红队峡谷实战。",
+      "url": "/shots/r66-full-showcase-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1315-map1-r66-f7a33931-dual-final-closure-public",
+      "width": 1600,
+      "height": 646,
+      "size_kb": 333.5
+    },
+    {
+      "id": "r66-variant-ab-compare",
+      "milestone": "R66",
+      "build": "f7a33931",
+      "kind": "comparison-sheet",
+      "title": "R66 锚点关 A/B 防背板双母版真机同场景切换对照",
+      "caption": "USB 小米实拍第 1 关默认母版 A（春樱木堡）与新开局自动切换变体 B（春樱阁[B]）：重排前哨冰冠与屋顶 TNT，同局重开锁种不变、新局随机换阵。",
+      "url": "/shots/r66-variant-ab-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1315-map1-r66-f7a33931-dual-final-closure-public",
+      "width": 1600,
+      "height": 484,
+      "size_kb": 237.9
+    },
+    {
+      "id": "r66-coop-regression-collage",
+      "milestone": "R66",
+      "build": "f7a33931",
+      "kind": "sequence-sheet",
+      "title": "R66 电脑 59 项门禁与小米三场 1,339 条日志零错零警闭环拼图",
+      "caption": "覆盖三章大厅、攻防蓝队翻转、母版 A 三星 1240 分与三场机内运行日志（589 + 525 + 225 = 1,339 条零错误零警告）。",
+      "url": "/shots/r66-coop-regression-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1315-map1-r66-f7a33931-dual-final-closure-public",
+      "width": 1600,
+      "height": 646,
+      "size_kb": 304.0
+    },
     {
       "id": "r59-ux-inkwash-showcase",
       "milestone": "R59c",
@@ -1145,6 +1184,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r66-coop-stage1-play",
+      "milestone": "R66",
+      "build": "f7a33931",
+      "title": "R66 · 第 1 关 Lv.1 一发三星 1240 分实机录屏",
+      "caption": "USB 小米同版连续 18.06 秒 535 帧实录（f7a33931）：主厅集邮入口进入春樱第 1 关，Lv.1 初装一发三星拿下 1240 分（余弹+300 / 金币+590 / 破坏槽已返弹 / 秘宝 1/5）。",
+      "url": "/videos/r66-coop-stage1-play.mp4",
+      "poster_url": "/shots/r66-full-showcase-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1315-map1-r66-f7a33931-dual-final-closure-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 18.0,
+      "size_kb": 1042.0,
+      "size_mb": 1.02
+    },
+    {
+      "id": "r66-vs-2d-traps",
+      "milestone": "R66",
+      "build": "f7a33931",
+      "title": "R66 · VS 蓝队 2D 机关布防转红队峡谷实战录屏",
+      "caption": "USB 小米同版连续 15.01 秒 424 帧实录（f7a33931）：蓝队 45 秒 2D 筑城部署弹性蹦床、偏转风扇、分散猪与气球急救并单键放块，随即锁定切入红队进攻实战。",
+      "url": "/videos/r66-vs-2d-traps.mp4",
+      "poster_url": "/shots/r66-full-showcase-collage.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1315-map1-r66-f7a33931-dual-final-closure-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 15.0,
+      "size_kb": 612.8,
+      "size_mb": 0.6
+    },
     {
       "id": "r50-live-showcase",
       "milestone": "R50",
