@@ -19,12 +19,25 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0238-map1-r68f-5ab85f78-camp1211-full-camp-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 109,
+    "screenshots_and_sheets": 110,
     "videos": 31,
-    "screenshots_total_kb": 37931.8,
+    "screenshots_total_kb": 38300.7,
     "videos_total_mb": 63.49
   },
   "screenshots": [
+    {
+      "id": "r68h-camp1211c-versus-review",
+      "milestone": "R68h",
+      "build": "585e6232",
+      "kind": "comparison-sheet",
+      "title": "R68h 自然对抗半场 / 终局 / 再战实拍对照",
+      "caption": "单台编辑器四角色实际建塔与拉弓四发后的三种画面：半场 35 比 295、蓝队 355 比 330 终局、再战回到筑城；结算牌上方无旧开战横幅。",
+      "url": "/shots/r68h-camp1211c-versus-review.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0612-map1-r68h-585e6232-natural-versus-finals-public",
+      "width": 1440,
+      "height": 1140,
+      "size_kb": 368.9
+    },
     {
       "id": "r68g-camp1211b-chain-compare",
       "milestone": "R68g",
