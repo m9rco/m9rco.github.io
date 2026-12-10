@@ -19,12 +19,77 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0238-map1-r68f-5ab85f78-camp1211-full-camp-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 104,
-    "videos": 30,
-    "screenshots_total_kb": 37117.2,
-    "videos_total_mb": 61.05
+    "screenshots_and_sheets": 109,
+    "videos": 31,
+    "screenshots_total_kb": 37931.8,
+    "videos_total_mb": 63.49
   },
   "screenshots": [
+    {
+      "id": "r68g-camp1211b-chain-compare",
+      "milestone": "R68g",
+      "build": "71907eb5",
+      "kind": "comparison-sheet",
+      "title": "R68g 窄屏连锁浮字修复前后对照",
+      "caption": "真机与前版同场景对照：爆破与秘宝奖励从越界叠字改为上下两行，完整数值留在屏内，得分与金币规则不变。",
+      "url": "/shots/r68g-camp1211b-chain-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0415-map1-r68g-71907eb5-narrow-chain-vs-clean-phone-restart-public",
+      "width": 1500,
+      "height": 690,
+      "size_kb": 186.2
+    },
+    {
+      "id": "r68g-camp1211b-narrow965-chain",
+      "milestone": "R68g",
+      "build": "71907eb5",
+      "kind": "screenshot",
+      "title": "R68g 964 × 773 极限窄屏双行连锁实拍",
+      "caption": "真机同版窄屏关键帧：上行 TNT 爆破与下行秘宝奖励垂直错开，数字完整入屏且通关木牌上方无残留黄条。",
+      "url": "/shots/r68g-camp1211b-narrow965-chain.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0415-map1-r68g-71907eb5-narrow-chain-vs-clean-phone-restart-public",
+      "width": 1600,
+      "height": 600,
+      "size_kb": 117.4
+    },
+    {
+      "id": "r68g-camp1211b-phone-chain",
+      "milestone": "R68g",
+      "build": "71907eb5",
+      "kind": "screenshot",
+      "title": "R68g 真机连锁双行浮字实拍",
+      "caption": "连续实录第 6.48 秒实帧：爆破与秘宝两行提示在手机屏内完整显示，没有互相遮挡。",
+      "url": "/shots/r68g-camp1211b-phone-chain.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0415-map1-r68g-71907eb5-narrow-chain-vs-clean-phone-restart-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 196.5
+    },
+    {
+      "id": "r68g-camp1211b-phone-restart",
+      "milestone": "R68g",
+      "build": "71907eb5",
+      "kind": "restart-screenshot",
+      "title": "R68g 真机点「再来一次」后同关复位",
+      "caption": "实点深青「再来一次」后仍留在春樱第 1 关，双猪、堡垒与装填蛋全部还原，右上复位为 0 分 3 弹。",
+      "url": "/shots/r68g-camp1211b-phone-restart.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0415-map1-r68g-71907eb5-narrow-chain-vs-clean-phone-restart-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 206.4
+    },
+    {
+      "id": "r68g-camp1211b-vs-finals",
+      "milestone": "R68g",
+      "build": "71907eb5",
+      "kind": "versus-panel",
+      "title": "R68g 对抗蓝胜面板上方无旧开战横幅",
+      "caption": "正常阶段切换回放的终局画面：旧的开战黄条与跑马灯已清除，结算面板干净显示。",
+      "url": "/shots/r68g-camp1211b-vs-finals.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0415-map1-r68g-71907eb5-narrow-chain-vs-clean-phone-restart-public",
+      "width": 1600,
+      "height": 600,
+      "size_kb": 108.1
+    },
     {
       "id": "r68f-camp1211-dual-showcase",
       "milestone": "R68f",
@@ -1379,6 +1444,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r68g-camp1211b-phone-s1-restart",
+      "milestone": "R68g",
+      "build": "71907eb5",
+      "title": "R68g · 真机一发三星→同关「再来一次」→再次命中 40 秒连续实录",
+      "caption": "USB 小米同版连续真触控原片：第 1 关真指一发 1290 分三星，点深青「再来一次」后同关复位 0 分 3 弹，再拖命中后 30 分 2 弹；全程留在春樱第 1 关，非静帧拼图。",
+      "url": "/videos/r68g-camp1211b-phone-s1-restart.mp4",
+      "poster_url": "/shots/r68g-camp1211b-chain-compare.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-0415-map1-r68g-71907eb5-narrow-chain-vs-clean-phone-restart-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 40.0,
+      "size_kb": 2505.2,
+      "size_mb": 2.45
+    },
     {
       "id": "r68f-camp1211-phone-full-cycle",
       "milestone": "R68f",
