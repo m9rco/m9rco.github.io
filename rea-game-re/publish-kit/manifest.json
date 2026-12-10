@@ -1,6 +1,6 @@
 {
-  "schema_version": 8,
-  "generated_at": "2026-12-09 23:15 BJT",
+  "schema_version": 9,
+  "generated_at": "2026-12-10 22:18 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
@@ -541,6 +541,74 @@
       "eggy_name": "20_bgm_mureka95_dnb_hyper_nexus_eggy_60s.mp3",
       "eggy_duration_s": 56.0,
       "eggy_size_kb": 766.5
+    },
+    {
+      "id": "21_mureka95_ab_accordion_capers",
+      "title": "21 · 愤怒弹弓巴尔干手风琴狂想【模仿《愤怒的小鸟》经典风 · 推荐】",
+      "badge": "Mureka-9.5 · 136 BPM 经典波尔卡摇滚",
+      "recommended": true,
+      "description": "精准致敬《愤怒的小鸟》经典配乐灵魂：小调巴尔干吉普赛断奏手风琴主旋律 + 大号 Oom-Pah 跃动低音，紧接强力失真摇滚电吉他与搞怪铜管高潮！既有经典物理弹弓神韵又够燃。",
+      "prompt": "Iconic playful minor-key Balkan gypsy polka-rock cartoon physics game main theme instrumental, 136 BPM, punchy staccato Russian accordion lead melody, bouncy tuba and pizzicato upright bass oom-pah, comical brass horn flourishes, crisp acoustic guitar chops kicking into energetic distorted rock guitar power chords and wild brass climax, mischievous thrilling slapstick swagger, studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/21_bgm_mureka95_ab_accordion_capers_full.mp3",
+      "full_name": "21_bgm_mureka95_ab_accordion_capers_full.mp3",
+      "full_duration_s": 193.9,
+      "full_size_kb": 3030.7,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/21_bgm_mureka95_ab_accordion_capers_eggy_60s.mp3",
+      "eggy_name": "21_bgm_mureka95_ab_accordion_capers_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "22_mureka95_bad_piggies_march",
+      "title": "22 · 捣蛋绿猪爵士大游行【模仿《捣蛋猪》经典风】",
+      "badge": "Mureka-9.5 · 124 BPM 绿猪摇摆爵士",
+      "recommended": false,
+      "description": "精准致敬《捣蛋猪》经典鬼畜爵士进行曲：鬼灵精怪单簧管独奏 + 搞怪长号「哇哇」滑音 + 大号行走低音与摇摆大乐队鼓点，听感就像绿猪在木箱堡垒里偷笑整活！",
+      "prompt": "Cheeky mischievous cartoonish ragtime brass jazz-swing game theme instrumental, 124 BPM, sprightly wailing clarinet lead, playful goofy trombone glissando wah-wahs, snappy walking tuba bassline, crisp woodblock ticks and tight big-band swing snare drums, cunning comical sneaky-to-chaotic build and triumphant big-band finale, bright clean studio master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/22_bgm_mureka95_bad_piggies_march_full.mp3",
+      "full_name": "22_bgm_mureka95_bad_piggies_march_full.mp3",
+      "full_duration_s": 206.4,
+      "full_size_kb": 3226.2,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/22_bgm_mureka95_bad_piggies_march_eggy_60s.mp3",
+      "eggy_name": "22_bgm_mureka95_bad_piggies_march_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "23_mureka95_ab_jungle_slingshot",
+      "title": "23 · 弹弓海岛冲浪摇滚冲锋【小鸟热带冒险铜管风】",
+      "badge": "Mureka-9.5 · 142 BPM 冲浪摇滚号角",
+      "recommended": false,
+      "description": "热带冲浪电吉他扫弦 × 部落战鼓 × 火热探戈手风琴与大铜管齐奏：保留《愤怒的小鸟》拉丁海岛冒险风味的同时加速加燃，非常适合连续过关狂轰节奏。",
+      "prompt": "High-energy tropical surf-rock meets Latin tango accordion action cartoon game BGM, 142 BPM, driving twangy surf electric guitar riffs, thunderous tribal tom drums, fiery staccato accordion and punchy brass section fanfares, playful cowbell and marimba fills, explosive cheerful adventure momentum from bar one, crisp wide master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/23_bgm_mureka95_ab_jungle_slingshot_full.mp3",
+      "full_name": "23_bgm_mureka95_ab_jungle_slingshot_full.mp3",
+      "full_duration_s": 180.4,
+      "full_size_kb": 2819.6,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/23_bgm_mureka95_ab_jungle_slingshot_eggy_60s.mp3",
+      "eggy_name": "23_bgm_mureka95_ab_jungle_slingshot_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "24_mureka95_ab_epic_castle_clash",
+      "title": "24 · 绿猪城堡史诗摇滚交响战【小鸟史诗 Boss 战★推荐】",
+      "badge": "Mureka-9.5 · 148 BPM 交响摇滚手风琴",
+      "recommended": true,
+      "description": "致敬《Angry Birds Epic》史诗攻城战：巴尔干疯癫小提琴与手风琴极速对飙，叠加轰鸣重金属摇滚吉他 Riff 与交响战鼓铜管齐鸣，兼具《愤怒的小鸟》标志性旋律质感与炸翻全场气势！",
+      "prompt": "Epic heroic symphonic Balkan gypsy-rock boss battle game instrumental, 148 BPM, furious minor-key violin fiddle and accordion duel over roaring symphonic strings, heavy pounding war drums and overdriven rock guitar riffs, monumental brass horn stabs and jaw-dropping action climax, badass comical cartoon warfare soundtrack, studio master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/24_bgm_mureka95_ab_epic_castle_clash_full.mp3",
+      "full_name": "24_bgm_mureka95_ab_epic_castle_clash_full.mp3",
+      "full_duration_s": 177.2,
+      "full_size_kb": 2769.8,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/24_bgm_mureka95_ab_epic_castle_clash_eggy_60s.mp3",
+      "eggy_name": "24_bgm_mureka95_ab_epic_castle_clash_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
     }
   ],
   "copy": {
@@ -646,13 +714,13 @@
       },
       {
         "label": "自定义音频上传限制",
-        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v8 全部 20 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v9 全部 24 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
       }
     ]
   },
   "totals": {
     "images_count": 19,
-    "audio_tracks": 20,
-    "dir_total_mb": 68.4
+    "audio_tracks": 24,
+    "dir_total_mb": 82.96
   }
 }
