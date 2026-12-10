@@ -1,30 +1,43 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R67b",
-  "latest_verified_build": "35a1c802",
+  "latest_verified_milestone": "R67c",
+  "latest_verified_build": "704a5bfa",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R67b",
-    "build": "35a1c802",
-    "url": "/shots/r67-slingshot-hud-showcase.jpg",
+    "milestone": "R67c",
+    "build": "704a5bfa",
+    "url": "/shots/r67c-chapters-tabs-showcase.jpg",
     "width": 1600,
-    "height": 862,
-    "alt": "R67b 弹弓实景引导与磨砂分层 HUD 九格全流程实机总览",
-    "caption": "《把星火带回家》R67b 最新双端实拍 · USB 小米实测（35a1c802）",
-    "summary": "首关《把星火带回家》现已演进到 R67b（35a1c802）：- 全流程 9 格实机总览：见[阶段产物与录屏](/guide/artifacts)中的「R67b 弹弓实景引导与磨砂分层 HUD 九格全流程实机总览」。",
-    "evidence_url": "/src/project/week/evidence/2026-12-10-1456-map1-r67b-35a1c802-slingshot-guide-frosted-hud-public"
+    "height": 600,
+    "alt": "R67c 三章分页真机直点切换 × 第 6 关 / 第 15 关实拍总览",
+    "caption": "《把星火带回家》R67c 最新双端实拍 · USB 小米实测（704a5bfa）",
+    "summary": "首关《把星火带回家》现已演进到 R67c（704a5bfa）：- 三章真机切换与第 6/15 关 6 格总览：见[阶段产物与录屏](/guide/artifacts)中的「R67c 三章分页真机直点切换 × 第 6 关 / 第 15 关实拍总览」。",
+    "evidence_url": "/src/project/week/evidence/2026-12-10-1532-map1-r67c-704a5bfa-chapter-tabs-fix32-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 92,
+    "screenshots_and_sheets": 93,
     "videos": 27,
-    "screenshots_total_kb": 34376.6,
+    "screenshots_total_kb": 34675.0,
     "videos_total_mb": 52.52
   },
   "screenshots": [
+    {
+      "id": "r67c-chapters-tabs-showcase",
+      "milestone": "R67c",
+      "build": "704a5bfa",
+      "kind": "comparison-sheet",
+      "title": "R67c 三章分页真机直点切换 × 第 6 关 / 第 15 关实拍总览",
+      "caption": "同版双端实拍：零椭圆磨砂主厅手指直点切换 I/II/III 章，第 II 章「6关盾蹦」红枫盾蹦与第 III 章「15外城」x6 起手弹量及 248 条零错零警日志闭环。",
+      "url": "/shots/r67c-chapters-tabs-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1532-map1-r67c-704a5bfa-chapter-tabs-fix32-closure-public",
+      "width": 1600,
+      "height": 600,
+      "size_kb": 298.4
+    },
     {
       "id": "r67-slingshot-hud-showcase",
       "milestone": "R67b",
