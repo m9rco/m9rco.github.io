@@ -19,12 +19,51 @@
     "evidence_url": "/src/project/week/evidence/2026-12-10-1532-map1-r67c-704a5bfa-chapter-tabs-fix32-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 93,
+    "screenshots_and_sheets": 96,
     "videos": 27,
-    "screenshots_total_kb": 34675.0,
+    "screenshots_total_kb": 35323.0,
     "videos_total_mb": 52.52
   },
   "screenshots": [
+    {
+      "id": "r68-boss-throne-wide",
+      "milestone": "R68",
+      "build": "ded7af78",
+      "kind": "screenshot",
+      "title": "R68 第 5 关露天 Boss 王座与承重阵真机广角",
+      "caption": "同版手机初拍：前堡承重阵、王座首领、悬吊摆锤和后崖猪同屏可见，未见横梁压顶或明显穿模。",
+      "url": "/shots/r68-boss-throne-wide.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1725-map1-r68-ded7af78-boss-comedy-zero-clip-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 245.4
+    },
+    {
+      "id": "r68-boss1-scout-peek",
+      "milestone": "R68",
+      "build": "ded7af78",
+      "kind": "screenshot",
+      "title": "R68 卡皮猪王掀澡盆侦察近景初拍",
+      "caption": "手机侦察镜头核对王座首领、澡盆道具与喜剧气泡的实际尺寸；精修候选已按这次初拍校准。",
+      "url": "/shots/r68-boss1-scout-peek.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1725-map1-r68-ded7af78-boss-comedy-zero-clip-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 201.0
+    },
+    {
+      "id": "r68-boss2-peek",
+      "milestone": "R68",
+      "build": "ded7af78",
+      "kind": "screenshot",
+      "title": "R68 蕉绿总监挂气球跑路侦察近景初拍",
+      "caption": "同版手机近景确认第 10 关王座与摆锤无压顶；初拍暴露的换模与挂件尺寸问题已进入视觉精修候选，终版实拍待补。",
+      "url": "/shots/r68-boss2-peek.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-10-1725-map1-r68-ded7af78-boss-comedy-zero-clip-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 201.6
+    },
     {
       "id": "r67c-chapters-tabs-showcase",
       "milestone": "R67c",
