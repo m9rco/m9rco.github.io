@@ -1,6 +1,6 @@
 {
-  "schema_version": 9,
-  "generated_at": "2026-12-10 22:18 BJT",
+  "schema_version": 10,
+  "generated_at": "2026-12-10 22:39 BJT",
   "images": [
     {
       "category": "covers_square_1x1",
@@ -609,6 +609,74 @@
       "eggy_name": "24_bgm_mureka95_ab_epic_castle_clash_eggy_60s.mp3",
       "eggy_duration_s": 56.0,
       "eggy_size_kb": 766.5
+    },
+    {
+      "id": "25_mureka95_balkan_synthwave_slingshot",
+      "title": "25 · 小鸟基因×未来电子弹跳【似鸟非鸟跨界 · 首选推荐】",
+      "badge": "Mureka-9.5 · 132 BPM 似鸟非鸟融合",
+      "recommended": true,
+      "description": "「一听就知道是小鸟那股狡黠味道，但瞬间变身未来电音神曲！」前 2 秒即以小调手风琴+拨弦弹跳勾起经典弹弓记忆，紧接切换丝滑 Future-Bounce 重低音与霓虹电音副旋律，新潮又对味。",
+      "prompt": "Clever modern electro-swing meets sleek future-bounce fusion inspired by minor-key Balkan gypsy cartoon slingshot capers, 132 BPM, opens immediately with cheeky staccato Russian accordion and bouncy pizzicato strings playing a sly Eastern-European polka motif, then fuses cleanly with modern future-bounce sub-bass, crisp snapping trap claps, and glossy neon synth counter-melodies, instantly nostalgic yet totally futuristic fresh, studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/25_bgm_mureka95_balkan_synthwave_slingshot_full.mp3",
+      "full_name": "25_bgm_mureka95_balkan_synthwave_slingshot_full.mp3",
+      "full_duration_s": 172.6,
+      "full_size_kb": 2698.0,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/25_bgm_mureka95_balkan_synthwave_slingshot_eggy_60s.mp3",
+      "eggy_name": "25_bgm_mureka95_balkan_synthwave_slingshot_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "26_mureka95_slingshot_noir_tango",
+      "title": "26 · 惊魂夜暗黑探戈×808【似鸟非鸟×惊魂夜主题 · 推荐】",
+      "badge": "Mureka-9.5 · 126 BPM 惊魂夜探戈 808",
+      "recommended": true,
+      "description": "仿佛小鸟误入蛋仔《逃出惊魂夜》暗金古堡：先以鬼马手风琴与大键琴拨弦铺出狡黠弹弓律动，再猛然坠入深沉现代 808 节奏与幽暗钟琴，既熟悉又有全新暗黑戏剧张力。",
+      "prompt": "Mischievous haunted mansion electro-tango and cartoon noir heist BGM, 126 BPM, sneaky minor-key gypsy accordion and staccato pizzicato violins evocative of classic slingshot mischief fused with gothic harpsichord accents, spooky eerie music-box bell shimmer, and deep modern hip-hop 808 groove, clever dramatic playful dark-comedy suspense, recognizably cheeky yet a whole new spooky world, crisp wide mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/26_bgm_mureka95_slingshot_noir_tango_full.mp3",
+      "full_name": "26_bgm_mureka95_slingshot_noir_tango_full.mp3",
+      "full_duration_s": 187.2,
+      "full_size_kb": 2926.2,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/26_bgm_mureka95_slingshot_noir_tango_eggy_60s.mp3",
+      "eggy_name": "26_bgm_mureka95_slingshot_noir_tango_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "27_mureka95_guzheng_balkan_eggs",
+      "title": "27 · 国潮古筝×弹弓波尔卡【似鸟非鸟 · 东方绝活混搭】",
+      "badge": "Mureka-9.5 · 134 BPM 国潮波尔卡斗琴",
+      "recommended": false,
+      "description": "骨子里保留原汁《愤怒的小鸟》式 Oom-Pah 滑稽弹跳节奏，表面却由中国古筝与琵琶高速轮拨抢走主奏并和手风琴斗琴对飙！一听节奏就知道是那味，听乐器又耳目一新。",
+      "prompt": "Genius East-meets-West comedy action fusion, 134 BPM, classic cheeky minor-key Eastern-European polka bounce rhythm and oom-pah bass groove reimagined with fiery staccato Chinese Guzheng and Pipa plucks trading playful phrases with gypsy accordion and groovy modern funk-rock drums, hilarious witty kung-fu cartoon caper energy, instantly familiar slingshot spirit in a brand new Chinese-fusion flavor, crisp studio master",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/27_bgm_mureka95_guzheng_balkan_eggs_full.mp3",
+      "full_name": "27_bgm_mureka95_guzheng_balkan_eggs_full.mp3",
+      "full_duration_s": 200.4,
+      "full_size_kb": 3132.3,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/27_bgm_mureka95_guzheng_balkan_eggs_eggy_60s.mp3",
+      "eggy_name": "27_bgm_mureka95_guzheng_balkan_eggs_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
+    },
+    {
+      "id": "28_mureka95_uk_garage_accordion",
+      "title": "28 · 英伦碎拍 Garage×手风琴小调【似鸟非鸟 · 时髦潮拍】",
+      "badge": "Mureka-9.5 · 130 BPM UK Garage 融合",
+      "recommended": false,
+      "description": "放弃老派铜管行进鼓点，改用丝滑时髦的英伦 2-Step UK Garage 切分碎拍 + 温厚滚动 Sub-Bass，让小提琴与小调手风琴踩着时髦节拍跳起弹弓之舞，耐听又酷。",
+      "prompt": "Ultra stylish modern 2-step UK Garage and Future-House meets cheeky Balkan gypsy accordion instrumental, 130 BPM, skippy syncopated UK Garage drums and warm deep rolling sub-bass supporting a nimble mischievous minor-key solo accordion and staccato fiddle hook, effortlessly cool modern dancefloor bounce carrying unmistakable playful cartoon-bird swagger, clean punchy studio mix",
+      "lyrics": "",
+      "full_url": "/publish-kit/audio/full/28_bgm_mureka95_uk_garage_accordion_full.mp3",
+      "full_name": "28_bgm_mureka95_uk_garage_accordion_full.mp3",
+      "full_duration_s": 186.8,
+      "full_size_kb": 2919.6,
+      "eggy_url": "/publish-kit/audio/eggy_workshop_upload_60s/28_bgm_mureka95_uk_garage_accordion_eggy_60s.mp3",
+      "eggy_name": "28_bgm_mureka95_uk_garage_accordion_eggy_60s.mp3",
+      "eggy_duration_s": 56.0,
+      "eggy_size_kb": 766.5
     }
   ],
   "copy": {
@@ -714,13 +782,13 @@
       },
       {
         "label": "自定义音频上传限制",
-        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v9 全部 24 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
+        "rule": "单文件 ≤60s、≤1MB、无封面（本站 v10 全部 28 首 eggy_60s 版本均已通过 ffprobe 实测 ≤59.65s 且 ≤816.5 KB）"
       }
     ]
   },
   "totals": {
     "images_count": 19,
-    "audio_tracks": 24,
-    "dir_total_mb": 82.96
+    "audio_tracks": 28,
+    "dir_total_mb": 97.37
   }
 }
