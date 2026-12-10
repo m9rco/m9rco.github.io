@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
   "map_name": "地图名称001",
-  "latest_verified_milestone": "R53b",
-  "latest_verified_build": "41ec7d01",
+  "latest_verified_milestone": "R59c",
+  "latest_verified_build": "044daeb3",
   "aim_verified_milestone": "R31",
   "aim_verified_build": "f123bbcc",
   "feedback_status": "pending",
   "privacy_boundary": "sanitized-public-only",
   "hero": {
-    "milestone": "R53b",
-    "build": "41ec7d01",
+    "milestone": "R59c",
+    "build": "044daeb3",
     "url": "/shots/r53-water-ice-showcase.jpg",
     "width": 1600,
     "height": 1670,
     "alt": "R53b 官方动态瀑布、顺流活水与凛冬七块浮冰实机总览",
-    "caption": "《把星火带回家》R53b 最新双端实拍 · USB 小米实测（41ec7d01）",
-    "summary": "首关《把星火带回家》现已演进到 R53b（41ec7d01）：12 月 9 日 23:46 · 主图「扯蛋大弹弓」R53b 拉弓停音、入水水声、官方瀑布流水与凛冬浮冰公开摘要",
+    "caption": "《把星火带回家》R59c 最新双端实拍 · USB 小米实测（044daeb3）",
+    "summary": "首关《把星火带回家》现已演进到 R59c（044daeb3）：12 月 10 日 08:40 · 主图「扯蛋大弹弓」十大交互重塑与全界面水墨表现层全面精修公开摘要",
     "evidence_url": "/src/project/week/evidence/2026-12-09-2346-map1-r53b-41ec7d01-audio-stop-splash-official-wf-winter-ice-public"
   },
   "counts": {
