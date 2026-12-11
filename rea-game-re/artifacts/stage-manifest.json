@@ -19,12 +19,64 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0800-map1-r68i-f7001773-camp1211e-full-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 119,
+    "screenshots_and_sheets": 123,
     "videos": 34,
-    "screenshots_total_kb": 40667.1,
+    "screenshots_total_kb": 42359.8,
     "videos_total_mb": 73.01
   },
   "screenshots": [
+    {
+      "id": "r71-brand-cosmetics-pc",
+      "milestone": "R71",
+      "build": "34d2d750",
+      "kind": "comparison-sheet",
+      "title": "R71 自有主题、筑堡攻防与外观衣橱电脑八格实拍",
+      "caption": "宽屏与窄屏真实截图合成：自有主题大厅与结算亮星、两列图文卡册、零数值外观衣橱、三套底阵与悬浮木浮台，界面零遮挡。",
+      "url": "/shots/r71-brand-cosmetics-pc.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1445-map1-r71-34d2d750-brand-vs-cosmetics-dual-closure-public",
+      "width": 1600,
+      "height": 2006,
+      "size_kb": 740.4
+    },
+    {
+      "id": "r71-brand-cosmetics-phone",
+      "milestone": "R71",
+      "build": "34d2d750",
+      "kind": "comparison-sheet",
+      "title": "R71 真机全链路八格实拍",
+      "caption": "USB 小米同版真实截图合成：大厅、模式选关、卡册、衣橱切页、一键底阵筑城、木浮台实战、搞笑称号结算并洁净返回合作首关。",
+      "url": "/shots/r71-brand-cosmetics-phone.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1445-map1-r71-34d2d750-brand-vs-cosmetics-dual-closure-public",
+      "width": 1600,
+      "height": 1638,
+      "size_kb": 627.6
+    },
+    {
+      "id": "r71-album-2col",
+      "milestone": "R71",
+      "build": "34d2d750",
+      "kind": "screenshot",
+      "title": "R71 真机两列图文卡册与打卡里程碑",
+      "caption": "手机实拍：两列图文卡片墙、五档打卡册进度与底部收藏、分享、衣橱三枚常驻入口。",
+      "url": "/shots/r71-album-2col.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1445-map1-r71-34d2d750-brand-vs-cosmetics-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 173.2
+    },
+    {
+      "id": "r71-vs-result-title",
+      "milestone": "R71",
+      "build": "34d2d750",
+      "kind": "versus-panel",
+      "title": "R71 真机筑堡攻防搞笑称号结算",
+      "caption": "手机实指三发后弹出的营地结算木牌：本场颁证与「不服！换阵复仇」再战按钮。",
+      "url": "/shots/r71-vs-result-title.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1445-map1-r71-34d2d750-brand-vs-cosmetics-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 151.5
+    },
     {
       "id": "r68k-room0904-pc-flow",
       "milestone": "R68k",
