@@ -19,12 +19,64 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0800-map1-r68i-f7001773-camp1211e-full-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 127,
-    "videos": 35,
-    "screenshots_total_kb": 43154.4,
-    "videos_total_mb": 77.46
+    "screenshots_and_sheets": 131,
+    "videos": 37,
+    "screenshots_total_kb": 43942.8,
+    "videos_total_mb": 80.67
   },
   "screenshots": [
+    {
+      "id": "r73b-six-polish-dual-showcase",
+      "milestone": "R73b",
+      "build": "a8cf65e4",
+      "kind": "comparison-sheet",
+      "title": "R73b 单人入关、留场拉弓、签到、模式与衣橱六项打磨八格双端实拍",
+      "caption": "电脑与 USB 小米真实截图合成：模式卡改为「进入第 N 关」、首拉玩家与伙伴留场、七日签到爆裂弹图标、衣橱实时预览与结算净空同帧可核。",
+      "url": "/shots/r73b-six-polish-dual-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-2006-map1-r73-60e5c38b-six-polish-and-r72-triage-dual-closure-public",
+      "width": 1568,
+      "height": 1936,
+      "size_kb": 543.7
+    },
+    {
+      "id": "r73b-achievement-notice-gap",
+      "milestone": "R73b",
+      "build": "a8cf65e4",
+      "kind": "win-panel",
+      "title": "R73b 真机首胜四层同帧净空",
+      "caption": "手机实拍：倒计时、结算木牌、原生绿色成就条与底部提示同帧出现且互不压边。",
+      "url": "/shots/r73b-achievement-notice-gap.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-2006-map1-r73-60e5c38b-six-polish-and-r72-triage-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 82.5
+    },
+    {
+      "id": "r73b-pc-achievement-notice-gap",
+      "milestone": "R73b",
+      "build": "a8cf65e4",
+      "kind": "win-panel",
+      "title": "R73b 电脑同版结算四层净空",
+      "caption": "宽屏实拍：成就横幅与底部提示分处结算木牌上下两侧，全部按钮完整可读。",
+      "url": "/shots/r73b-pc-achievement-notice-gap.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-2006-map1-r73-60e5c38b-six-polish-and-r72-triage-dual-closure-public",
+      "width": 1272,
+      "height": 774,
+      "size_kb": 86.4
+    },
+    {
+      "id": "r73b-notice-gap-compare",
+      "milestone": "R73b",
+      "build": "a8cf65e4",
+      "kind": "comparison-sheet",
+      "title": "R73 → R73b 真机结算提示留缝对照",
+      "caption": "两张真机同帧对照：原版装饰边被成就条覆盖约 32 像素，终版木牌下缘与绿条之间保留可见场景背景。",
+      "url": "/shots/r73b-notice-gap-compare.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-2006-map1-r73-60e5c38b-six-polish-and-r72-triage-dual-closure-public",
+      "width": 1600,
+      "height": 410,
+      "size_kb": 75.8
+    },
     {
       "id": "r71b-step0-dual-showcase",
       "milestone": "R71b",
@@ -1678,6 +1730,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r73b-phone-firstshot-and-win",
+      "milestone": "R73b",
+      "build": "a8cf65e4",
+      "title": "R73b · 首发留场、两发 1255 分三星与四层净空 38 秒连续真机实录",
+      "caption": "USB 小米同版连续真触控原片：首发回拉期间玩家与伙伴留场，两发通关后结算木牌、绿色成就条与底部提示同帧可读；连续 screenrecord 原片，非静帧拼图。",
+      "url": "/videos/r73b-phone-firstshot-and-win.mp4",
+      "poster_url": "/shots/r73b-six-polish-dual-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-2006-map1-r73-60e5c38b-six-polish-and-r72-triage-dual-closure-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 38.0,
+      "size_kb": 2432.2,
+      "size_mb": 2.38
+    },
+    {
+      "id": "r73-phone-first-pull",
+      "milestone": "R73",
+      "build": "60e5c38b",
+      "title": "R73 · 首发回拉、玩家留场与魔鬼蛋离弓 10 秒连续真机实录",
+      "caption": "USB 小米真触控原片：半拉、满拉、放飞全程玩家本体与两侧伙伴留在弓台，装填蛋仔独立离弓；连续 screenrecord 原片，非静帧拼图。",
+      "url": "/videos/r73-phone-first-pull.mp4",
+      "poster_url": "",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-2006-map1-r73-60e5c38b-six-polish-and-r72-triage-dual-closure-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 10.0,
+      "size_kb": 860.3,
+      "size_mb": 0.84
+    },
     {
       "id": "r71b-step0-phone-full-flow",
       "milestone": "R71b",
