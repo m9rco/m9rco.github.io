@@ -19,12 +19,64 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0800-map1-r68i-f7001773-camp1211e-full-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 115,
-    "videos": 33,
-    "screenshots_total_kb": 39437.1,
-    "videos_total_mb": 68.88
+    "screenshots_and_sheets": 119,
+    "videos": 34,
+    "screenshots_total_kb": 40667.1,
+    "videos_total_mb": 73.01
   },
   "screenshots": [
+    {
+      "id": "r68k-room0904-pc-flow",
+      "milestone": "R68k",
+      "build": "508e2d94",
+      "kind": "comparison-sheet",
+      "title": "R68k 电脑窄屏与宽屏 12 态全流程实拍",
+      "caption": "真实截图合成：首次选模式、签到与关闭、结算进工坊扣币升级、原样返回结算、继续下一关与停玩重开续接进度，宽窄两档视口同版核验。",
+      "url": "/shots/r68k-room0904-pc-flow.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1025-map1-r68k-508e2d94-modal-close-progress-dual-closure-public",
+      "width": 1600,
+      "height": 842,
+      "size_kb": 357.2
+    },
+    {
+      "id": "r68k-room0904-phone-flow",
+      "milestone": "R68k",
+      "build": "508e2d94",
+      "kind": "comparison-sheet",
+      "title": "R68k 手机真机 12 态全流程实拍",
+      "caption": "真机真实截图合成：冷开大厅、受限选关、结算进技能工坊升级、关闭后原样回结算且余额同步、进入下一关与返回大厅，全程同一版本。",
+      "url": "/shots/r68k-room0904-phone-flow.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1025-map1-r68k-508e2d94-modal-close-progress-dual-closure-public",
+      "width": 1600,
+      "height": 656,
+      "size_kb": 315.4
+    },
+    {
+      "id": "r68k-room0904-close-x-before-after",
+      "milestone": "R68k",
+      "build": "508e2d94",
+      "kind": "comparison-sheet",
+      "title": "R68k 统一圆笔端关闭键改前改后对照",
+      "caption": "手机真实截图对照：窄细旧字体关闭键与黑底方框改为全站统一的高可见圆笔端关闭键，弹窗与局中返回均有大点击热区。",
+      "url": "/shots/r68k-room0904-close-x-before-after.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1025-map1-r68k-508e2d94-modal-close-progress-dual-closure-public",
+      "width": 1600,
+      "height": 396,
+      "size_kb": 87.5
+    },
+    {
+      "id": "r68k-room0904-pc-closure-supplement",
+      "milestone": "R68k",
+      "build": "508e2d94",
+      "kind": "comparison-sheet",
+      "title": "R68k 同版余下玩家动作补验 12 格",
+      "caption": "真实截图合成：签到领取与红点消退、失败结算后同关复位再发、合作快捷喊话上屏与收起、对抗结算再战和关闭返厅，均在同一版本完成。",
+      "url": "/shots/r68k-room0904-pc-closure-supplement.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1025-map1-r68k-508e2d94-modal-close-progress-dual-closure-public",
+      "width": 1600,
+      "height": 936,
+      "size_kb": 469.9
+    },
     {
       "id": "r68j-lobby-entry-before-after",
       "milestone": "R68j",
@@ -1522,6 +1574,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r68k-room0904-phone-full-flow",
+      "milestone": "R68k",
+      "build": "508e2d94",
+      "title": "R68k · 两发三星→结算进工坊升级→原样返结算→继续下一关 80.6 秒连续真机实录",
+      "caption": "USB 小米同版连续真触控原片：首关两发 1255 分三星，实点升级技能工坊扣币升级，统一关闭键原样回结算且余额同步零重奖，再实点挑战第 2 关并返厅；全程连续录屏，非静帧拼图。",
+      "url": "/videos/r68k-room0904-phone-full-flow.mp4",
+      "poster_url": "/shots/r68k-room0904-pc-flow.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1025-map1-r68k-508e2d94-modal-close-progress-dual-closure-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 80.1,
+      "size_kb": 4227.0,
+      "size_mb": 4.13
+    },
     {
       "id": "r68j-lobby-entry-phone-full-loop",
       "milestone": "R68j",
