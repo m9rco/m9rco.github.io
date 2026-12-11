@@ -19,12 +19,64 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0800-map1-r68i-f7001773-camp1211e-full-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 123,
-    "videos": 34,
-    "screenshots_total_kb": 42359.8,
-    "videos_total_mb": 73.01
+    "screenshots_and_sheets": 127,
+    "videos": 35,
+    "screenshots_total_kb": 43154.4,
+    "videos_total_mb": 77.46
   },
   "screenshots": [
+    {
+      "id": "r71b-step0-dual-showcase",
+      "milestone": "R71b",
+      "build": "5fb8e91a",
+      "kind": "comparison-sheet",
+      "title": "R71b 《弹弓大拆家》更名、真云档、成就与商城八格双端实拍",
+      "caption": "电脑与 USB 小米真实截图合成：草稿新名、原生商城与成就入口、签到跨局留存、外观衣橱定价、两发三星结算与成就进度推进。",
+      "url": "/shots/r71b-step0-dual-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1658-map1-r71b-5fb8e91a-step0-cloud-achievements-shop-dual-closure-public",
+      "width": 1600,
+      "height": 1756,
+      "size_kb": 562.8
+    },
+    {
+      "id": "r71b-checkin-persist",
+      "milestone": "R71b",
+      "build": "5fb8e91a",
+      "kind": "screenshot",
+      "title": "R71b 真机签到跨局留存",
+      "caption": "手机实拍：领奖后重开试玩首帧红点消退，复开签到显示今日已领与累计天数。",
+      "url": "/shots/r71b-checkin-persist.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1658-map1-r71b-5fb8e91a-step0-cloud-achievements-shop-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 73.5
+    },
+    {
+      "id": "r71b-win-settle",
+      "milestone": "R71b",
+      "build": "5fb8e91a",
+      "kind": "win-panel",
+      "title": "R71b 真机两发 1255 分三星结算",
+      "caption": "手机实指两发通关后的结算牌：余额由跨局保留与当局奖励精确相加，余弹与星级可核对。",
+      "url": "/shots/r71b-win-settle.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1658-map1-r71b-5fb8e91a-step0-cloud-achievements-shop-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 81.1
+    },
+    {
+      "id": "r71b-achievement-panel",
+      "milestone": "R71b",
+      "build": "5fb8e91a",
+      "kind": "achievement-panel",
+      "title": "R71b 真机地图成就进度 1/6",
+      "caption": "原生地图成就页显示首项已达成并领取，全图星数与集邮进度同步推进。",
+      "url": "/shots/r71b-achievement-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1658-map1-r71b-5fb8e91a-step0-cloud-achievements-shop-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 77.2
+    },
     {
       "id": "r71-brand-cosmetics-pc",
       "milestone": "R71",
@@ -1626,6 +1678,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r71b-step0-phone-full-flow",
+      "milestone": "R71b",
+      "build": "5fb8e91a",
+      "title": "R71b · 新名草稿→签到跨局留存→外观衣橱→两发三星→成就 1/6 共 73.5 秒连续真机实录",
+      "caption": "USB 小米同版连续真触控原片：草稿箱显示《弹弓大拆家》，大厅原生商城与成就入口亮起，签到领奖后重开仍已领，衣橱零数值定价，真指两发 1255 分三星通关并见成就进度实时推进；连续 screenrecord 原片，非静帧拼图。",
+      "url": "/videos/r71b-step0-phone-full-flow.mp4",
+      "poster_url": "/shots/r71b-step0-dual-showcase.jpg",
+      "evidence_url": "/src/project/week/evidence/2026-12-11-1658-map1-r71b-5fb8e91a-step0-cloud-achievements-shop-dual-closure-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 73.5,
+      "size_kb": 4555.4,
+      "size_mb": 4.45
+    },
     {
       "id": "r68k-room0904-phone-full-flow",
       "milestone": "R68k",
