@@ -19,12 +19,51 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0800-map1-r68i-f7001773-camp1211e-full-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 139,
+    "screenshots_and_sheets": 146,
     "videos": 37,
-    "screenshots_total_kb": 45277.2,
+    "screenshots_total_kb": 45868.3,
     "videos_total_mb": 80.67
   },
   "screenshots": [
+    {
+      "id": "r77-lobby-fov36",
+      "milestone": "R77",
+      "build": "50e31464",
+      "kind": "screenshot",
+      "title": "R77 36° 长焦大厅真机实拍（阶段核验）",
+      "caption": "USB 小米实拍：36° 长焦透视下的大厅入口；融合框架阶段画面，玩法项仍待补验。",
+      "url": "/shots/r77-lobby-fov36.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-2009-map1-r77-50e31464-fusion-partial-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 128.0
+    },
+    {
+      "id": "r77-stage1-fov36",
+      "milestone": "R77",
+      "build": "50e31464",
+      "kind": "screenshot",
+      "title": "R77 36° 长焦首关真机实拍",
+      "caption": "USB 小米实拍：同版脚本入场后的首关视野；此时仅完成阶段核验，非完整双端通关。",
+      "url": "/shots/r77-stage1-fov36.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-2009-map1-r77-50e31464-fusion-partial-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 112.1
+    },
+    {
+      "id": "r77-runtime-log-0err",
+      "milestone": "R77",
+      "build": "50e31464",
+      "kind": "runtime-log",
+      "title": "R77 同局运行日志错误 0 警告 0",
+      "caption": "USB 小米同局运行日志实拍：错误 0、警告 0；仅代表阶段核验，首拉与结算仍待补验。",
+      "url": "/shots/r77-runtime-log-0err.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-2009-map1-r77-50e31464-fusion-partial-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 61.3
+    },
     {
       "id": "r76-snowman-spa-boss",
       "milestone": "R76",
@@ -34,9 +73,9 @@
       "caption": "电脑实拍：大雪人、石砌温泉池与卡皮巴拉组成第 5 关主线 Boss 战场景。",
       "url": "/shots/r76-snowman-spa-boss.webp",
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
-      "width": 1364,
+      "width": 1297,
       "height": 774,
-      "size_kb": 131.9
+      "size_kb": 119.4
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -47,9 +86,9 @@
       "caption": "电脑实拍：巨锅、辣椒与铜锣盾组成的变体 Boss 与掀锅机制同屏可见。",
       "url": "/shots/r76-hotpot-king-boss.webp",
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
-      "width": 1364,
+      "width": 1297,
       "height": 774,
-      "size_kb": 131.7
+      "size_kb": 120.0
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -60,9 +99,9 @@
       "caption": "电脑实拍：魔鬼云、海盗艇与三气球坠艇机制构成第 10 关主线 Boss 战。",
       "url": "/shots/r76-cloud-airship-boss.webp",
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
-      "width": 1364,
+      "width": 1297,
       "height": 774,
-      "size_kb": 132.5
+      "size_kb": 120.4
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -73,9 +112,9 @@
       "caption": "电脑实拍：跑步机战车二阶段以蓝屏反转把对手推向崖边。",
       "url": "/shots/r76-cyber-bsod-boss.webp",
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
-      "width": 1364,
+      "width": 1297,
       "height": 774,
-      "size_kb": 134.9
+      "size_kb": 120.8
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -86,9 +125,9 @@
       "caption": "电脑实拍：龙骨架被炸飞后露出双盾与炸弹小丑蛋的最终形态。",
       "url": "/shots/r76-dragon-clown-boss.webp",
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
-      "width": 1364,
+      "width": 1297,
       "height": 774,
-      "size_kb": 136.3
+      "size_kb": 121.3
     },
     {
       "id": "r76-phone-first-stage",
@@ -102,6 +141,58 @@
       "width": 1600,
       "height": 720,
       "size_kb": 112.0
+    },
+    {
+      "id": "r75d2-r2-checkin-day2",
+      "milestone": "R75d2R2",
+      "build": "672d5cd7",
+      "kind": "screenshot",
+      "title": "R75-D2 修复版第二天签到 +40 金币真机实拍",
+      "caption": "USB 小米实拍：第二天主文案与进度格统一显示「+40 金币」，领取奖励按钮清晰可见。",
+      "url": "/shots/r75d2-r2-checkin-day2.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-1828-map1-r75-672d5cd7-r2-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 94.3
+    },
+    {
+      "id": "r75d2-r2-log-0err",
+      "milestone": "R75d2R2",
+      "build": "672d5cd7",
+      "kind": "runtime-log",
+      "title": "R75-D2 修复版同局运行日志错误 0 警告 0",
+      "caption": "USB 小米同局运行日志实拍：错误 0、警告 0，签到修复后同局日志干净。",
+      "url": "/shots/r75d2-r2-log-0err.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-1828-map1-r75-672d5cd7-r2-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 54.0
+    },
+    {
+      "id": "r75d2-r2-wardrobe-sling",
+      "milestone": "R75d2R2",
+      "build": "672d5cd7",
+      "kind": "screenshot",
+      "title": "R75-D2 修复版五卡居中弹弓衣橱真机实拍",
+      "caption": "USB 小米实拍：外观衣橱五张卡自动居中，弹弓涂装页签对准当前 3D 镜头。",
+      "url": "/shots/r75d2-r2-wardrobe-sling.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-1828-map1-r75-672d5cd7-r2-dual-closure-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 126.0
+    },
+    {
+      "id": "r75d2-r2-pc-checkin-wide",
+      "milestone": "R75d2R2",
+      "build": "672d5cd7",
+      "kind": "screenshot",
+      "title": "R75-D2 修复版电脑宽屏第二天签到实拍",
+      "caption": "电脑宽屏实拍：与小米同版的第二天签到文案与进度格均为 +40 金币。",
+      "url": "/shots/r75d2-r2-pc-checkin-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-12-1828-map1-r75-672d5cd7-r2-dual-closure-public",
+      "width": 1013,
+      "height": 774,
+      "size_kb": 80.8
     },
     {
       "id": "r75d2-hud-six-panel-showcase",
