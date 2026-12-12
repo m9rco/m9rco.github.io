@@ -19,12 +19,77 @@
     "evidence_url": "/src/project/week/evidence/2026-12-11-0800-map1-r68i-f7001773-camp1211e-full-ui-dual-closure-public"
   },
   "counts": {
-    "screenshots_and_sheets": 154,
+    "screenshots_and_sheets": 161,
     "videos": 38,
-    "screenshots_total_kb": 46743.5,
+    "screenshots_total_kb": 47644.8,
     "videos_total_mb": 88.78
   },
   "screenshots": [
+    {
+      "id": "r77-swapguard-half1-panel",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "versus-panel",
+      "title": "攻防半场换边面板与「进入下半场」按钮",
+      "caption": "电脑实拍：上半场结束出现半场换边面板，红蓝比分与「进入下半场」按钮清晰可读。",
+      "url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 112.9
+    },
+    {
+      "id": "r77-swapguard-half2-final",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "versus-panel",
+      "title": "攻防下半场终局面板",
+      "caption": "电脑实拍：换边只发生一次，下半场正常打完并显示终局结算面板。",
+      "url": "/shots/r77-swapguard-half2-final.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 115.4
+    },
+    {
+      "id": "r77-swapguard-back-to-lobby",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "screenshot",
+      "title": "终局真点「大厅」后回到主界面",
+      "caption": "电脑实拍：攻防终局真点返回大厅，角色、弹弓与「开始闯关」按钮复位后可直接再开局。",
+      "url": "/shots/r77-swapguard-back-to-lobby.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 137.0
+    },
+    {
+      "id": "r77-swapguard-clear-loss-panel",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "loss-panel",
+      "title": "冷启动失败结算文案清晰可读",
+      "caption": "电脑实拍：失败结算使用替换后的清晰文案，「再来一次」与返回大厅按钮完整可见。",
+      "url": "/shots/r77-swapguard-clear-loss-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 115.8
+    },
+    {
+      "id": "r77-swapguard-official-wood",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "screenshot",
+      "title": "第 2 关官方木箱原色与爆炸箱对照",
+      "caption": "电脑实拍：第 2 关恢复官方深棕木纹木箱，爆炸箱保持红金高对比。",
+      "url": "/shots/r77-swapguard-official-wood.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 121.0
+    },
     {
       "id": "r77-followup-pc-stage1-focus",
       "milestone": "R77",
@@ -130,6 +195,32 @@
       "size_kb": 60.0
     },
     {
+      "id": "r77-carry-wood-lifted",
+      "milestone": "R77",
+      "build": "2965b4d0",
+      "kind": "screenshot",
+      "title": "电脑端守方举起木箱并保持原质量",
+      "caption": "电脑连续输入关键帧：右侧单键选中后木箱被举起并平移，放下前后质量读数一致。",
+      "url": "/shots/r77-carry-wood-lifted.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0120-map1-r77-2965b4d0-carry-and-swap-pc-public",
+      "width": 1298,
+      "height": 774,
+      "size_kb": 150.3
+    },
+    {
+      "id": "r77-carry-ice-lifted",
+      "milestone": "R77",
+      "build": "2965b4d0",
+      "kind": "screenshot",
+      "title": "电脑端守方举起冰块并保持原质量",
+      "caption": "电脑连续输入关键帧：攻防筑城阶段冰块被举起移动，官方半透明外观与质量读数均保留。",
+      "url": "/shots/r77-carry-ice-lifted.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0120-map1-r77-2965b4d0-carry-and-swap-pc-public",
+      "width": 1298,
+      "height": 774,
+      "size_kb": 148.7
+    },
+    {
       "id": "r77-lobby-fov36",
       "milestone": "R77",
       "build": "50e31464",
@@ -179,7 +270,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 124.3
+      "size_kb": 123.2
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -192,7 +283,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 124.8
+      "size_kb": 125.4
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -205,7 +296,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 126.3
+      "size_kb": 125.6
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -218,7 +309,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.1
+      "size_kb": 130.1
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -231,7 +322,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 130.2
+      "size_kb": 130.6
     },
     {
       "id": "r76-phone-first-stage",
@@ -2036,7 +2127,7 @@
       "title": "R77 · 同版小米首发命中、超时返回编辑器 3 分钟连续真机实录",
       "caption": "USB 小米连续 screenrecord 原片：约 52 秒首发命中 0→455，约 92 秒超时返回编辑器；自动化模拟触控，非真人手操，非静帧拼接。",
       "url": "/videos/r77-followup-phone-full-flow.mp4",
-      "poster_url": "/shots/r77-followup-pc-stage1-focus.webp",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
       "evidence_url": "/src/project/week/evidence/2026-12-12-2125-map1-r77-da9224c0-followup-dual-public",
       "width": 1280,
       "height": 576,
