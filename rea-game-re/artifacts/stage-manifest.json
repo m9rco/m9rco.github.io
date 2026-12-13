@@ -10,21 +10,73 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r79-pc-b-wide-apex.webp",
-    "width": 1297,
-    "height": 774,
-    "alt": "宽屏 B 档高抛顶点与纯白积云",
+    "url": "/shots/r82-pc-r795-compare.webp",
+    "width": 1328,
+    "height": 916,
+    "alt": "云霄俯冲柔光收束前后对照",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-14-0125-map1-r82-d41be1b93bf1fad4-experience-batch1-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 255,
-    "videos": 56,
-    "screenshots_total_kb": 57830.4,
-    "videos_total_mb": 188.97
+    "screenshots_and_sheets": 265,
+    "videos": 58,
+    "screenshots_total_kb": 59195.5,
+    "videos_total_mb": 201.62
   },
   "screenshots": [
+    {
+      "id": "r82-pc-r795-compare",
+      "milestone": "R82",
+      "build": "d41be1b9",
+      "kind": "comparison-sheet",
+      "title": "云霄俯冲柔光收束前后对照",
+      "caption": "电脑同机位对照：俯冲贴身短弧沿速度反向渐隐、触前收束，接触表面才起短气浪。",
+      "url": "/shots/r82-pc-r795-compare.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0125-map1-r82-d41be1b93bf1fad4-experience-batch1-pc-public",
+      "width": 1328,
+      "height": 916,
+      "size_kb": 159.3
+    },
+    {
+      "id": "r82-pc-winter-3way",
+      "milestone": "R82",
+      "build": "d41be1b9",
+      "kind": "comparison-sheet",
+      "title": "凛冬倒塌可读性三态对照",
+      "caption": "电脑同机位对照：倒塌期间收起气泡、外围轻量碎片与细火花，刚体停稳后再结算。",
+      "url": "/shots/r82-pc-winter-3way.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0125-map1-r82-d41be1b93bf1fad4-experience-batch1-pc-public",
+      "width": 1328,
+      "height": 916,
+      "size_kb": 188.1
+    },
+    {
+      "id": "r82-pc-squad-ruins",
+      "milestone": "R82",
+      "build": "d41be1b9",
+      "kind": "comparison-sheet",
+      "title": "冲刺与霜裂残局结构差异对照",
+      "caption": "电脑实拍对照：不动伤害数值，靠物理传导与塔型结构区分首日队员残局。",
+      "url": "/shots/r82-pc-squad-ruins.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0125-map1-r82-d41be1b93bf1fad4-experience-batch1-pc-public",
+      "width": 1328,
+      "height": 916,
+      "size_kb": 185.8
+    },
+    {
+      "id": "r82-pc-s1-dual-solution",
+      "milestone": "R82",
+      "build": "d41be1b9",
+      "kind": "comparison-sheet",
+      "title": "首关春樱高低两解对照",
+      "caption": "电脑同机位对照：低射抽木栓左塌、穿云高抛击碎冰托右翻连锁爆破，霜裂破冰单独卸右侧蓝冰。",
+      "url": "/shots/r82-pc-s1-dual-solution.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0125-map1-r82-d41be1b93bf1fad4-experience-batch1-pc-public",
+      "width": 1328,
+      "height": 916,
+      "size_kb": 193.6
+    },
     {
       "id": "r79-pc-b-wide-apex",
       "milestone": "R79",
@@ -89,6 +141,84 @@
       "width": 1119,
       "height": 774,
       "size_kb": 63.7
+    },
+    {
+      "id": "r79c-pc-ring-compare",
+      "milestone": "R79",
+      "build": "8813de92",
+      "kind": "comparison-sheet",
+      "title": "俯冲落区括号两种线宽对照",
+      "caption": "电脑同机位对照：采用加宽电青开口落区括号，中央留足净空不遮屋顶炸药箱。",
+      "url": "/shots/r79c-pc-ring-compare.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1468,
+      "height": 658,
+      "size_kb": 117.3
+    },
+    {
+      "id": "r79c-phone-dive-tnt",
+      "milestone": "R79",
+      "build": "8813de92",
+      "kind": "screenshot",
+      "title": "小米高抛穿云俯冲爆破屋顶炸药箱",
+      "caption": "USB 小米实拍：默认 B 档高抛越冰柱后俯冲砸中屋顶炸药箱并引爆连锁。",
+      "url": "/shots/r79c-phone-dive-tnt.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 110.7
+    },
+    {
+      "id": "r79c-phone-after-return",
+      "milestone": "R79",
+      "build": "8813de92",
+      "kind": "screenshot",
+      "title": "小米高抛后平安归队续发",
+      "caption": "USB 小米实拍：高抛命中后队员平安归队并继续下一发，无残留动作。",
+      "url": "/shots/r79c-phone-after-return.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 112.5
+    },
+    {
+      "id": "r79c-phone-lose-settle",
+      "milestone": "R79",
+      "build": "8813de92",
+      "kind": "screenshot",
+      "title": "小米自然弹尽败结面板",
+      "caption": "USB 小米实拍：保持自然云档进度，弹尽后显示清晰失败结算。",
+      "url": "/shots/r79c-phone-lose-settle.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 99.1
+    },
+    {
+      "id": "r79c-phone-retry-reset",
+      "milestone": "R79",
+      "build": "8813de92",
+      "kind": "screenshot",
+      "title": "小米点再来一次完整复位",
+      "caption": "USB 小米实拍：败结后点「再来一次」弹药与塔块完整复位。",
+      "url": "/shots/r79c-phone-retry-reset.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 109.6
+    },
+    {
+      "id": "r79c-phone-retry-cue",
+      "milestone": "R79",
+      "build": "8813de92",
+      "kind": "screenshot",
+      "title": "小米复打高抛显示落区括号",
+      "caption": "USB 小米实拍：复位后复打高抛清晰呈现加宽落区括号。",
+      "url": "/shots/r79c-phone-retry-cue.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 91.5
     },
     {
       "id": "r78-pc-aim-locked",
@@ -1492,7 +1622,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.5
+      "size_kb": 121.7
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1505,7 +1635,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 123.3
+      "size_kb": 121.8
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1531,7 +1661,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 131.4
+      "size_kb": 131.6
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1544,7 +1674,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 126.3
+      "size_kb": 125.0
     },
     {
       "id": "r76-phone-first-stage",
@@ -3342,6 +3472,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r79c-phone-closeout-main",
+      "milestone": "R79",
+      "build": "8813de92",
+      "title": "R79 · 高抛穿云、爆破与平安归队 95 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：默认 B 档高抛穿云跟拍、屋顶炸药箱爆破、小队平安归队、普通低射与自然弹尽败结、黄房干净回厅；末段开日志窗有一次引擎瞬时内存提示，错误零警告零；自动化模拟触控非真人手操。",
+      "url": "/videos/r79c-phone-closeout-main.mp4",
+      "poster_url": "/shots/r79-pc-b-wide-apex.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 94.6,
+      "size_kb": 6489.5,
+      "size_mb": 6.34
+    },
+    {
+      "id": "r79c-phone-closeout-retry",
+      "milestone": "R79",
+      "build": "8813de92",
+      "title": "R79 · 自然败结再来一次完整复位 98 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：第 4 关自然弹尽败结后点「再来一次」完整复位，复打高抛清晰呈现加宽落区括号并归队 915 分；末帧运行日志零错零警，内存恒平；自动化模拟触控非真人手操。",
+      "url": "/videos/r79c-phone-closeout-retry.mp4",
+      "poster_url": "/shots/r79-pc-b-wide-apex.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-0035-map1-r79-8813de92b42e8f04-closeout-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 98.1,
+      "size_kb": 6459.7,
+      "size_mb": 6.31
+    },
     {
       "id": "r78-phone-squad-safe-return",
       "milestone": "R78",
