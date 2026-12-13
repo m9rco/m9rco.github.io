@@ -10,21 +10,229 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r77-swapguard-half1-panel.webp",
+    "url": "/shots/r79-pc-b-wide-apex.webp",
     "width": 1297,
     "height": 774,
-    "alt": "攻防半场换边面板与「进入下半场」按钮",
+    "alt": "宽屏 B 档高抛顶点与纯白积云",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 239,
-    "videos": 55,
-    "screenshots_total_kb": 56189.7,
-    "videos_total_mb": 184.62
+    "screenshots_and_sheets": 255,
+    "videos": 56,
+    "screenshots_total_kb": 57830.4,
+    "videos_total_mb": 188.97
   },
   "screenshots": [
+    {
+      "id": "r79-pc-b-wide-apex",
+      "milestone": "R79",
+      "build": "488dd30d",
+      "kind": "screenshot",
+      "title": "宽屏 B 档高抛顶点与纯白积云",
+      "caption": "电脑实拍：B 档主动陡拉高抛约两倍升幅，顶点纯白卡通积云作高度参照且不遮挡倒计时。",
+      "url": "/shots/r79-pc-b-wide-apex.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 95.0
+    },
+    {
+      "id": "r79-pc-b-wide-dive",
+      "milestone": "R79",
+      "build": "488dd30d",
+      "kind": "screenshot",
+      "title": "宽屏 B 档俯冲前回扫交代塔顶",
+      "caption": "电脑实拍：俯冲前镜头提前回扫交代前塔与屋顶目标，落点可读。",
+      "url": "/shots/r79-pc-b-wide-dive.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 96.5
+    },
+    {
+      "id": "r79-pc-c-wide-apex",
+      "milestone": "R79",
+      "build": "488dd30d",
+      "kind": "screenshot",
+      "title": "宽屏 C 档极限穿云顶点",
+      "caption": "电脑实拍：隔离试验中的 C 档可见上升气流柱，约三倍升幅、顶点自然舒展。",
+      "url": "/shots/r79-pc-c-wide-apex.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 68.8
+    },
+    {
+      "id": "r79-pc-b-narrow-apex",
+      "milestone": "R79",
+      "build": "488dd30d",
+      "kind": "screenshot",
+      "title": "窄屏 B 档高抛零出画",
+      "caption": "电脑实拍：窄视口下 B 档高抛顶点与队友追视完整、零出画。",
+      "url": "/shots/r79-pc-b-narrow-apex.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 89.4
+    },
+    {
+      "id": "r79-pc-c-narrow-apex",
+      "milestone": "R79",
+      "build": "488dd30d",
+      "kind": "screenshot",
+      "title": "窄屏 C 档极限顶点",
+      "caption": "电脑实拍：窄视口下 C 档极限升空顶点与积云参照完整，倒计时不被遮挡。",
+      "url": "/shots/r79-pc-c-narrow-apex.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2335-map1-r79-488dd30d-sky-high-pc-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 63.7
+    },
+    {
+      "id": "r78-pc-aim-locked",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "电脑宽屏三蛋装填与瞄准",
+      "caption": "电脑实拍：冲刺、爆裂、霜裂三蛋同框装填，回拉蓄势与瞄准方向清晰。",
+      "url": "/shots/r78-pc-aim-locked.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 119.7
+    },
+    {
+      "id": "r78-pc-bomb-proud",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "爆裂蛋满拉挺胸蓄势",
+      "caption": "电脑实拍：爆裂蛋不再害怕蜷缩，满拉时挺胸蓄势进入过山车式飞行姿态。",
+      "url": "/shots/r78-pc-bomb-proud.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 118.0
+    },
+    {
+      "id": "r78-pc-bomb-wave",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "彩色冲击波烟散安然现身",
+      "caption": "电脑实拍：爆裂释放彩色冲击波，烟散后队员安然现身，无引信假缩放。",
+      "url": "/shots/r78-pc-bomb-wave.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 128.8
+    },
+    {
+      "id": "r78-pc-water-ring",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "瀑布前亮蓝水面立体浮圈归队",
+      "caption": "电脑实拍：落水于瀑布前开阔亮蓝水面，套立体浮圈漂浮挥手并由伙伴鼓励。",
+      "url": "/shots/r78-pc-water-ring.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 119.6
+    },
+    {
+      "id": "r78-pc-final-return",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "末发结算前平安归队",
+      "caption": "电脑实拍：末发先回弓展示队员归队，再亮结算牌，避免胜负瞬间的失手观感。",
+      "url": "/shots/r78-pc-final-return.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 109.8
+    },
+    {
+      "id": "r78-pc-final-card",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "末发结算牌全员平安归队",
+      "caption": "电脑实拍：结算牌呈现全员平安归队，惜败也先留归队反馈再亮结果。",
+      "url": "/shots/r78-pc-final-card.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 108.2
+    },
+    {
+      "id": "r78-pc-fast-restart",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "快重开清场无残留动作",
+      "caption": "电脑实拍：快速重开后清除全部旧归队与飞行动作，回到干净待发状态。",
+      "url": "/shots/r78-pc-fast-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 118.0
+    },
+    {
+      "id": "r78-phone-squad-switch",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "小米点选霜裂蛋三维换手入兜",
+      "caption": "USB 小米实拍：点选霜裂蛋完成三维换手入兜，角色与皮兜接触自然。",
+      "url": "/shots/r78-phone-squad-switch.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 110.2
+    },
+    {
+      "id": "r78-phone-settle",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "小米第 3 关一发三星 1540 分",
+      "caption": "USB 小米实拍：第 3 关凛冬一发三星通关取得 1540 分并解锁下一关。",
+      "url": "/shots/r78-phone-settle.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 106.3
+    },
+    {
+      "id": "r78-phone-return-clean",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "小米黄房回厅零残留",
+      "caption": "USB 小米实拍：结算后片内点黄房回厅，画面无旧控件与血条残留。",
+      "url": "/shots/r78-phone-return-clean.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 126.4
+    },
+    {
+      "id": "r78-phone-log-warnings",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "kind": "screenshot",
+      "title": "小米片内运行日志零错零警",
+      "caption": "USB 小米实拍：连续实录片内运行日志警告页显示错误零、警告零，内存平稳。",
+      "url": "/shots/r78-phone-log-warnings.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 40.8
+    },
     {
       "id": "r77-swapguard-half1-panel",
       "milestone": "R77",
@@ -1284,7 +1492,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 118.5
+      "size_kb": 121.5
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1297,7 +1505,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 118.2
+      "size_kb": 123.3
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1310,7 +1518,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.2
+      "size_kb": 123.7
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -1323,7 +1531,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.1
+      "size_kb": 131.4
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1336,7 +1544,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 126.7
+      "size_kb": 126.3
     },
     {
       "id": "r76-phone-first-stage",
@@ -3134,6 +3342,21 @@
     }
   ],
   "videos": [
+    {
+      "id": "r78-phone-squad-safe-return",
+      "milestone": "R78",
+      "build": "c0abd724",
+      "title": "R78 · 拆家小队换手、平安归队与一发三星 87 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：自然锁定档爆裂蛋隐身、点选霜裂蛋三维换手入兜、第 3 关一发三星 1540 分并解锁下一关、片内黄房回厅零残留，末帧零错零警；自动化模拟触控非真人手操。",
+      "url": "/videos/r78-phone-squad-safe-return.mp4",
+      "poster_url": "/shots/r78-pc-aim-locked.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2220-map1-r78-c0abd724-squad-safe-return-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 87.2,
+      "size_kb": 4457.4,
+      "size_mb": 4.35
+    },
     {
       "id": "r77-phone-lobby-checkin-mode",
       "milestone": "R77",
