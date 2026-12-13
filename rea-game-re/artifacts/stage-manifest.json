@@ -19,10 +19,10 @@
     "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 206,
-    "videos": 51,
-    "screenshots_total_kb": 52666.7,
-    "videos_total_mb": 161.98
+    "screenshots_and_sheets": 223,
+    "videos": 53,
+    "screenshots_total_kb": 54511.5,
+    "videos_total_mb": 171.85
   },
   "screenshots": [
     {
@@ -375,6 +375,227 @@
       "width": 1298,
       "height": 774,
       "size_kb": 124.3
+    },
+    {
+      "id": "r77-inspect-s10a-aim-wide",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 A 变体宽屏默认瞄准",
+      "caption": "电脑 1297×773 实拍：默认瞄准下双吊点与塔底完整、与原生倒计时零交叠。",
+      "url": "/shots/r77-inspect-s10a-aim-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 121.1
+    },
+    {
+      "id": "r77-inspect-s10a-scout-wide",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 A 变体宽屏侦察避让",
+      "caption": "电脑宽屏实拍：侦察视角吊轮顶距原生倒计时 54 像素，塔底与双吊点完整。",
+      "url": "/shots/r77-inspect-s10a-scout-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 114.2
+    },
+    {
+      "id": "r77-inspect-s10a-aim-narrow",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 A 变体窄屏默认瞄准",
+      "caption": "电脑 1119×773 实拍：窄屏默认瞄准界面完整、瞄点与返回键可辨。",
+      "url": "/shots/r77-inspect-s10a-aim-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 106.1
+    },
+    {
+      "id": "r77-inspect-s10a-scout-narrow",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 A 变体窄屏侦察避让",
+      "caption": "电脑窄屏实拍：侦察视角吊轮顶距原生倒计时 76 像素，塔底与双吊点完整。",
+      "url": "/shots/r77-inspect-s10a-scout-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 101.8
+    },
+    {
+      "id": "r77-inspect-s10b-aim-wide",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 B 变体宽屏默认瞄准",
+      "caption": "电脑宽屏实拍：B 变体默认瞄准界面完整、瞄准基线不遮挡倒计时。",
+      "url": "/shots/r77-inspect-s10b-aim-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 121.0
+    },
+    {
+      "id": "r77-inspect-s10b-scout-wide",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 B 变体宽屏侦察避让",
+      "caption": "电脑宽屏实拍：B 变体侦察视角与原生倒计时零交叠，退回瞄准后实拖发射。",
+      "url": "/shots/r77-inspect-s10b-scout-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 113.4
+    },
+    {
+      "id": "r77-inspect-s10b-aim-narrow",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 B 变体窄屏默认瞄准",
+      "caption": "电脑窄屏实拍：B 变体默认瞄准界面完整、操作区可辨。",
+      "url": "/shots/r77-inspect-s10b-aim-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 106.7
+    },
+    {
+      "id": "r77-inspect-s10b-scout-narrow",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "第 10 关 B 变体窄屏侦察避让",
+      "caption": "电脑窄屏实拍：B 变体侦察视角避开原生倒计时，双吊点与塔底完整。",
+      "url": "/shots/r77-inspect-s10b-scout-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 102.9
+    },
+    {
+      "id": "r77-inspect-trail-mid",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "衣橱尾迹预览中的紫电云弧光",
+      "caption": "USB 小米实拍：尾迹切换后角色周围出现 3D 紫电云弧光。",
+      "url": "/shots/r77-inspect-trail-mid.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 126.8
+    },
+    {
+      "id": "r77-inspect-trail-restored",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "关闭衣橱尾迹后无损还原",
+      "caption": "USB 小米实拍：尾迹关闭后角色外观回到原状、无弧光残留。",
+      "url": "/shots/r77-inspect-trail-restored.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 127.7
+    },
+    {
+      "id": "r77-inspect-stage2-settle",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "loss-panel",
+      "title": "第二关 735 分结算顶底净空",
+      "caption": "USB 小米实拍：第二关自然失败结算 735 分，顶栏跑马灯与底栏成就双向净空。",
+      "url": "/shots/r77-inspect-stage2-settle.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 109.1
+    },
+    {
+      "id": "r77-inspect-after-restart",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "restart-screenshot",
+      "title": "第二关结算后点再来一次满堡复位",
+      "caption": "USB 小米实拍：735 分结算后实点再来一次，堡垒回到满员、随后再拉命中。",
+      "url": "/shots/r77-inspect-after-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 107.2
+    },
+    {
+      "id": "r77-inspect-wood-lifted",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "攻防筑城内手动举起木箱",
+      "caption": "USB 小米实拍：30 秒筑城中把木箱举起，准备右移叠放。",
+      "url": "/shots/r77-inspect-wood-lifted.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 155.8
+    },
+    {
+      "id": "r77-inspect-ice-dropped",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "木箱上叠放冰块完成布防",
+      "caption": "USB 小米实拍：冰块右移叠放到木箱上，双块保留到锁定开战。",
+      "url": "/shots/r77-inspect-ice-dropped.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 150.8
+    },
+    {
+      "id": "r77-inspect-vs-after-shot",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "开战首发击碎上层冰块",
+      "caption": "USB 小米实拍：锁定开战后首发命中，上层冰块破碎、下层木箱仍在。",
+      "url": "/shots/r77-inspect-vs-after-shot.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 109.9
+    },
+    {
+      "id": "r77-inspect-coop-log-warnings",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "合作实录末帧零错零警",
+      "caption": "USB 小米实拍：运行日志警告页显示错误零、警告零，信息计数正常。",
+      "url": "/shots/r77-inspect-coop-log-warnings.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 41.8
+    },
+    {
+      "id": "r77-inspect-vs-log-warnings",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "kind": "screenshot",
+      "title": "攻防实录末帧零错零警",
+      "caption": "USB 小米实拍：运行日志警告页显示错误零、警告零，信息计数正常。",
+      "url": "/shots/r77-inspect-vs-log-warnings.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 40.6
     },
     {
       "id": "r77-followup-phone-first-hit",
@@ -855,7 +1076,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 118.8
+      "size_kb": 118.1
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -868,7 +1089,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 118.8
+      "size_kb": 117.6
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -881,7 +1102,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.3
+      "size_kb": 119.8
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -894,7 +1115,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 127.8
+      "size_kb": 119.0
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -907,7 +1128,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 126.1
+      "size_kb": 126.2
     },
     {
       "id": "r76-phone-first-stage",
@@ -2794,6 +3015,36 @@
       "duration_s": 75.0,
       "size_kb": 2947.4,
       "size_mb": 2.88
+    },
+    {
+      "id": "r77-inspect-phone-s1-coop",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "title": "R77 · 尾迹还原、第二关结算重开与内存趋势 106 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：三轮衣橱尾迹预览还原、第二关 735 分结算后实点再来一次满堡复位并再拉命中，全程采集内存趋势，末帧零错零警；自动化模拟触控非真人盲测。",
+      "url": "/videos/r77-inspect-phone-s1-coop.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 106.4,
+      "size_kb": 7431.4,
+      "size_mb": 7.26
+    },
+    {
+      "id": "r77-inspect-phone-s2-vs",
+      "milestone": "R77",
+      "build": "5bd40fad",
+      "title": "R77 · 攻防木冰举放叠落与开战破顶冰 56 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：本地快节拍手动举起木箱与冰块并叠落，锁定开战双块在位、首发射碎上层冰块，全程内存净增约 3.91 MB，末帧零错零警。",
+      "url": "/videos/r77-inspect-phone-s2-vs.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1605-map1-r77-5bd40fadf3d116a4-closeout-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 55.9,
+      "size_kb": 2679.2,
+      "size_mb": 2.62
     },
     {
       "id": "r77-followup-phone-full-flow",
