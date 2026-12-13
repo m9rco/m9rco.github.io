@@ -19,10 +19,10 @@
     "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 179,
-    "videos": 44,
-    "screenshots_total_kb": 49650.7,
-    "videos_total_mb": 126.25
+    "screenshots_and_sheets": 193,
+    "videos": 49,
+    "screenshots_total_kb": 51230.2,
+    "videos_total_mb": 152.89
   },
   "screenshots": [
     {
@@ -429,6 +429,110 @@
       "size_kb": 60.0
     },
     {
+      "id": "r77-finish-lobby-mode",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "screenshot",
+      "title": "大厅模式条标清当前关卡",
+      "caption": "USB 小米实拍：轻量模式条显示当前关卡与「切换模式」入口，不再挤占画面。",
+      "url": "/shots/r77-finish-lobby-mode.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 128.7
+    },
+    {
+      "id": "r77-finish-checkin",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "screenshot",
+      "title": "第二天签到改为金币徽标",
+      "caption": "USB 小米实拍：第 1–6 天统一金币徽标，第 7 天保留独占奖励，进度格清楚。",
+      "url": "/shots/r77-finish-checkin.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 90.6
+    },
+    {
+      "id": "r77-finish-mode-tabs",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "screenshot",
+      "title": "合作闯关与攻防对抗同级页签",
+      "caption": "USB 小米实拍：两种模式并列选择，右上重复切换键已移除。",
+      "url": "/shots/r77-finish-mode-tabs.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 92.6
+    },
+    {
+      "id": "r77-finish-wardrobe-bow",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "screenshot",
+      "title": "衣橱试弹弓完整露出全弓",
+      "caption": "USB 小米实拍：试穿视角覆盖整把弹弓，关闭后搭配原样还原。",
+      "url": "/shots/r77-finish-wardrobe-bow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 123.9
+    },
+    {
+      "id": "r77-finish-lose-advice",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "loss-panel",
+      "title": "失败结算改为本局战术建议",
+      "caption": "USB 小米实拍：重复文案已移除，改为当局情况提示，顶部跑马灯与标题净空。",
+      "url": "/shots/r77-finish-lose-advice.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 106.3
+    },
+    {
+      "id": "r77-finish-skill-delta",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "screenshot",
+      "title": "技能升级显示当前到下级差值",
+      "caption": "USB 小米实拍：升级前后数值直接并列，金币余额避开关闭键。",
+      "url": "/shots/r77-finish-skill-delta.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 90.2
+    },
+    {
+      "id": "r77-finish-vs-carry",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "screenshot",
+      "title": "攻防举木后叠冰完成",
+      "caption": "USB 小米实拍：手持冰块右移叠到木箱上，右上并列显示已放置两块。",
+      "url": "/shots/r77-finish-vs-carry.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 149.8
+    },
+    {
+      "id": "r77-finish-restart",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "kind": "restart-screenshot",
+      "title": "再来一次满堡复位后再拉命中",
+      "caption": "USB 小米实拍：点「再来一次」后得分和弹药复位，实拉再中后回到有效得分。",
+      "url": "/shots/r77-finish-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 110.1
+    },
+    {
       "id": "r77-carry-wood-lifted",
       "milestone": "R77",
       "build": "2965b4d0",
@@ -453,6 +557,84 @@
       "width": 1298,
       "height": 774,
       "size_kb": 148.7
+    },
+    {
+      "id": "r77-e31d-lobby-start",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "kind": "screenshot",
+      "title": "手机大厅开始按钮改为原生轮廓",
+      "caption": "USB 小米 20:9 实拍：开始按钮与游戏原生弹窗同轮廓，文字与余量在窄屏下完整可读。",
+      "url": "/shots/r77-e31d-lobby-start.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 129.6
+    },
+    {
+      "id": "r77-e31d-wardrobe-sling",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "kind": "screenshot",
+      "title": "衣橱弹弓涂装 3D 试穿",
+      "caption": "USB 小米实拍：弹弓涂装页 3D 实景预览完整展示弓身，关闭后恢复原搭配。",
+      "url": "/shots/r77-e31d-wardrobe-sling.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 133.0
+    },
+    {
+      "id": "r77-e31d-settle-clearance",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "kind": "screenshot",
+      "title": "20:9 结算顶底双向净空",
+      "caption": "USB 小米同帧实拍：顶部跑马灯与失败标题分开，底部成就条不压结算卡。",
+      "url": "/shots/r77-e31d-settle-clearance.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 104.7
+    },
+    {
+      "id": "r77-e31d-skill-shop",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "kind": "screenshot",
+      "title": "技能工坊展示真实升级差值",
+      "caption": "USB 小米实拍：金币余额清晰，技能升级显示当前值到下一级的实际差值。",
+      "url": "/shots/r77-e31d-skill-shop.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 88.9
+    },
+    {
+      "id": "r77-e31d-vs-ice-stacked",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "kind": "screenshot",
+      "title": "攻防手动举冰叠到木箱上",
+      "caption": "USB 小米实拍：30 秒筑城内按 放木→举冰→右移→叠放 完成两块建材就位。",
+      "url": "/shots/r77-e31d-vs-ice-stacked.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 150.2
+    },
+    {
+      "id": "r77-e31d-vs-after-shot",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "kind": "screenshot",
+      "title": "锁定开战后首发打爆两块建材",
+      "caption": "USB 小米实拍：锁定时两块建材保留，开战首发命中后守卫血量下降。",
+      "url": "/shots/r77-e31d-vs-after-shot.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 117.5
     },
     {
       "id": "r77-lobby-fov36",
@@ -504,7 +686,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 123.2
+      "size_kb": 119.2
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -517,7 +699,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 125.4
+      "size_kb": 118.5
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -530,7 +712,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 125.6
+      "size_kb": 120.2
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -543,7 +725,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 130.1
+      "size_kb": 120.3
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -556,7 +738,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 130.6
+      "size_kb": 120.1
     },
     {
       "id": "r76-phone-first-stage",
@@ -2458,6 +2640,81 @@
       "duration_s": 180.0,
       "size_kb": 8305.6,
       "size_mb": 8.11
+    },
+    {
+      "id": "r77-finish-phone-s1-coop",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "title": "R77 · 方案 A 大厅签到、第二关败结建议与再来一次 116 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：轻量模式条、金币签到、左下技能避让、败结战术建议、升级差值、关回零重播与再来一次后再拉命中，末帧零错零警。",
+      "url": "/videos/r77-finish-phone-s1-coop.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 116.3,
+      "size_kb": 7532.1,
+      "size_mb": 7.36
+    },
+    {
+      "id": "r77-finish-phone-s2-vs",
+      "milestone": "R77",
+      "build": "8acf1d72",
+      "title": "R77 · 同级模式页签、衣橱全弓与攻防手动举放木冰 70 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：模式同级页签、衣橱全弓露身、17 秒内手动举放木箱与冰块、锁定开战后守卫保留，末帧零错零警。",
+      "url": "/videos/r77-finish-phone-s2-vs.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1110-map1-r77-8acf1d72-finish-a-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 69.8,
+      "size_kb": 3599.5,
+      "size_mb": 3.52
+    },
+    {
+      "id": "r77-e31d-phone-wardrobe-settle",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "title": "R77 · 原生按钮、衣橱三页签试穿与第二关双向净空 108 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：原生轮廓按钮、三页签 3D 试穿与关闭还原、第二关实拉结算顶底双向净空，末帧零错零警；自动化模拟触控非真人手操。",
+      "url": "/videos/r77-e31d-phone-wardrobe-settle.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 108.3,
+      "size_kb": 6682.5,
+      "size_mb": 6.53
+    },
+    {
+      "id": "r77-e31d-phone-vs-carry",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "title": "R77 · 攻防手动放木、举冰叠放与开战首发 49 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：30 秒筑城内手动完成木箱与冰块举放、锁定开战保留双块并首发命中；脚本零错误，另有一条引擎内存增长提示另记。",
+      "url": "/videos/r77-e31d-phone-vs-carry.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 49.1,
+      "size_kb": 2184.2,
+      "size_mb": 2.13
+    },
+    {
+      "id": "r77-e31d-phone-settle-shop-restart",
+      "milestone": "R77",
+      "build": "e31d8197",
+      "title": "R77 · 第二关结算、工坊升级、零重播返回与再来一次 99 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：四发实拉到结算、进工坊看升级差值、关回不重播奖励、点再来一次复位后再拉命中；自动化模拟触控非真人盲测。",
+      "url": "/videos/r77-e31d-phone-settle-shop-restart.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-1002-map1-r77-e31d8197-button-and-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 98.9,
+      "size_kb": 7283.9,
+      "size_mb": 7.11
     },
     {
       "id": "r73b-phone-firstshot-and-win",
