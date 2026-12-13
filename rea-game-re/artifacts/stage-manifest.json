@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 172,
+    "screenshots_and_sheets": 179,
     "videos": 44,
-    "screenshots_total_kb": 48860.0,
+    "screenshots_total_kb": 49650.7,
     "videos_total_mb": 126.25
   },
   "screenshots": [
@@ -232,6 +232,97 @@
       "width": 1600,
       "height": 720,
       "size_kb": 111.3
+    },
+    {
+      "id": "r77-pc-memfix-win-clear",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "win-panel",
+      "title": "修复版首关三星结算顶底双向净空",
+      "caption": "电脑端 20:9 实拍：结算标题与顶部跑马灯分开，底栏成就条不再压住结算按钮。",
+      "url": "/shots/r77-pc-memfix-win-clear.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1298,
+      "height": 774,
+      "size_kb": 115.1
+    },
+    {
+      "id": "r77-pc-memfix-shop",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "screenshot",
+      "title": "连续流程中的技能工坊与避开关闭键的金币",
+      "caption": "电脑真实鼠标操作关键帧：首关结算后进工坊，金币读数完整可读。",
+      "url": "/shots/r77-pc-memfix-shop.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1298,
+      "height": 774,
+      "size_kb": 102.0
+    },
+    {
+      "id": "r77-pc-memfix-return-win",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "restart-screenshot",
+      "title": "关回技能工坊后胜结不重播奖励",
+      "caption": "电脑连续原片关键帧：关回结算保留原分数，未重复播放胜利与奖励动画。",
+      "url": "/shots/r77-pc-memfix-return-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1298,
+      "height": 774,
+      "size_kb": 109.6
+    },
+    {
+      "id": "r77-pc-memfix-s2-repull",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "screenshot",
+      "title": "同一会话点进第二关并实拖命中",
+      "caption": "电脑真实鼠标关键帧：从首关胜结直点第二关，回拉松手后命中塔体并记分。",
+      "url": "/shots/r77-pc-memfix-s2-repull.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1298,
+      "height": 774,
+      "size_kb": 122.0
+    },
+    {
+      "id": "r77-pc-memfix-s10-aim",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "screenshot",
+      "title": "第 10 关宽屏默认视角瞄点",
+      "caption": "电脑实拍：宽屏默认视角下双摆锤与瞄点清晰，团血条不遮挡目标。",
+      "url": "/shots/r77-pc-memfix-s10-aim.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 126.5
+    },
+    {
+      "id": "r77-pc-memfix-s10-scout",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "screenshot",
+      "title": "第 10 关侦察视角瞄点",
+      "caption": "电脑实拍：切到侦察视角后瞄点与摆锤轮廓仍完整可辨。",
+      "url": "/shots/r77-pc-memfix-s10-scout.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 103.8
+    },
+    {
+      "id": "r77-pc-memfix-vs-clear",
+      "milestone": "R77",
+      "build": "b44bc3e2",
+      "kind": "versus-panel",
+      "title": "攻防终局面板顶底双向净空",
+      "caption": "电脑实拍：换边与回厅回归后，终局面板同顶部跑马灯和底部成就条保持净空。",
+      "url": "/shots/r77-pc-memfix-vs-clear.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-0645-map1-r77-b44bc3e-pc-memory-and-coherent-flow-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 111.7
     },
     {
       "id": "r77-followup-pc-stage1-focus",
