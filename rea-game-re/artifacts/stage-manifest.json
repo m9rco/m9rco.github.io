@@ -19,10 +19,10 @@
     "evidence_url": "/src/project/week/evidence/2026-12-13-0137-map1-r77-d66dc967-vs-swap-guard-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 223,
-    "videos": 53,
-    "screenshots_total_kb": 54511.5,
-    "videos_total_mb": 171.85
+    "screenshots_and_sheets": 239,
+    "videos": 55,
+    "screenshots_total_kb": 56189.7,
+    "videos_total_mb": 184.62
   },
   "screenshots": [
     {
@@ -598,6 +598,214 @@
       "size_kb": 40.6
     },
     {
+      "id": "r77-gapclose-wide-yellow-home",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "宽屏左上回大厅黄房避开原生返回键",
+      "caption": "电脑 1297×773 实拍：右移后的自绘黄房与原生返回键之间留出净空，左边缘实点稳定回厅。",
+      "url": "/shots/r77-gapclose-wide-yellow-home.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 118.8
+    },
+    {
+      "id": "r77-gapclose-narrow-yellow-home",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "窄屏左上回大厅黄房净空",
+      "caption": "电脑 1119×773 实拍：窄屏下黄房仍与原生返回键、技能入口分离，点击热区不误触。",
+      "url": "/shots/r77-gapclose-narrow-yellow-home.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 103.0
+    },
+    {
+      "id": "r77-gapclose-checkin-isolated",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "签到状态隔离预览：第二天可领",
+      "caption": "电脑隔离预览实拍：可领、已领与第七天四态在宽窄两档均核对，原玩家进度未被消费。",
+      "url": "/shots/r77-gapclose-checkin-isolated.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 87.9
+    },
+    {
+      "id": "r77-gapclose-pc-stage2-win",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "win-panel",
+      "title": "电脑宽屏第二关自然三星胜结",
+      "caption": "普通鼠标实拉后结算三星，随后进技能工坊零消费折返且结算不重播。",
+      "url": "/shots/r77-gapclose-pc-stage2-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 107.3
+    },
+    {
+      "id": "r77-gapclose-pc-stage3-ready",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "窄屏从结算进入第三关继续拉弓",
+      "caption": "电脑窄屏实拍：工坊折返后实点进入第三关，瞄准与余弹显示完整。",
+      "url": "/shots/r77-gapclose-pc-stage3-ready.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 110.6
+    },
+    {
+      "id": "r77-gapclose-pc-retry-reset",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "restart-screenshot",
+      "title": "电脑窄屏败结后点再来一次满复位",
+      "caption": "自然弹尽败结后实点再来一次，堡垒与弹药回到开局状态并可再发命中。",
+      "url": "/shots/r77-gapclose-pc-retry-reset.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1119,
+      "height": 774,
+      "size_kb": 104.8
+    },
+    {
+      "id": "r77-gapclose-pc-return-t15",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "电脑宽屏回厅十五秒后零残留",
+      "caption": "击伤后点黄房回厅，即刻与十五秒后对照冷启大厅均无旧关闭钮与队伍血条残影。",
+      "url": "/shots/r77-gapclose-pc-return-t15.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 137.8
+    },
+    {
+      "id": "r77-gapclose-pc-vs-final",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "电脑单机模拟 1v1 下半场终局结算",
+      "caption": "两半场实点换边与终局结算，明确为单机模拟对手而非真实双人联机。",
+      "url": "/shots/r77-gapclose-pc-vs-final.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 109.5
+    },
+    {
+      "id": "r77-gapclose-phone-mode-picker",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米选择模式面板小圆角底板",
+      "caption": "USB 小米实拍：模式小圆角底板与页签在真机竖屏下完整、无重暗接缝。",
+      "url": "/shots/r77-gapclose-phone-mode-picker.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 83.7
+    },
+    {
+      "id": "r77-gapclose-phone-stage2-win",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "win-panel",
+      "title": "小米第二关五发自然三星 1020 分",
+      "caption": "USB 小米实拍：第二关自然通关得 1020 分与 540 金币，未用测试触发。",
+      "url": "/shots/r77-gapclose-phone-stage2-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 104.9
+    },
+    {
+      "id": "r77-gapclose-phone-return-t15",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米回厅十五秒后零残留",
+      "caption": "USB 小米实拍：第二关胜结后片内点黄房回厅，十五秒后无旧关闭钮与队伍血条残影。",
+      "url": "/shots/r77-gapclose-phone-return-t15.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 127.5
+    },
+    {
+      "id": "r77-gapclose-phone-coop-log",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米合作段末帧零错零警",
+      "caption": "USB 小米实拍：运行日志警告页显示错误零、警告零，信息计数正常。",
+      "url": "/shots/r77-gapclose-phone-coop-log.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 40.5
+    },
+    {
+      "id": "r77-gapclose-phone-ice-lifted",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米攻防筑城手动举起冰块",
+      "caption": "USB 小米实拍：筑城阶段把冰块举起到木箱上方，准备右移叠放。",
+      "url": "/shots/r77-gapclose-phone-ice-lifted.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 156.7
+    },
+    {
+      "id": "r77-gapclose-phone-vs-shot",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米攻防开战首发击碎上层冰块",
+      "caption": "USB 小米实拍：锁定开战双块保留，首发命中后上层冰块破碎。",
+      "url": "/shots/r77-gapclose-phone-vs-shot.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 109.5
+    },
+    {
+      "id": "r77-gapclose-phone-vs-return-t15",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米攻防回厅十五秒后零残留",
+      "caption": "USB 小米实拍：攻防局中片内点黄房回厅，十五秒后画面无残留控件与血条。",
+      "url": "/shots/r77-gapclose-phone-vs-return-t15.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 129.8
+    },
+    {
+      "id": "r77-gapclose-phone-vs-log",
+      "milestone": "R77",
+      "build": "55265c22",
+      "kind": "screenshot",
+      "title": "小米攻防段末帧零错零警",
+      "caption": "USB 小米实拍：运行日志警告页显示错误零、警告零，信息计数正常。",
+      "url": "/shots/r77-gapclose-phone-vs-log.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 41.9
+    },
+    {
       "id": "r77-followup-phone-first-hit",
       "milestone": "R77",
       "build": "da9224c0",
@@ -1076,7 +1284,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 118.1
+      "size_kb": 118.5
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1089,7 +1297,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 117.6
+      "size_kb": 118.2
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1102,7 +1310,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 119.8
+      "size_kb": 120.2
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -1115,7 +1323,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 119.0
+      "size_kb": 121.1
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1128,7 +1336,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 126.2
+      "size_kb": 126.7
     },
     {
       "id": "r76-phone-first-stage",
@@ -3045,6 +3253,36 @@
       "duration_s": 55.9,
       "size_kb": 2679.2,
       "size_mb": 2.62
+    },
+    {
+      "id": "r77-gapclose-phone-s1-coop",
+      "milestone": "R77",
+      "build": "55265c22",
+      "title": "R77 · 签到、第二关五发自然三星与片内回厅零残留 126 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：选择模式圆角、第二天可领签到、衣橱尾迹还原、黄房净空、第二关 1020 分自然三星与片内回厅即刻和十五秒后零残留，末帧零错零警；自动化模拟触控非真人盲测。",
+      "url": "/videos/r77-gapclose-phone-s1-coop.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 126.4,
+      "size_kb": 8370.8,
+      "size_mb": 8.17
+    },
+    {
+      "id": "r77-gapclose-phone-s2-vs",
+      "milestone": "R77",
+      "build": "55265c22",
+      "title": "R77 · 攻防木冰举放、开战破顶冰与片内回厅 81 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：攻防面板圆角、筑城木箱与冰块手动举起右移叠放、锁定开战首发击碎上层冰块、片内回厅零残留，末帧零错零警。",
+      "url": "/videos/r77-gapclose-phone-s2-vs.mp4",
+      "poster_url": "/shots/r77-swapguard-half1-panel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-13-2100-map1-r77-55265c2260ba06e0-gap-close-dual-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 81.3,
+      "size_kb": 4703.6,
+      "size_mb": 4.59
     },
     {
       "id": "r77-followup-phone-full-flow",
