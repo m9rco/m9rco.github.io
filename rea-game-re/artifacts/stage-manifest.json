@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-14-1121-map1-r85-support-fix-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 272,
+    "screenshots_and_sheets": 276,
     "videos": 58,
-    "screenshots_total_kb": 60386.5,
+    "screenshots_total_kb": 61201.3,
     "videos_total_mb": 201.62
   },
   "screenshots": [
@@ -50,6 +50,58 @@
       "width": 1276,
       "height": 896,
       "size_kb": 169.9
+    },
+    {
+      "id": "r85-pc-quiet-shot-wide",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "comparison-sheet",
+      "title": "宽屏拉弓与飞行全段装饰对白避让",
+      "caption": "电脑宽屏同场景同拉法前后对照：离弓、首撞与连锁期间两侧喊话不再压住蛋仔和敌塔，待机互动仍在。",
+      "url": "/shots/r85-pc-quiet-shot-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1448-map1-r85-quiet-shot-pc-public",
+      "width": 990,
+      "height": 1026,
+      "size_kb": 191.6
+    },
+    {
+      "id": "r85-pc-quiet-shot-narrow",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "comparison-sheet",
+      "title": "窄屏飞行弧线与落区全程无遮挡",
+      "caption": "电脑窄屏同场景同拉法前后对照：蛋仔身影、飞行弧线、落点和敌塔全程可见，两侧装饰对白退出后不回弹。",
+      "url": "/shots/r85-pc-quiet-shot-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1448-map1-r85-quiet-shot-pc-public",
+      "width": 990,
+      "height": 1026,
+      "size_kb": 184.6
+    },
+    {
+      "id": "r85-pc-quiet-shot-cold-wide",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "screenshot-sheet",
+      "title": "冷进第 3 关宽屏九格时序",
+      "caption": "电脑宽屏常速原片九格：大厅入场、侦察返回、半拉取消零漂移、满拉发射、首撞连锁与回弓全过程。",
+      "url": "/shots/r85-pc-quiet-shot-cold-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1448-map1-r85-quiet-shot-pc-public",
+      "width": 1480,
+      "height": 1026,
+      "size_kb": 266.3
+    },
+    {
+      "id": "r85-pc-quiet-shot-retry-next",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "screenshot-sheet",
+      "title": "同塔再试与进入第 2 关零残留",
+      "caption": "电脑六格实拍：真实点击同塔再试与进入第 2 关均无残留对白，第 2 关满拉爆破画面干净，购物车和背包可用。",
+      "url": "/shots/r85-pc-quiet-shot-retry-next.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1448-map1-r85-quiet-shot-pc-public",
+      "width": 1480,
+      "height": 700,
+      "size_kb": 178.2
     },
     {
       "id": "r85-pc-cloud-wide",
@@ -1713,7 +1765,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.0
+      "size_kb": 119.6
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1726,7 +1778,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 122.9
+      "size_kb": 121.2
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1739,7 +1791,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.9
+      "size_kb": 121.4
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -1752,7 +1804,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.0
+      "size_kb": 122.8
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1765,7 +1817,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 128.0
+      "size_kb": 121.9
     },
     {
       "id": "r76-phone-first-stage",
