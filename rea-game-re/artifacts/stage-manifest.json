@@ -10,21 +10,73 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r90-pc-roll-flight-zero-spin.webp",
+    "url": "/shots/r90-pc-water-ring-before-after.webp",
     "width": 1600,
-    "height": 712,
-    "alt": "三队员零自转无遮挡对照板",
+    "height": 366,
+    "alt": "落水游泳圈与近景前后对照",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 306,
+    "screenshots_and_sheets": 320,
     "videos": 60,
-    "screenshots_total_kb": 66652.8,
+    "screenshots_total_kb": 68761.7,
     "videos_total_mb": 215.1
   },
   "screenshots": [
+    {
+      "id": "r90-pc-water-ring-before-after",
+      "milestone": "R90",
+      "build": "8d0d63e1",
+      "kind": "comparison-sheet",
+      "title": "落水游泳圈与近景前后对照",
+      "caption": "电脑同场景前后对照：官方立体泳圈稳套腰间、圆脸与挥手可见，前景水花压低。",
+      "url": "/shots/r90-pc-water-ring-before-after.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public",
+      "width": 1600,
+      "height": 366,
+      "size_kb": 93.4
+    },
+    {
+      "id": "r90-pc-water-ring-wide",
+      "milestone": "R90",
+      "build": "8d0d63e1",
+      "kind": "screenshot-sheet",
+      "title": "宽屏落水近景九格板",
+      "caption": "电脑宽屏常速：真实入水触发约零点七秒推进、停顿与柔和回弓，主体占比稳定不遮倒计时。",
+      "url": "/shots/r90-pc-water-ring-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 240.0
+    },
+    {
+      "id": "r90-pc-water-ring-narrow",
+      "milestone": "R90",
+      "build": "8d0d63e1",
+      "kind": "screenshot-sheet",
+      "title": "窄屏落水近景九格板",
+      "caption": "电脑窄屏同版：泳圈、提示位置与近景回弓完整可见，静止按住静默零触发。",
+      "url": "/shots/r90-pc-water-ring-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public",
+      "width": 1480,
+      "height": 1136,
+      "size_kb": 248.5
+    },
+    {
+      "id": "r90-pc-water-ring-zoom",
+      "milestone": "R90",
+      "build": "8d0d63e1",
+      "kind": "screenshot",
+      "title": "泳圈腰间特写",
+      "caption": "电脑近景特写：珊瑚红配奶白提手的立体泳圈套在腰间，浮于水面且脸与手不被水花遮挡。",
+      "url": "/shots/r90-pc-water-ring-zoom.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public",
+      "width": 673,
+      "height": 464,
+      "size_kb": 31.1
+    },
     {
       "id": "r90-pc-roll-flight-zero-spin",
       "milestone": "R90",
@@ -154,6 +206,84 @@
       "width": 1360,
       "height": 2020,
       "size_kb": 272.5
+    },
+    {
+      "id": "r90-pc-continue-air-roll-02e",
+      "milestone": "R90",
+      "build": "510060ab",
+      "kind": "comparison-sheet",
+      "title": "空中滚动同命中拉法宽屏复拍",
+      "caption": "电脑宽屏逐帧对照：霜裂低射离弓即持续滚动、命中后自然收肢站稳，动作与分数零偏移。",
+      "url": "/shots/r90-pc-continue-air-roll-02e.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
+      "width": 1164,
+      "height": 562,
+      "size_kb": 115.0
+    },
+    {
+      "id": "r90-pc-continue-air-roll-high",
+      "milestone": "R90",
+      "build": "510060ab",
+      "kind": "comparison-sheet",
+      "title": "跨长高抛真实命中与无缝接力",
+      "caption": "电脑宽屏同拉法高抛跨百帧命中，同角色空中滚动不断、无双身且落地清晰站稳。",
+      "url": "/shots/r90-pc-continue-air-roll-high.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
+      "width": 1164,
+      "height": 562,
+      "size_kb": 112.8
+    },
+    {
+      "id": "r90-pc-continue-takeover",
+      "milestone": "R90",
+      "build": "510060ab",
+      "kind": "screenshot-sheet",
+      "title": "同角色提前接管第二发",
+      "caption": "电脑补拍：队员飞行中玩家提前接管，收尾动画立即让位，第二发滚动逐帧一致。",
+      "url": "/shots/r90-pc-continue-takeover.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
+      "width": 1164,
+      "height": 562,
+      "size_kb": 118.1
+    },
+    {
+      "id": "r90-pc-continue-camp-modals",
+      "milestone": "R90",
+      "build": "8d0d63e1",
+      "kind": "screenshot-sheet",
+      "title": "候场非空采样与弹窗中断恢复",
+      "caption": "电脑宽屏：切换模式与每日签到实点中断轮换，关闭后继续；轮换前后手牌、弹数与解锁状态不变。",
+      "url": "/shots/r90-pc-continue-camp-modals.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
+      "width": 1480,
+      "height": 670,
+      "size_kb": 159.2
+    },
+    {
+      "id": "r90-pc-continue-settle-fix",
+      "milestone": "R90",
+      "build": "510060ab",
+      "kind": "comparison-sheet",
+      "title": "败结提示与重试浮条清理前后",
+      "caption": "电脑逐帧前后对照：失败结算不再补发历史通关成就、气泡清空，同塔重试浮条避开原生广播。",
+      "url": "/shots/r90-pc-continue-settle-fix.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
+      "width": 1504,
+      "height": 2090,
+      "size_kb": 503.7
+    },
+    {
+      "id": "r90-pc-continue-hud3",
+      "milestone": "R90",
+      "build": "8d0d63e1",
+      "kind": "screenshot-sheet",
+      "title": "宽比例无裁切三屏界面复检",
+      "caption": "电脑宽比例视口大厅、签到与失败结算三屏复检：文字和控件不被裁切、不互相遮挡。",
+      "url": "/shots/r90-pc-continue-hud3.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
+      "width": 1600,
+      "height": 290,
+      "size_kb": 65.8
     },
     {
       "id": "r90-pc-camp-unattended",
@@ -1833,6 +1963,58 @@
       "size_kb": 110.1
     },
     {
+      "id": "r77-cover-1215-square",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "screenshot",
+      "title": "主图方封",
+      "caption": "工坊方封：弹弓、蛋仔与峡谷塔阵同框；跨会话复开后仍在，提交前需再核标题。",
+      "url": "/shots/r77-cover-1215-square.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0602-map1-r90-1215-cover-public",
+      "width": 1024,
+      "height": 1024,
+      "size_kb": 96.3
+    },
+    {
+      "id": "r77-cover-1215-flight",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "screenshot",
+      "title": "轮播图：飞越峡谷",
+      "caption": "工坊轮播候选：蛋仔飞越峡谷的飞行瞬间。",
+      "url": "/shots/r77-cover-1215-flight.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0602-map1-r90-1215-cover-public",
+      "width": 1344,
+      "height": 756,
+      "size_kb": 110.3
+    },
+    {
+      "id": "r77-cover-1215-impact",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "screenshot",
+      "title": "轮播图：撞塔",
+      "caption": "工坊轮播候选：命中塔阵的物理破坏瞬间。",
+      "url": "/shots/r77-cover-1215-impact.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0602-map1-r90-1215-cover-public",
+      "width": 1344,
+      "height": 756,
+      "size_kb": 111.7
+    },
+    {
+      "id": "r77-cover-1215-team",
+      "milestone": "R77",
+      "build": "d66dc967",
+      "kind": "screenshot",
+      "title": "轮播图：小队击掌",
+      "caption": "工坊轮播候选：队员归队击掌，封面素材含生成内容，按平台要求如实核验。",
+      "url": "/shots/r77-cover-1215-team.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0602-map1-r90-1215-cover-public",
+      "width": 1344,
+      "height": 756,
+      "size_kb": 106.3
+    },
+    {
       "id": "r77-closeout-s10-a-narrow",
       "milestone": "R77",
       "build": "d10d787a",
@@ -2155,7 +2337,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.1
+      "size_kb": 127.5
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -2168,7 +2350,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.0
+      "size_kb": 127.3
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -2181,7 +2363,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.7
+      "size_kb": 121.2
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -2194,7 +2376,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 127.3
+      "size_kb": 127.7
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -2207,7 +2389,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 134.7
+      "size_kb": 134.8
     },
     {
       "id": "r76-phone-first-stage",
