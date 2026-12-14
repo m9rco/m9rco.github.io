@@ -10,21 +10,112 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r82-pc-r795-compare.webp",
-    "width": 1328,
-    "height": 916,
-    "alt": "云霄俯冲柔光收束前后对照",
+    "url": "/shots/r85-pc-support-high73.webp",
+    "width": 1276,
+    "height": 896,
+    "alt": "后棚顶梁回退恢复翻梁滚箱连锁",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-14-0125-map1-r82-d41be1b93bf1fad4-experience-batch1-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-14-1121-map1-r85-support-fix-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 265,
+    "screenshots_and_sheets": 272,
     "videos": 58,
-    "screenshots_total_kb": 59195.5,
+    "screenshots_total_kb": 60386.5,
     "videos_total_mb": 201.62
   },
   "screenshots": [
+    {
+      "id": "r85-pc-support-high73",
+      "milestone": "R85",
+      "build": "3891f559",
+      "kind": "comparison-sheet",
+      "title": "后棚顶梁回退恢复翻梁滚箱连锁",
+      "caption": "电脑同输入前后对照：仅将后排顶梁向后微调，翻落滚箱重新推倒木柱并触发连锁爆破，其他高低两解不变。",
+      "url": "/shots/r85-pc-support-high73.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1121-map1-r85-support-fix-pc-public",
+      "width": 1276,
+      "height": 896,
+      "size_kb": 186.9
+    },
+    {
+      "id": "r85-pc-support-narrow-clicks",
+      "milestone": "R85",
+      "build": "3891f559",
+      "kind": "comparison-sheet",
+      "title": "窄屏真实点击同塔再试与进入第 2 关",
+      "caption": "电脑窄屏连续实拍：真实点击复原相同塔型、手牌与出击次数，进第 2 关后真实拉弓命中碎块，全程零脚本报错。",
+      "url": "/shots/r85-pc-support-narrow-clicks.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1121-map1-r85-support-fix-pc-public",
+      "width": 1276,
+      "height": 896,
+      "size_kb": 169.9
+    },
+    {
+      "id": "r85-pc-cloud-wide",
+      "milestone": "R85",
+      "build": "abb115d2",
+      "kind": "comparison-sheet",
+      "title": "高空硬球云改为原生软边云",
+      "caption": "电脑同发对照：撤除灰黄圆底硬球与随身云团，改用稀疏软边装饰云，蓝天留白且顶部提示不被遮挡。",
+      "url": "/shots/r85-pc-cloud-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1042-map1-r85-cloud-fix-pc-public",
+      "width": 1600,
+      "height": 742,
+      "size_kb": 177.2
+    },
+    {
+      "id": "r85-pc-cloud-narrow-restart",
+      "milestone": "R85",
+      "build": "abb115d2",
+      "kind": "comparison-sheet",
+      "title": "窄屏穿云薄雾与飞行中重开零残留",
+      "caption": "电脑窄屏实拍：穿云薄雾轻散即消，低射零干扰，穿云瞬间重开后薄雾与俯冲提示同步清空。",
+      "url": "/shots/r85-pc-cloud-narrow-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1042-map1-r85-cloud-fix-pc-public",
+      "width": 1156,
+      "height": 802,
+      "size_kb": 139.9
+    },
+    {
+      "id": "r85-pc-batch2-steep-ghost",
+      "milestone": "R85",
+      "build": "ea3265a4",
+      "kind": "comparison-sheet",
+      "title": "陡抛近失容错与回弓短暂弧线",
+      "caption": "电脑同机位对照：后棚让陡抛近失可砸歪木梁并露出连锁路线，再次拉弓短暂显示上一发弧线且输入阈值不变。",
+      "url": "/shots/r85-pc-batch2-steep-ghost.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1015-map1-r83-r85-batch2-pc-public",
+      "width": 1316,
+      "height": 894,
+      "size_kb": 166.6
+    },
+    {
+      "id": "r85-pc-batch2-relay",
+      "milestone": "R85",
+      "build": "ea3265a4",
+      "kind": "comparison-sheet",
+      "title": "共塔接力与断线无损接棒",
+      "caption": "电脑宽窄实拍：同一残塔轮换出击、抢拖拦截、滚动等待轻提示，射手掉线后余次、得分与残塔完整保留。",
+      "url": "/shots/r85-pc-batch2-relay.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1015-map1-r83-r85-batch2-pc-public",
+      "width": 1316,
+      "height": 894,
+      "size_kb": 182.9
+    },
+    {
+      "id": "r85-pc-batch2-restart",
+      "milestone": "R85",
+      "build": "ea3265a4",
+      "kind": "comparison-sheet",
+      "title": "一步同塔复开与宽窄安静结算",
+      "caption": "电脑宽窄对照：胜败两态均一步复原塔型、手牌与出击次数，离弓与破坏返还分开记账，结算行零裁切。",
+      "url": "/shots/r85-pc-batch2-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1015-map1-r83-r85-batch2-pc-public",
+      "width": 1316,
+      "height": 894,
+      "size_kb": 178.6
+    },
     {
       "id": "r82-pc-r795-compare",
       "milestone": "R82",
@@ -1622,7 +1713,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.7
+      "size_kb": 120.0
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1635,7 +1726,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.8
+      "size_kb": 122.9
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1648,7 +1739,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 123.7
+      "size_kb": 120.9
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -1661,7 +1752,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 131.6
+      "size_kb": 121.0
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1674,7 +1765,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 125.0
+      "size_kb": 128.0
     },
     {
       "id": "r76-phone-first-stage",
