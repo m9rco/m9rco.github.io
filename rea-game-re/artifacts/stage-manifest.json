@@ -10,21 +10,99 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r85-pc-support-high73.webp",
-    "width": 1276,
-    "height": 896,
-    "alt": "后棚顶梁回退恢复翻梁滚箱连锁",
+    "url": "/shots/r88-pc-gift-relay-wide.webp",
+    "width": 1600,
+    "height": 740,
+    "alt": "礼物箱两种结果同塔接题宽屏实拍",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-14-1121-map1-r85-support-fix-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 276,
-    "videos": 58,
-    "screenshots_total_kb": 61201.3,
-    "videos_total_mb": 201.62
+    "screenshots_and_sheets": 285,
+    "videos": 60,
+    "screenshots_total_kb": 62661.1,
+    "videos_total_mb": 215.1
   },
   "screenshots": [
+    {
+      "id": "r88-pc-gift-relay-wide",
+      "milestone": "R88",
+      "build": "ea4a9c28",
+      "kind": "screenshot-sheet",
+      "title": "礼物箱两种结果同塔接题宽屏实拍",
+      "caption": "电脑宽屏连续实拍：礼物摔掉照常三星通关、保住则安静展示惊喜且零额外货币，随后同塔同手牌离线接题。",
+      "url": "/shots/r88-pc-gift-relay-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1600,
+      "height": 740,
+      "size_kb": 152.8
+    },
+    {
+      "id": "r88-pc-gift-relay-narrow",
+      "milestone": "R88",
+      "build": "ea4a9c28",
+      "kind": "screenshot-sheet",
+      "title": "礼物箱与离线接题窄屏实拍",
+      "caption": "电脑窄屏连续实拍：接题提示、两种礼物结果与宽屏一致，真实点击进第 2 关零残留。",
+      "url": "/shots/r88-pc-gift-relay-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1600,
+      "height": 740,
+      "size_kb": 152.0
+    },
+    {
+      "id": "r89-pc-first-shot-covers",
+      "milestone": "R89",
+      "build": "30814c43",
+      "kind": "comparison-sheet",
+      "title": "三组实打首发封面候选",
+      "caption": "电脑同局实打拼图：低柱拉弓、穿云俯冲与冬日礼物三组固定标题封面候选，供审片挑选。",
+      "url": "/shots/r89-pc-first-shot-covers.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1600,
+      "height": 394,
+      "size_kb": 95.2
+    },
+    {
+      "id": "r86-pc-winter-wide",
+      "milestone": "R86",
+      "build": "30814c43",
+      "kind": "screenshot-sheet",
+      "title": "冬日峡谷四机位宽屏实拍",
+      "caption": "电脑宽屏实拍：大厅入冬、首关樱谷初雪、冰河开裂与雪山温泉四机位，遮住关名仍清晰可读。",
+      "url": "/shots/r86-pc-winter-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1390,
+      "height": 940,
+      "size_kb": 205.8
+    },
+    {
+      "id": "r86-pc-winter-narrow",
+      "milestone": "R86",
+      "build": "30814c43",
+      "kind": "screenshot-sheet",
+      "title": "冬日峡谷四机位窄屏实拍",
+      "caption": "电脑窄屏实拍：四机位标题、滚过雪粉与草地微反馈在窄视口内完整呈现。",
+      "url": "/shots/r86-pc-winter-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1390,
+      "height": 940,
+      "size_kb": 202.4
+    },
+    {
+      "id": "r86-pc-native-roll",
+      "milestone": "R86",
+      "build": "869d438b",
+      "kind": "comparison-sheet",
+      "title": "三人抱团翻滚开关前后对照",
+      "caption": "电脑宽屏同场景对照：落地翻滚与起身归队开关清晰可辨，普通低射无额外飞行风线。",
+      "url": "/shots/r86-pc-native-roll.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1600,
+      "height": 732,
+      "size_kb": 187.2
+    },
     {
       "id": "r85-pc-support-high73",
       "milestone": "R85",
@@ -102,6 +180,45 @@
       "width": 1480,
       "height": 700,
       "size_kb": 178.2
+    },
+    {
+      "id": "r85-phone-1214g-board",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "screenshot-sheet",
+      "title": "第二批双端定版十二格真机时序",
+      "caption": "USB 小米同版实拍：冷进大厅、平滑切瞄准、侦察返回、半拉取消、高抛连锁、同塔复开与回厅全程可见。",
+      "url": "/shots/r85-phone-1214g-board.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1480,
+      "height": 1026,
+      "size_kb": 219.6
+    },
+    {
+      "id": "r85-phone-1214g-settle",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "screenshot",
+      "title": "同版高抛连锁后的自然结算",
+      "caption": "USB 小米同版实拍：结算牌完整可读，顶部与底部信息不压栏，商店条不遮挡画面。",
+      "url": "/shots/r85-phone-1214g-settle.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 103.9
+    },
+    {
+      "id": "r85-phone-1214g-next",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "kind": "screenshot",
+      "title": "同塔复开后进入下一关",
+      "caption": "USB 小米同版实拍：同一关重打并顺利进入下一关，切场后弹量、塔型与手牌均复位。",
+      "url": "/shots/r85-phone-1214g-next.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1600,
+      "height": 720,
+      "size_kb": 108.5
     },
     {
       "id": "r85-pc-cloud-wide",
@@ -1765,7 +1882,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 119.6
+      "size_kb": 129.0
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1778,7 +1895,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.2
+      "size_kb": 131.2
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1791,7 +1908,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.4
+      "size_kb": 123.8
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -1804,7 +1921,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 122.8
+      "size_kb": 121.9
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1817,7 +1934,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.9
+      "size_kb": 133.4
     },
     {
       "id": "r76-phone-first-stage",
@@ -3615,6 +3732,36 @@
     }
   ],
   "videos": [
+    {
+      "id": "r85-phone-1214g-main",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "title": "R85 · 大厅切瞄准、高抛连锁与回厅 102 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：冷进大厅平滑切瞄准、侦察返回、半拉取消、高抛命中倒塌、零商店遮挡与活跃期零对白干扰，同塔一步复开并片内回厅，全程零错零警；自动化模拟触控非真人手操。",
+      "url": "/videos/r85-phone-1214g-main.mp4",
+      "poster_url": "/shots/r85-pc-support-high73.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 102.3,
+      "size_kb": 7967.5,
+      "size_mb": 7.78
+    },
+    {
+      "id": "r85-phone-1214g-next",
+      "milestone": "R85",
+      "build": "1e23e8a7",
+      "title": "R85 · 同塔复开、自然结算与进入下一关 80 秒连续真机实录",
+      "caption": "USB 小米连续 screenrecord 原片：自然结算后同塔一步复开并进入下一关，切场与再发均零残留；错误零，末帧开日志窗出现一条引擎瞬时内存提示；自动化模拟触控非真人手操。",
+      "url": "/videos/r85-phone-1214g-next.mp4",
+      "poster_url": "/shots/r85-pc-support-high73.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public",
+      "width": 1280,
+      "height": 576,
+      "duration_s": 77.4,
+      "size_kb": 5842.3,
+      "size_mb": 5.71
+    },
     {
       "id": "r79c-phone-closeout-main",
       "milestone": "R79",
