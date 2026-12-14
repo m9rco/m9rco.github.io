@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 298,
+    "screenshots_and_sheets": 306,
     "videos": 60,
-    "screenshots_total_kb": 65066.1,
+    "screenshots_total_kb": 66652.8,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -130,6 +130,71 @@
       "size_kb": 73.8
     },
     {
+      "id": "r90-pc-hud3-checkin",
+      "milestone": "R90",
+      "build": "f909ce41",
+      "kind": "comparison-sheet",
+      "title": "每日签到界面修正前后对照",
+      "caption": "电脑宽比例无裁切：签到面板官方金币图标、七日节点居中并上移避开弹弓叉尖，关闭后红点干净收起。",
+      "url": "/shots/r90-pc-hud3-checkin.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0126-map1-r90-hud3-pc-public",
+      "width": 1360,
+      "height": 2674,
+      "size_kb": 322.9
+    },
+    {
+      "id": "r90-pc-hud3-settlement",
+      "milestone": "R90",
+      "build": "f909ce41",
+      "kind": "comparison-sheet",
+      "title": "失败结算界面修正前后对照",
+      "caption": "电脑宽比例无裁切：失败面板在广播与成就条之间留出净空，判因与建议分行、升级技能与返回大厅同排可点。",
+      "url": "/shots/r90-pc-hud3-settlement.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0126-map1-r90-hud3-pc-public",
+      "width": 1360,
+      "height": 2020,
+      "size_kb": 272.5
+    },
+    {
+      "id": "r90-pc-camp-unattended",
+      "milestone": "R90",
+      "build": "b7281feb",
+      "kind": "screenshot-sheet",
+      "title": "空闲大厅小队实景轮换全景",
+      "caption": "电脑宽屏无人操作：全景同框展示弹弓与队员，前一位绕后归队、下一位上弓，镜头平滑跟近弓兜。",
+      "url": "/shots/r90-pc-camp-unattended.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0215-map1-r90-camp-showcase-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 276.6
+    },
+    {
+      "id": "r90-pc-camp-takeover1",
+      "milestone": "R90",
+      "build": "b7281feb",
+      "kind": "screenshot-sheet",
+      "title": "候场自拉途中直接接管",
+      "caption": "电脑实景：队员在弓兜内自拉途中玩家直接接管，镜头与输入同帧让权，拉弓取消零扣弹、重拉正常发射。",
+      "url": "/shots/r90-pc-camp-takeover1.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0215-map1-r90-camp-showcase-pc-public",
+      "width": 1480,
+      "height": 670,
+      "size_kb": 171.4
+    },
+    {
+      "id": "r90-pc-camp-takeover2",
+      "milestone": "R90",
+      "build": "b7281feb",
+      "kind": "screenshot-sheet",
+      "title": "候场跳兜途中接管与回厅恢复",
+      "caption": "电脑实景：跳兜途中直接接管与回大厅后干净恢复轮换，全程零测试切卡或强制近景指令。",
+      "url": "/shots/r90-pc-camp-takeover2.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0215-map1-r90-camp-showcase-pc-public",
+      "width": 1480,
+      "height": 670,
+      "size_kb": 152.5
+    },
+    {
       "id": "r88-pc-gift-relay-wide",
       "milestone": "R88",
       "build": "ea4a9c28",
@@ -154,6 +219,45 @@
       "width": 1600,
       "height": 740,
       "size_kb": 152.0
+    },
+    {
+      "id": "r90-pc-air-roll-3roles",
+      "milestone": "R90",
+      "build": "27aae2bc",
+      "kind": "comparison-sheet",
+      "title": "三队员空中持续滚动与零自转对照",
+      "caption": "电脑同塔同拉法：离弓即刻收肢滚动，三角色体态与得分逐位一致，零自转基线仅作对照。",
+      "url": "/shots/r90-pc-air-roll-3roles.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0043-map1-r90-air-roll-pc-public",
+      "width": 1310,
+      "height": 758,
+      "size_kb": 151.4
+    },
+    {
+      "id": "r90-pc-air-roll-longflight",
+      "milestone": "R90",
+      "build": "27aae2bc",
+      "kind": "comparison-sheet",
+      "title": "跨长高抛无缝接力与宽窄一致",
+      "caption": "电脑高抛 73 度跨越原生滚动上限，同角色无缝接力保态，宽窄视口零双身、零中途露手脚。",
+      "url": "/shots/r90-pc-air-roll-longflight.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0043-map1-r90-air-roll-pc-public",
+      "width": 1600,
+      "height": 452,
+      "size_kb": 126.9
+    },
+    {
+      "id": "r90-pc-air-roll-edges",
+      "milestone": "R90",
+      "build": "27aae2bc",
+      "kind": "comparison-sheet",
+      "title": "提前接管、技能与落水边界",
+      "caption": "电脑补测塔区提前接管后第二发滚动、三角色技能、快速重开与落水浮圈清理均干净无残留。",
+      "url": "/shots/r90-pc-air-roll-edges.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0043-map1-r90-air-roll-pc-public",
+      "width": 1164,
+      "height": 590,
+      "size_kb": 103.7
     },
     {
       "id": "r90-pc-1214coff-clouds-wide",
@@ -2051,7 +2155,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.6
+      "size_kb": 129.1
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -2064,7 +2168,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 128.5
+      "size_kb": 129.0
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -2077,7 +2181,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.8
+      "size_kb": 121.7
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -2090,7 +2194,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.4
+      "size_kb": 127.3
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -2103,7 +2207,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 132.7
+      "size_kb": 134.7
     },
     {
       "id": "r76-phone-first-stage",
