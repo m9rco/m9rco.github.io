@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 285,
+    "screenshots_and_sheets": 290,
     "videos": 60,
-    "screenshots_total_kb": 62661.1,
+    "screenshots_total_kb": 63786.7,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -50,6 +50,71 @@
       "width": 1600,
       "height": 740,
       "size_kb": 152.0
+    },
+    {
+      "id": "r90-pc-1214coff-clouds-wide",
+      "milestone": "R90",
+      "build": "17bff3e2",
+      "kind": "comparison-sheet",
+      "title": "宽屏高空近景装饰云关闭前后对照",
+      "caption": "电脑宽屏同拉法高抛前后对照：四组近景白条消除、天空通透，穿云高度判定、薄雾与俯冲气流层次保留。",
+      "url": "/shots/r90-pc-1214coff-clouds-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1820-map1-r90-1214c-off-pc-public",
+      "width": 1600,
+      "height": 738,
+      "size_kb": 161.6
+    },
+    {
+      "id": "r90-pc-1214coff-clouds-narrow",
+      "milestone": "R90",
+      "build": "17bff3e2",
+      "kind": "comparison-sheet",
+      "title": "窄屏高空近景装饰云关闭前后对照",
+      "caption": "电脑窄屏同拉法高抛前后对照：天空白条彻底消除，低射零风线、同塔重试与切关无残留均保持。",
+      "url": "/shots/r90-pc-1214coff-clouds-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1820-map1-r90-1214c-off-pc-public",
+      "width": 1600,
+      "height": 738,
+      "size_kb": 164.7
+    },
+    {
+      "id": "r90-pc-1214coff-rolling-zoom",
+      "milestone": "R90",
+      "build": "17bff3e2",
+      "kind": "comparison-sheet",
+      "title": "三队员空中翻滚逐人放大对照条",
+      "caption": "电脑无气泡五倍放大十八格：冲刺、霜裂、爆裂三位角色关闭绕心自转后空中严格直立。",
+      "url": "/shots/r90-pc-1214coff-rolling-zoom.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1820-map1-r90-1214c-off-pc-public",
+      "width": 1010,
+      "height": 1376,
+      "size_kb": 110.2
+    },
+    {
+      "id": "r90-pc-1214coff-rolling-flight",
+      "milestone": "R90",
+      "build": "17bff3e2",
+      "kind": "comparison-sheet",
+      "title": "原生滚动与绕心自转完整飞行对照板",
+      "caption": "电脑同机位逐人全程：引擎播放 rolling 不报错却无原生抱团翻滚骨骼，绕心自转仍是必要表现手段。",
+      "url": "/shots/r90-pc-1214coff-rolling-flight.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1820-map1-r90-1214c-off-pc-public",
+      "width": 1600,
+      "height": 2126,
+      "size_kb": 541.9
+    },
+    {
+      "id": "r90-pc-1214coff-rolling-closeup",
+      "milestone": "R90",
+      "build": "17bff3e2",
+      "kind": "screenshot-sheet",
+      "title": "三队员零气泡特写动作对照",
+      "caption": "电脑无气泡特写：三名队员待机、跳跃与奔跑动作逐一对照，对弹道碰撞与计分零干扰。",
+      "url": "/shots/r90-pc-1214coff-rolling-closeup.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-1820-map1-r90-1214c-off-pc-public",
+      "width": 1600,
+      "height": 572,
+      "size_kb": 155.1
     },
     {
       "id": "r89-pc-first-shot-covers",
@@ -1882,7 +1947,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.0
+      "size_kb": 129.2
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1895,7 +1960,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 131.2
+      "size_kb": 128.8
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1908,7 +1973,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 123.8
+      "size_kb": 121.8
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -1921,7 +1986,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.9
+      "size_kb": 120.7
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1934,7 +1999,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 133.4
+      "size_kb": 130.9
     },
     {
       "id": "r76-phone-first-stage",
