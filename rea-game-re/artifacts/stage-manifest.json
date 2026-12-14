@@ -10,21 +10,125 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r88-pc-gift-relay-wide.webp",
+    "url": "/shots/r90-pc-roll-flight-zero-spin.webp",
     "width": 1600,
-    "height": 740,
-    "alt": "礼物箱两种结果同塔接题宽屏实拍",
+    "height": 712,
+    "alt": "三队员零自转无遮挡对照板",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-14-1755-map1-r90-ea4a9c28-batch3-final-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 290,
+    "screenshots_and_sheets": 298,
     "videos": 60,
-    "screenshots_total_kb": 63786.7,
+    "screenshots_total_kb": 65066.1,
     "videos_total_mb": 215.1
   },
   "screenshots": [
+    {
+      "id": "r90-pc-roll-flight-zero-spin",
+      "milestone": "R90",
+      "build": "4a395da3",
+      "kind": "comparison-sheet",
+      "title": "三队员零自转无遮挡对照板",
+      "caption": "电脑同塔同拉法：冲刺、霜裂、爆裂关闭飞行自转后保持立正，作为翻滚节奏修正的零自转基线。",
+      "url": "/shots/r90-pc-roll-flight-zero-spin.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public",
+      "width": 1600,
+      "height": 712,
+      "size_kb": 179.1
+    },
+    {
+      "id": "r90-pc-roll-flight-three-roles",
+      "milestone": "R90",
+      "build": "4a395da3",
+      "kind": "screenshot-sheet",
+      "title": "三队员飞行前翻、首撞收肢与站稳对照",
+      "caption": "电脑三角色全流程实拍：入兜立正、离弓前翻、首撞收肢短滚、落稳后清楚站立再归队。",
+      "url": "/shots/r90-pc-roll-flight-three-roles.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public",
+      "width": 1600,
+      "height": 936,
+      "size_kb": 263.1
+    },
+    {
+      "id": "r90-pc-roll-flight-edges",
+      "milestone": "R90",
+      "build": "4a395da3",
+      "kind": "comparison-sheet",
+      "title": "高抛、连发、近塔技能与滚中重开边界板",
+      "caption": "电脑高抛 73 度、防塔顶误展开、连发、近塔施技、落水掠过与真重开逐项实证，碎块得分与弹药逐位一致。",
+      "url": "/shots/r90-pc-roll-flight-edges.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public",
+      "width": 1600,
+      "height": 488,
+      "size_kb": 126.0
+    },
+    {
+      "id": "r90-pc-roll-flight-wide-narrow",
+      "milestone": "R90",
+      "build": "4a395da3",
+      "kind": "screenshot-sheet",
+      "title": "宽窄双视口真实鼠标拉弓实拍",
+      "caption": "电脑宽屏与窄屏真实鼠标入兜、回拉、取消与发射全流程，动作节奏一致且零错零警。",
+      "url": "/shots/r90-pc-roll-flight-wide-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public",
+      "width": 1600,
+      "height": 712,
+      "size_kb": 213.3
+    },
+    {
+      "id": "r90-pc-roll-flight-closeup",
+      "milestone": "R90",
+      "build": "4a395da3",
+      "kind": "screenshot-sheet",
+      "title": "首转、中空、收肢与站稳近景特写",
+      "caption": "电脑近景逐帧：首帧翻转、中空翻滚、首撞收肢、短滚与落地站稳清晰可见。",
+      "url": "/shots/r90-pc-roll-flight-closeup.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2305-map1-r90-roll-flight-pc-public",
+      "width": 1600,
+      "height": 708,
+      "size_kb": 175.3
+    },
+    {
+      "id": "r90-pc-roll-finish-wide",
+      "milestone": "R90",
+      "build": "07cc1cc4",
+      "kind": "screenshot-sheet",
+      "title": "宽屏两发漏站用例站稳收尾",
+      "caption": "电脑宽屏常速实拍：霜裂近低射与冲刺高抛俯冲命中后自然滚落、展肢站稳再归队。",
+      "url": "/shots/r90-pc-roll-finish-wide.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2354-map1-r90-roll-finish-pc-public",
+      "width": 1600,
+      "height": 434,
+      "size_kb": 124.5
+    },
+    {
+      "id": "r90-pc-roll-finish-narrow",
+      "milestone": "R90",
+      "build": "07cc1cc4",
+      "kind": "screenshot-sheet",
+      "title": "窄屏两发漏站用例站稳收尾",
+      "caption": "电脑窄屏同场景同拉法：收尾动画与逻辑装填解耦后，站稳帧清晰且下一发可用时间不延后。",
+      "url": "/shots/r90-pc-roll-finish-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2354-map1-r90-roll-finish-pc-public",
+      "width": 1600,
+      "height": 434,
+      "size_kb": 122.7
+    },
+    {
+      "id": "r90-pc-roll-finish-boundaries",
+      "milestone": "R90",
+      "build": "07cc1cc4",
+      "kind": "comparison-sheet",
+      "title": "异人并行收尾、提前接管与收尾中重开",
+      "caption": "电脑逐项实证：换人出击前队员完成站立归队，收尾期拉弓零延迟接管，快速重开干净复位。",
+      "url": "/shots/r90-pc-roll-finish-boundaries.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-14-2354-map1-r90-roll-finish-pc-public",
+      "width": 1600,
+      "height": 238,
+      "size_kb": 73.8
+    },
     {
       "id": "r88-pc-gift-relay-wide",
       "milestone": "R88",
@@ -1947,7 +2051,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.2
+      "size_kb": 129.6
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -1960,7 +2064,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 128.8
+      "size_kb": 128.5
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -1986,7 +2090,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.7
+      "size_kb": 120.4
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -1999,7 +2103,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 130.9
+      "size_kb": 132.7
     },
     {
       "id": "r76-phone-first-stage",
