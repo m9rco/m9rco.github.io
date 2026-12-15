@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 354,
+    "screenshots_and_sheets": 358,
     "videos": 60,
-    "screenshots_total_kb": 73703.5,
+    "screenshots_total_kb": 74219.7,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -310,6 +310,58 @@
       "width": 1600,
       "height": 676,
       "size_kb": 180.1
+    },
+    {
+      "id": "r90-pc-pose-ui-camp",
+      "milestone": "R90",
+      "build": "b9f2487f",
+      "kind": "screenshot",
+      "title": "宽屏候场待机与界面比例",
+      "caption": "默认小黄候场恢复垂手站姿，触摸后正常恢复；营地字号与按钮间距调整后宽屏实拍。",
+      "url": "/shots/r90-pc-pose-ui-camp.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0116-map1-r90-pose-ui-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 158.9
+    },
+    {
+      "id": "r90-pc-pose-ui-bubble",
+      "milestone": "R90",
+      "build": "b9f2487f",
+      "kind": "screenshot",
+      "title": "弓上回拉气泡缩小并绑定场景尾点",
+      "caption": "第 5 关宽屏进关引导实拍：弓上提示气泡缩小并贴场景尾点，不再挤占弹道视野。",
+      "url": "/shots/r90-pc-pose-ui-bubble.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0116-map1-r90-pose-ui-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 126.8
+    },
+    {
+      "id": "r90-pc-pose-ui-long-cancel",
+      "milestone": "R90",
+      "build": "b9f2487f",
+      "kind": "screenshot",
+      "title": "长屏回拉取消不扣弹",
+      "caption": "第 5 关长屏实拖后回拉取消，弹数保持四发不扣；三种画幅均已从营地进入已有进度。",
+      "url": "/shots/r90-pc-pose-ui-long-cancel.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0116-map1-r90-pose-ui-pc-public",
+      "width": 1332,
+      "height": 612,
+      "size_kb": 104.1
+    },
+    {
+      "id": "r90-pc-pose-ui-restart",
+      "milestone": "R90",
+      "build": "b9f2487f",
+      "kind": "restart-screenshot",
+      "title": "第 5 关失败后重开恢复四发零分",
+      "caption": "宽屏六发失败后实点「再来一次」，弹数恢复四发、分数归零；本轮未作胜利或全关复验。",
+      "url": "/shots/r90-pc-pose-ui-restart.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0116-map1-r90-pose-ui-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 126.4
     },
     {
       "id": "r90-pc-readiness-skill-timing",
