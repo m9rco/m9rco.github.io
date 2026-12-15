@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 340,
+    "screenshots_and_sheets": 346,
     "videos": 60,
-    "screenshots_total_kb": 72031.9,
+    "screenshots_total_kb": 72914.8,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -273,6 +273,84 @@
       "size_kb": 195.1
     },
     {
+      "id": "r90-pc-relic-before-after",
+      "milestone": "R90",
+      "build": "efce5ba1",
+      "kind": "comparison-sheet",
+      "title": "第十五关秘宝三选一点击修复前后",
+      "caption": "修前三卡实点零选且弹弓被锁，实机核出事件注册名不存在与文字标签拦截触控双根因；修复保留一键回退，不改美术布局与数值。",
+      "url": "/shots/r90-pc-relic-before-after.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1730-map1-r90-relic-click-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 133.6
+    },
+    {
+      "id": "r90-pc-relic-wide-narrow",
+      "milestone": "R90",
+      "build": "efce5ba1",
+      "kind": "comparison-sheet",
+      "title": "宽窄屏三卡六项实点与清理",
+      "caption": "宽窄两档三卡标题区、说明区与中心区六项全过，极速重复点仅生效一次，过波保留、下一波实拉发射、回厅与败结重开清理全通过。",
+      "url": "/shots/r90-pc-relic-wide-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1730-map1-r90-relic-click-public",
+      "width": 1600,
+      "height": 676,
+      "size_kb": 165.7
+    },
+    {
+      "id": "r90-pc-relic-3waves",
+      "milestone": "R90",
+      "build": "efce5ba1",
+      "kind": "comparison-sheet",
+      "title": "普通六发同局三波连闯与断弹留证",
+      "caption": "原始六发连清前两波、两轮实点装备秘宝进第三波并一发击倒龙骨巨像；未改补弹，第三波余兵断弹如实留证，仅提可回退建议。",
+      "url": "/shots/r90-pc-relic-3waves.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1730-map1-r90-relic-click-public",
+      "width": 1600,
+      "height": 676,
+      "size_kb": 180.1
+    },
+    {
+      "id": "r90-pc-readiness-skill-timing",
+      "milestone": "R90",
+      "build": "745ac22c",
+      "kind": "comparison-sheet",
+      "title": "三视口冷启动与空中技能时机提示前后对照",
+      "caption": "宽窄与手机比例冷启进厅到首关可拉约一点五秒，误拖撤拉零扣弹；第二关首次空中技能补一次性时机短提示，修前后逐格对照。",
+      "url": "/shots/r90-pc-readiness-skill-timing.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1535-map1-r90-pc-readiness-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 159.6
+    },
+    {
+      "id": "r90-pc-readiness-publish-form",
+      "milestone": "R90",
+      "build": "745ac22c",
+      "kind": "screenshot",
+      "title": "工坊发布资料只读核查",
+      "caption": "跨重启名称回退、简介四十五字上限、封面顺序与人工智能封面勾选项均按只读口径核验，内部填写清单已落盘。",
+      "url": "/shots/r90-pc-readiness-publish-form.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1535-map1-r90-pc-readiness-public",
+      "width": 1172,
+      "height": 856,
+      "size_kb": 83.6
+    },
+    {
+      "id": "r90-pc-readiness-s15-diagnosis",
+      "milestone": "R90",
+      "build": "745ac22c",
+      "kind": "screenshot-sheet",
+      "title": "第十五关钢盔减伤与分波诊断",
+      "caption": "逐局核清低平直击反复触发钢盔减伤，实测普通一级技能三发清外城，分波确认第二波与第三波可清；未改第十五关逻辑。",
+      "url": "/shots/r90-pc-readiness-s15-diagnosis.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1535-map1-r90-pc-readiness-public",
+      "width": 1600,
+      "height": 676,
+      "size_kb": 167.4
+    },
+    {
       "id": "r90-pc-pconly-s2-win-s3",
       "milestone": "R90",
       "build": "3345610a",
@@ -413,7 +491,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 115.4
+      "size_kb": 115.5
     },
     {
       "id": "r90-pc-continue-air-roll-high",
@@ -426,7 +504,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 112.3
+      "size_kb": 111.9
     },
     {
       "id": "r90-pc-continue-takeover",
@@ -439,7 +517,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 117.6
+      "size_kb": 117.3
     },
     {
       "id": "r90-pc-continue-camp-modals",
@@ -2597,7 +2675,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 128.9
+      "size_kb": 128.2
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -2610,7 +2688,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 127.6
+      "size_kb": 129.2
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -2623,7 +2701,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.7
+      "size_kb": 123.6
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -2636,7 +2714,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 124.7
+      "size_kb": 120.7
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -2649,7 +2727,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 136.5
+      "size_kb": 130.2
     },
     {
       "id": "r76-phone-first-stage",
