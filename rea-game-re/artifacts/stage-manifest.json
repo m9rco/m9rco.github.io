@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 332,
+    "screenshots_and_sheets": 335,
     "videos": 60,
-    "screenshots_total_kb": 70854.1,
+    "screenshots_total_kb": 71323.2,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -244,7 +244,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0858-map1-r90-review1-parity-pc-public",
       "width": 1600,
       "height": 344,
-      "size_kb": 84.8
+      "size_kb": 84.5
     },
     {
       "id": "r90-pc-review1-s2-routes",
@@ -271,6 +271,45 @@
       "width": 1144,
       "height": 1080,
       "size_kb": 195.1
+    },
+    {
+      "id": "r90-pc-pconly-s2-win-s3",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "comparison-sheet",
+      "title": "第二关五发可复现通解真胜并进凛冬",
+      "caption": "电脑按自然续关手牌连续三次真实打过第二关（740/640/640），真点第 3 关并首球炸顶 960 分；塔型与物理零改动。",
+      "url": "/shots/r90-pc-pconly-s2-win-s3.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1138-map1-r90-pc-only-four-items-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 128.2
+    },
+    {
+      "id": "r90-pc-pconly-s4-s5-s6",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "comparison-sheet",
+      "title": "第四关红枫与第五关雪山王真胜进第六关",
+      "caption": "电脑实打第四关 2/2 真胜、第五关三发三星真胜并进第六关，首领倒地后右上血条准确显示剩余目标 1/3。",
+      "url": "/shots/r90-pc-pconly-s4-s5-s6.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1138-map1-r90-pc-only-four-items-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 131.9
+    },
+    {
+      "id": "r90-pc-pconly-t10-s15",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "screenshot-sheet",
+      "title": "出手者断线交棒、倒计时跨零与第十五关实打",
+      "caption": "电脑双人轮射中拉弓或飞行断线均顺畅交棒、不误扣弹不重奖；合作十八秒、攻防三十秒与原生五分钟倒计时跨零零错零警，第十五关七发实打至结算。",
+      "url": "/shots/r90-pc-pconly-t10-s15.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1138-map1-r90-pc-only-four-items-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 209.3
     },
     {
       "id": "r90-pc-hud3-checkin",
