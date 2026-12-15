@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 350,
+    "screenshots_and_sheets": 354,
     "videos": 60,
-    "screenshots_total_kb": 73326.0,
+    "screenshots_total_kb": 73703.5,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -543,7 +543,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 115.5
+      "size_kb": 114.7
     },
     {
       "id": "r90-pc-continue-air-roll-high",
@@ -556,7 +556,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 112.5
+      "size_kb": 112.7
     },
     {
       "id": "r90-pc-continue-takeover",
@@ -569,7 +569,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 117.4
+      "size_kb": 118.0
     },
     {
       "id": "r90-pc-continue-camp-modals",
@@ -739,6 +739,58 @@
       "width": 1297,
       "height": 774,
       "size_kb": 112.4
+    },
+    {
+      "id": "r90-pc-arc-curve-74deg",
+      "milestone": "R90",
+      "build": "771e6b66",
+      "kind": "comparison-sheet",
+      "title": "74 度高角撞梁跟拍前后对照",
+      "caption": "统一连续高抛跟拍曲线与升落双段屏高单调护栏后，宽窄与长屏三类视口的过顶回落都恢复自然单峰抛物线，镜头不再滞后上抬再反升，地形参照全程可见；物理首撞、得分与余弹同改前逐位一致。",
+      "url": "/shots/r90-pc-arc-curve-74deg.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-2141-map1-r90-arc-polish-pc-public",
+      "width": 960,
+      "height": 420,
+      "size_kb": 18.6
+    },
+    {
+      "id": "r90-pc-arc-curve-79deg",
+      "milestone": "R90",
+      "build": "771e6b66",
+      "kind": "comparison-sheet",
+      "title": "79 度高角落水跟拍前后对照",
+      "caption": "高角落水的下降段不再反向上升，三类视口屏高严格单调、零视觉反升；首次入水接触、物理哈希与余弹同改前一致，不靠压缩轨迹或裁掉地形换取画面。",
+      "url": "/shots/r90-pc-arc-curve-79deg.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-2141-map1-r90-arc-polish-pc-public",
+      "width": 960,
+      "height": 420,
+      "size_kb": 18.9
+    },
+    {
+      "id": "r90-pc-arc-frames",
+      "milestone": "R90",
+      "build": "771e6b66",
+      "kind": "comparison-sheet",
+      "title": "高抛升落帧序列前后对照",
+      "caption": "从升空到过顶再到回落逐帧对照，镜头过顶前平缓减速、回落时不追过角色；塔顶与山树地形参照始终在画面内，不露左岸空地。",
+      "url": "/shots/r90-pc-arc-frames.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-2141-map1-r90-arc-polish-pc-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 139.8
+    },
+    {
+      "id": "r90-pc-arc-aim-dots",
+      "milestone": "R90",
+      "build": "771e6b66",
+      "kind": "comparison-sheet",
+      "title": "高角预瞄引导点前后对照",
+      "caption": "原先约六成引导点飞出屏幕上缘且左台上方高空点被剔除；改为严格沿真实物理弧仅在视口安全区采十一点、沿相机视线零视差投影并先显后描边，宽屏与长屏第一、二关高角全部清晰连续零出屏。原生直拖输入保护不变。",
+      "url": "/shots/r90-pc-arc-aim-dots.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-2141-map1-r90-arc-polish-pc-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 197.9
     },
     {
       "id": "r90-pc-air-roll-3roles",
@@ -2727,7 +2779,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 128.4
+      "size_kb": 129.3
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -2740,7 +2792,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.5
+      "size_kb": 129.2
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -2753,7 +2805,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 122.0
+      "size_kb": 121.8
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -2766,7 +2818,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.1
+      "size_kb": 121.1
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -2779,7 +2831,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 130.3
+      "size_kb": 131.2
     },
     {
       "id": "r76-phone-first-stage",
