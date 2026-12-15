@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 320,
+    "screenshots_and_sheets": 332,
     "videos": 60,
-    "screenshots_total_kb": 68761.7,
+    "screenshots_total_kb": 70854.1,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -76,6 +76,58 @@
       "width": 673,
       "height": 464,
       "size_kb": 31.1
+    },
+    {
+      "id": "r90-pc-teambgm-mode-flow",
+      "milestone": "R90",
+      "build": "07aff56d3",
+      "kind": "screenshot-sheet",
+      "title": "按模式单通道配乐路由九格板",
+      "caption": "电脑逐帧：大厅与单人合作保十四号曲，正式攻防切十九号曲并续播，静音停、解除恢复与换边全链路共十三项对账。",
+      "url": "/shots/r90-pc-teambgm-mode-flow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0640-map1-r90-07aff56d1-team-bgm-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 264.9
+    },
+    {
+      "id": "r90-pc-teambgm-restart-clear",
+      "milestone": "R90",
+      "build": "07aff56d3",
+      "kind": "comparison-sheet",
+      "title": "重开即清净落水拟声字前后对照",
+      "caption": "电脑六格前后对照：落水近景中途重开后拟声字与泳圈同帧清空，新一局首帧零残留。",
+      "url": "/shots/r90-pc-teambgm-restart-clear.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0640-map1-r90-07aff56d1-team-bgm-pc-public",
+      "width": 1480,
+      "height": 670,
+      "size_kb": 159.4
+    },
+    {
+      "id": "r90-pc-teambgm-water1",
+      "milestone": "R90",
+      "build": "07aff56d3",
+      "kind": "screenshot-sheet",
+      "title": "宽屏双落水退镜零空水面",
+      "caption": "电脑宽屏逐帧：退镜前半段蛋仔与腰间泳圈稳稳浮水挥手、零空水面帧，退至全览后沿抛物线跃回岸边。",
+      "url": "/shots/r90-pc-teambgm-water1.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0640-map1-r90-07aff56d1-team-bgm-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 229.0
+    },
+    {
+      "id": "r90-pc-teambgm-zoom",
+      "milestone": "R90",
+      "build": "07aff56d3",
+      "kind": "screenshot",
+      "title": "落水返场泳圈特写",
+      "caption": "电脑近景：珊瑚红泳圈稳套腰间、圆脸与挥手清晰可见，收起自然不遮倒计时。",
+      "url": "/shots/r90-pc-teambgm-zoom.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0640-map1-r90-07aff56d1-team-bgm-pc-public",
+      "width": 673,
+      "height": 464,
+      "size_kb": 32.2
     },
     {
       "id": "r90-pc-roll-flight-zero-spin",
@@ -182,6 +234,45 @@
       "size_kb": 73.8
     },
     {
+      "id": "r90-pc-review1-parity",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "comparison-sheet",
+      "title": "新手老手严格同态与一发兼保礼物如实标缺",
+      "caption": "电脑三组冷启同关同角色同输入逐比特一致，仅新手弹只读提示；首关一发兼保礼物无法同时达成，如实标缺并补三态经济明细。",
+      "url": "/shots/r90-pc-review1-parity.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0858-map1-r90-review1-parity-pc-public",
+      "width": 1600,
+      "height": 344,
+      "size_kb": 84.8
+    },
+    {
+      "id": "r90-pc-review1-s2-routes",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "comparison-sheet",
+      "title": "第二关高低两路正常拖拽对照",
+      "caption": "电脑两路实打至结算：低平五发被石柱挡且未引爆屋顶炸药，高抛首发越塔直击炸药清扫后排、总分反超低平，原短提示属实保留。",
+      "url": "/shots/r90-pc-review1-s2-routes.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0858-map1-r90-review1-parity-pc-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 128.6
+    },
+    {
+      "id": "r90-pc-review1-s345",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "screenshot-sheet",
+      "title": "第三至五关正常拖拽实打补齐",
+      "caption": "电脑实打：第三关两发三星真胜、第四关四发连爆结算、第五关首领破甲倒地，与既有零发界面预览严格区分。",
+      "url": "/shots/r90-pc-review1-s345.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0858-map1-r90-review1-parity-pc-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 195.1
+    },
+    {
       "id": "r90-pc-hud3-checkin",
       "milestone": "R90",
       "build": "f909ce41",
@@ -208,6 +299,71 @@
       "size_kb": 272.5
     },
     {
+      "id": "r90-pc-firstplay-lobby-picker",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "screenshot-sheet",
+      "title": "新存档入口与七日签到十二宫格",
+      "caption": "电脑十二宫格：新档开始第一关、回访继续当前关，十项存档与三视口零截断；签到奖额区分真实跨天与工具模拟。",
+      "url": "/shots/r90-pc-firstplay-lobby-picker.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0752-map1-r90-first-play-pc-public",
+      "width": 1600,
+      "height": 1342,
+      "size_kb": 327.3
+    },
+    {
+      "id": "r90-pc-firstplay-novice-hints",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "screenshot-sheet",
+      "title": "五类新手只读提示与老手零触发",
+      "caption": "电脑五格板：新手仅在未掌握前触发一次只读提示，叉心取消不计失败，触碰拉弓或重开即清；老手全程零触发且物理弹数一致。",
+      "url": "/shots/r90-pc-firstplay-novice-hints.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0752-map1-r90-first-play-pc-public",
+      "width": 1600,
+      "height": 676,
+      "size_kb": 143.3
+    },
+    {
+      "id": "r90-pc-firstplay-next-stage",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "screenshot-sheet",
+      "title": "首胜直通第二关与保礼物摔掉分支九格板",
+      "caption": "电脑九格板：首胜金色下一关按钮标注第二关关名并直入实战，保礼物突出主标题、摔掉按正常成绩过关零扣星零额外币。",
+      "url": "/shots/r90-pc-firstplay-next-stage.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0752-map1-r90-first-play-pc-public",
+      "width": 1600,
+      "height": 1010,
+      "size_kb": 261.6
+    },
+    {
+      "id": "r90-pc-firstplay-s1-vs-s2",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "comparison-sheet",
+      "title": "前两关同角同输入对照六格板",
+      "caption": "电脑六格对照：第一关与第二关同角色同输入反馈分化明显，塔型与物理零改动。",
+      "url": "/shots/r90-pc-firstplay-s1-vs-s2.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0752-map1-r90-first-play-pc-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 206.8
+    },
+    {
+      "id": "r90-pc-firstplay-hud3",
+      "milestone": "R90",
+      "build": "3345610a",
+      "kind": "screenshot-sheet",
+      "title": "宽比例三屏界面无裁切 sanity",
+      "caption": "电脑宽比例视口大厅、签到与失败结算三屏复检：文字控件完整不被裁切、不互相遮挡。",
+      "url": "/shots/r90-pc-firstplay-hud3.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-0752-map1-r90-first-play-pc-public",
+      "width": 1600,
+      "height": 290,
+      "size_kb": 66.7
+    },
+    {
       "id": "r90-pc-continue-air-roll-02e",
       "milestone": "R90",
       "build": "510060ab",
@@ -218,7 +374,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 115.0
+      "size_kb": 115.7
     },
     {
       "id": "r90-pc-continue-air-roll-high",
@@ -231,7 +387,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 112.8
+      "size_kb": 111.7
     },
     {
       "id": "r90-pc-continue-takeover",
@@ -244,7 +400,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 118.1
+      "size_kb": 118.2
     },
     {
       "id": "r90-pc-continue-camp-modals",
@@ -2337,7 +2493,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 127.5
+      "size_kb": 128.8
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -2350,7 +2506,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 127.3
+      "size_kb": 129.1
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -2363,7 +2519,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 121.2
+      "size_kb": 122.0
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -2376,7 +2532,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 127.7
+      "size_kb": 120.7
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -2389,7 +2545,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 134.8
+      "size_kb": 130.9
     },
     {
       "id": "r76-phone-first-stage",
