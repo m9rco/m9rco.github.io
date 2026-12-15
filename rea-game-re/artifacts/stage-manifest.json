@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 346,
+    "screenshots_and_sheets": 350,
     "videos": 60,
-    "screenshots_total_kb": 72914.8,
+    "screenshots_total_kb": 73326.0,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -481,6 +481,58 @@
       "size_kb": 66.7
     },
     {
+      "id": "r90-pc-feel-highlob",
+      "milestone": "R90",
+      "build": "f89d9cf4",
+      "kind": "comparison-sheet",
+      "title": "高抛镜头收边与首撞前后对照",
+      "caption": "宽屏、窄屏与长屏三类视口收紧拉远边界，平台末端不再露出空白海岸且不靠黑边遮罩；取消与侦察返回稳定回瞄准，真滚动接触前不提前判伤。",
+      "url": "/shots/r90-pc-feel-highlob.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1956-map1-r90-feel-pc-public",
+      "width": 1144,
+      "height": 1080,
+      "size_kb": 136.5
+    },
+    {
+      "id": "r90-pc-feel-water",
+      "milestone": "R90",
+      "build": "f89d9cf4",
+      "kind": "comparison-sheet",
+      "title": "落水浮圈与接管前后对照",
+      "caption": "按真实入水位置校准水花与浮圈，腰部入圈、脚在水下、短沉后单次回浮；崖边自动回退中景，连续落水不抢镜，玩家接管后彻底清场。",
+      "url": "/shots/r90-pc-feel-water.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1956-map1-r90-feel-pc-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 114.2
+    },
+    {
+      "id": "r90-pc-feel-close-x",
+      "milestone": "R90",
+      "build": "f89d9cf4",
+      "kind": "comparison-sheet",
+      "title": "六类弹窗统一几何叉号前后对照",
+      "caption": "签到、选关、工坊、集邮、衣橱与聊天面板统一居中对称叉号与热区，长屏中心、内缘、外缘、拖出取消与防连点全过；结算去掉歧义叉号且升级往返零重播。",
+      "url": "/shots/r90-pc-feel-close-x.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1956-map1-r90-feel-pc-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 40.5
+    },
+    {
+      "id": "r90-pc-feel-overlaps",
+      "milestone": "R90",
+      "build": "f89d9cf4",
+      "kind": "comparison-sheet",
+      "title": "长屏文案与三处重叠避让前后对照",
+      "caption": "签到提示去重，最长关名、未解锁与满级状态长屏不裁切；自有成就条居中避让，秘宝与倒计时、爆破字与奖励、过波提示与广播三处不再重叠。",
+      "url": "/shots/r90-pc-feel-overlaps.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-15-1956-map1-r90-feel-pc-public",
+      "width": 1144,
+      "height": 724,
+      "size_kb": 120.9
+    },
+    {
       "id": "r90-pc-continue-air-roll-02e",
       "milestone": "R90",
       "build": "510060ab",
@@ -504,7 +556,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 111.9
+      "size_kb": 112.5
     },
     {
       "id": "r90-pc-continue-takeover",
@@ -517,7 +569,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 117.3
+      "size_kb": 117.4
     },
     {
       "id": "r90-pc-continue-camp-modals",
@@ -2675,7 +2727,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 128.2
+      "size_kb": 128.4
     },
     {
       "id": "r76-hotpot-king-boss",
@@ -2688,7 +2740,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 129.2
+      "size_kb": 129.5
     },
     {
       "id": "r76-cloud-airship-boss",
@@ -2701,7 +2753,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 123.6
+      "size_kb": 122.0
     },
     {
       "id": "r76-cyber-bsod-boss",
@@ -2714,7 +2766,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 120.7
+      "size_kb": 120.1
     },
     {
       "id": "r76-dragon-clown-boss",
@@ -2727,7 +2779,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-12-1738-map1-r76-adf2aa5a-boss-minion-overhaul-dual-closure-public",
       "width": 1297,
       "height": 774,
-      "size_kb": 130.2
+      "size_kb": 130.3
     },
     {
       "id": "r76-phone-first-stage",
