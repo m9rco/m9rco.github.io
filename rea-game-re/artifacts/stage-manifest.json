@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 363,
+    "screenshots_and_sheets": 369,
     "videos": 60,
-    "screenshots_total_kb": 74701.7,
+    "screenshots_total_kb": 75578.4,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -440,6 +440,84 @@
       "width": 1144,
       "height": 1080,
       "size_kb": 209.3
+    },
+    {
+      "id": "r90-pc-feel-s1-hi74",
+      "milestone": "R90",
+      "build": "89a32eb7",
+      "kind": "comparison-sheet",
+      "title": "首关长屏高抛前后对照",
+      "caption": "去掉飞行描边后露出立体球明暗，首撞镜头由远景推近、球径增大约三成，末段屏内下坠速度约两点三五倍，物理轨迹与得分一致。",
+      "url": "/shots/r90-pc-feel-s1-hi74.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-1200-map1-r90-pc-feel-public",
+      "width": 1600,
+      "height": 610,
+      "size_kb": 131.5
+    },
+    {
+      "id": "r90-pc-feel-s4-hi74",
+      "milestone": "R90",
+      "build": "89a32eb7",
+      "kind": "comparison-sheet",
+      "title": "第四关长屏高抛前后对照",
+      "caption": "触前下坠速度约三点三一倍，首撞镜头距离由三十六点八米缩到二十八点三米；该组力有真实鼠标一像素量化差异，落点仍为同一塔块。",
+      "url": "/shots/r90-pc-feel-s4-hi74.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-1200-map1-r90-pc-feel-public",
+      "width": 1600,
+      "height": 610,
+      "size_kb": 126.9
+    },
+    {
+      "id": "r90-pc-feel-s1-low21",
+      "milestone": "R90",
+      "build": "89a32eb7",
+      "kind": "comparison-sheet",
+      "title": "首关长屏中低射前后对照",
+      "caption": "触前急刹消失、下坠速度约两点零九倍，近景首撞撞碎木梁；末段重力保留率提高，碰撞物理与补弹不变。",
+      "url": "/shots/r90-pc-feel-s1-low21.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-1200-map1-r90-pc-feel-public",
+      "width": 1600,
+      "height": 610,
+      "size_kb": 148.6
+    },
+    {
+      "id": "r90-pc-feel-s1-narrow",
+      "milestone": "R90",
+      "build": "89a32eb7",
+      "kind": "comparison-sheet",
+      "title": "首关窄屏高抛前后对照",
+      "caption": "窄屏高抛首撞时球径增至四十像素量级且零空岸；切换单帧仍有小幅波动，未伪称完全消除。",
+      "url": "/shots/r90-pc-feel-s1-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-1200-map1-r90-pc-feel-public",
+      "width": 1600,
+      "height": 734,
+      "size_kb": 150.8
+    },
+    {
+      "id": "r90-mi-follow-cleanup",
+      "milestone": "R90",
+      "build": "ed66cb01",
+      "kind": "comparison-sheet",
+      "title": "持续失败清理与描边登记前后对照",
+      "caption": "合成压力下清理前尝试次数由平方增长降为线性并降约二十四倍，结算与退出后三张表清零；第二关描边只登记真实成功目标，不再虚报或误清。",
+      "url": "/shots/r90-mi-follow-cleanup.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-1200-map1-r90-mi-follow-public",
+      "width": 1600,
+      "height": 1034,
+      "size_kb": 147.5
+    },
+    {
+      "id": "r90-mi-follow-settle",
+      "milestone": "R90",
+      "build": "ed66cb01",
+      "kind": "sequence-sheet",
+      "title": "下坠首撞到交棒站稳连续帧",
+      "caption": "三视口下坠首撞、交棒、起身与站稳逐帧对照，球心补拟合后维持原参数；十一组姿态读回一致，未改物理与计分。",
+      "url": "/shots/r90-mi-follow-settle.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-1200-map1-r90-mi-follow-public",
+      "width": 1600,
+      "height": 522,
+      "size_kb": 171.4
     },
     {
       "id": "r90-pc-hud3-checkin",
