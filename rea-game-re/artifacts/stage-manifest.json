@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-15-0505-map1-r90-8d0d63e1-water-ring-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 358,
+    "screenshots_and_sheets": 363,
     "videos": 60,
-    "screenshots_total_kb": 74219.7,
+    "screenshots_total_kb": 74701.7,
     "videos_total_mb": 215.1
   },
   "screenshots": [
@@ -595,7 +595,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 114.7
+      "size_kb": 116.0
     },
     {
       "id": "r90-pc-continue-air-roll-high",
@@ -608,7 +608,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 112.7
+      "size_kb": 113.5
     },
     {
       "id": "r90-pc-continue-takeover",
@@ -621,7 +621,7 @@
       "evidence_url": "/src/project/week/evidence/2026-12-15-0349-map1-r90-510060ab-continue-pc-public",
       "width": 1164,
       "height": 562,
-      "size_kb": 118.0
+      "size_kb": 117.6
     },
     {
       "id": "r90-pc-continue-camp-modals",
@@ -661,6 +661,71 @@
       "width": 1600,
       "height": 290,
       "size_kb": 65.8
+    },
+    {
+      "id": "r90-pc-center-roll-face-strip",
+      "milestone": "R90",
+      "build": "c66c129bd",
+      "kind": "sequence-sheet",
+      "title": "窄屏侧滚脸面连续帧四倍放大",
+      "caption": "同角色同参数连续帧：原版与球心版脸始终朝镜头画圈，斜轴版中段脸转到远侧只剩黄色背面，近远侧显隐成立。",
+      "url": "/shots/r90-pc-center-roll-face-strip.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0910-map1-r90-center-roll-pc-public",
+      "width": 1600,
+      "height": 434,
+      "size_kb": 43.7
+    },
+    {
+      "id": "r90-pc-center-roll-wide-flight",
+      "milestone": "R90",
+      "build": "c66c129bd",
+      "kind": "screenshot",
+      "title": "宽屏飞行立体侧滚常速原尺寸帧",
+      "caption": "宽屏高抛飞行中的侧滚节奏实拍；球在画面中较小，主要用于核对翻滚方向与转速没有改变。",
+      "url": "/shots/r90-pc-center-roll-wide-flight.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0910-map1-r90-center-roll-pc-public",
+      "width": 1600,
+      "height": 414,
+      "size_kb": 60.7
+    },
+    {
+      "id": "r90-pc-center-roll-wide-land",
+      "milestone": "R90",
+      "build": "c66c129bd",
+      "kind": "comparison-sheet",
+      "title": "宽屏首撞、落地与站稳近景",
+      "caption": "同塔同参三模式首撞均为同一木塔块，碎块、得分与余弹一致；撞击后滚动展肢站稳，肉眼未见悬空或瞬移。",
+      "url": "/shots/r90-pc-center-roll-wide-land.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0910-map1-r90-center-roll-pc-public",
+      "width": 1600,
+      "height": 560,
+      "size_kb": 136.5
+    },
+    {
+      "id": "r90-pc-center-roll-long-land",
+      "milestone": "R90",
+      "build": "c66c129bd",
+      "kind": "comparison-sheet",
+      "title": "长屏首撞、落地与站稳近景",
+      "caption": "长屏三档画幅对照中的撞击落地站稳片段；球心可见偏差收敛到测量精度内，接力换槽与解耦收尾未见跳位。",
+      "url": "/shots/r90-pc-center-roll-long-land.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0910-map1-r90-center-roll-pc-public",
+      "width": 1600,
+      "height": 506,
+      "size_kb": 139.5
+    },
+    {
+      "id": "r90-pc-center-roll-low-shot",
+      "milestone": "R90",
+      "build": "c66c129bd",
+      "kind": "comparison-sheet",
+      "title": "低平射飞行与首撞对照",
+      "caption": "低平射样本较短，仅作参考；同参高抛三模式物理哈希逐位一致，低射后段连锁分叉按冷启动相位问题如实保留。",
+      "url": "/shots/r90-pc-center-roll-low-shot.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-16-0910-map1-r90-center-roll-pc-public",
+      "width": 1600,
+      "height": 250,
+      "size_kb": 99.9
     },
     {
       "id": "r90-pc-camp-unattended",
