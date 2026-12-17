@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#70d5ff">
+<link rel="icon" href="01-workshop/01-cover.jpg">
+<title>弹弓大拆家 · 小黄看房与工坊物料</title>
+<style>
+:root{--ink:#123958;--blue:#11608f;--gold:#ffda44;--sky:#74d4ff;--line:#bddfee;--paper:#f5fcff}
+*{box-sizing:border-box}html{scroll-padding:20px}
+body{margin:0;color:var(--ink);background:linear-gradient(#67cdff,#acf0ff 565px,#e8f8ff 1000px,#e3f7ff 85%,#b6eaff);font:16px/1.6 ui-rounded,"PingFang SC","Microsoft YaHei",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+[hidden]{display:none!important}svg{display:block}main,header,footer{width:min(92vw,1110px);margin:auto;position:relative}
+a,button{cursor:pointer;font:inherit;text-decoration:none;color:inherit;touch-action:manipulation}button{background:none;border:none;padding:0}
+h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3,h4,strong,b{font-weight:900}figure{min-width:0}a:focus-visible,button:focus-visible{outline:4px solid #ea6604;outline-offset:4px}
+.sky{overflow:hidden;position:absolute;inset:0 0 auto;height:1100px;pointer-events:none}.cloud{position:absolute;filter:drop-shadow(0 7px #caeeff)}.cloud:nth-child(1){top:110px;left:-7%;width:28%}.cloud:nth-child(2){top:31%;right:-5%;width:25%}.cloud:nth-child(3){top:63%;left:1%;width:15%}.cloud:nth-child(4){top:3px;left:28%;width:10%;opacity:.46}.spark{position:absolute;width:40px;height:40px;top:22%;right:3%}.spark:nth-of-type(6){top:49%;left:4%;transform:rotate(14deg) scale(.75)}
+header,nav,footer,.line,.brand,.tools,.copy,.file,figcaption,.chip,.row,.play,.zip,.badges{display:flex;align-items:center}
+header,footer,.line,.row,figcaption{justify-content:space-between;gap:12px}
+header{padding:23px 0 19px}nav{font-size:15px;gap:25px;font-weight:800}.brand{gap:10px;font-weight:900;font-size:19px;line-height:1.2}.brand span{font-size:13px;letter-spacing:.04em;background:#ffffffab;border-radius:15px;padding:6px 10px}
+nav a:hover,footer a:hover,.file:hover{color:#0674ae;text-decoration:underline;text-underline-offset:4px}
+.zip{background:var(--gold);gap:9px;padding:9px 20px;font-weight:900;font-size:16px;line-height:1.4;border:2.5px solid var(--ink);border-radius:30px;box-shadow:0 4px 0 var(--ink),inset 0 3px #fff5af;transition:transform .15s}
+.zip:hover{transform:translateY(-2px);background:#ffea84}.ico{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.hero{background:white;border:3px solid var(--ink);border-radius:32px;box-shadow:0 6px var(--ink);overflow:hidden;margin-bottom:43px}
+.zoom{display:block;cursor:zoom-in;position:relative;width:100%;background:#d4eeff;overflow:hidden;border-radius:15px;isolation:isolate}
+.zoom img,.stage img{width:100%;height:auto;display:block}.zoom:after{position:absolute;right:12px;bottom:12px;content:'⤢';font:23px/32px system-ui;color:white;background:#133350bb;width:32px;border-radius:12px;opacity:0}
+.zoom:hover:after,.zoom:focus-visible:after{opacity:1}
+.hero .zoom{border-radius:0;border-bottom:3px solid var(--ink)}
+.hero img{aspect-ratio:12/5;object-fit:cover}
+.line{padding:19px 24px;flex-wrap:wrap}.line p{font-weight:750;font-size:clamp(16px,1.4vw,18px);flex:1;min-width:min(400px,100%)}
+.tools{flex-wrap:wrap;gap:10px}.copy,.file,.chip{flex-shrink:0;gap:6px;white-space:nowrap;font-size:14px;font-weight:800;justify-content:center;line-height:1.25}
+.copy{background:#dff3ff;border-radius:18px;padding:8px 13px;color:var(--ink);border:1px solid #acdbf5}.copy:hover{background:#ffeb91;border-color:#e9b938}.file{padding:6px 0;color:var(--blue)}
+h2{display:flex;align-items:center;gap:13px;color:white;font-size:clamp(25px,3vw,34px);line-height:1.25;letter-spacing:.015em;-webkit-text-stroke:5px var(--ink);paint-order:stroke fill;text-shadow:0 4px 0 var(--ink);margin:0 0 21px 4px}
+h2:before{content:attr(data-n);color:var(--ink);text-shadow:none;-webkit-text-stroke:0;display:grid;place-items:center;border:2px solid var(--ink);background:var(--gold);border-radius:13px;font:900 19px/1 ui-rounded,system-ui;width:42px;height:36px;transform:rotate(-6deg);box-shadow:0 3px 0 var(--ink)}
+section{margin-bottom:40px}h3{font-size:22px;line-height:1.32;letter-spacing:-.02em}h4{font-size:17px}small,.muted{font-size:13px;line-height:1.55;font-weight:550;color:#406279}
+.grid{display:grid;gap:22px}.feature{display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:center;background:#fff;border:2px solid var(--ink);border-radius:24px;box-shadow:0 5px #9ccde0;padding:18px}
+.stage{position:relative;overflow:hidden;border-radius:15px;background:#10395b;aspect-ratio:16/9}.stage video,.stage .play{position:absolute;inset:0;display:block;width:100%;height:100%;background:#0b324e;object-fit:contain}
+.stage img{height:100%;object-fit:cover}.stage .play:focus-visible{outline-offset:-5px}.hero .zoom:focus-visible{outline-offset:-5px}
+.play span{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);height:64px;width:64px;border:3px solid var(--ink);border-radius:100%;background:var(--gold);box-shadow:0 4px 0 var(--ink),inset 0 4px #fffbb9;display:grid;place-items:center;transition:transform .18s}
+.play span:after{content:'';margin-left:5px;border:solid transparent;border-width:13px 0 13px 21px;border-left-color:var(--ink)}
+.story .play span{top:73%;left:50%;height:clamp(42px,4vw,55px);width:clamp(42px,4vw,55px)}
+.play:hover span{transform:translate(-50%,-50%) scale(1.08)}
+figcaption{font-size:14px;font-weight:800;margin:7px 1px 0}
+.chip{display:inline-flex;background:#fff1a7;color:#67410b;padding:5px 10px;font-size:13px;border-radius:11px}
+.game .row{margin:12px 0}.text{white-space:pre-wrap;font-size:15px;color:#294d65;overflow-wrap:anywhere;line-height:1.72}
+.text+.copy{margin-top:14px}.game{padding:7px 10px 7px 0}
+.story{grid-template-columns:32% 1fr;align-items:start;gap:30px;padding:22px}.story .stage{aspect-ratio:9/16}
+.channel{display:grid;grid-template-columns:1fr 20%;gap:19px}.channel h4{display:flex;align-items:center;gap:7px}
+.channel .row,.pin .row{margin-bottom:9px;flex-wrap:wrap;gap:9px}
+.channel+.channel,.pin{padding-top:18px;margin-top:18px;border-top:2px dashed var(--line)}
+.channel figcaption{justify-content:center;margin-top:2px}.socialTitle{font-size:17px;line-height:1.5;font-weight:850;margin-bottom:8px}
+.channel h4:before{content:'';display:block;background:#142c42;width:11px;height:11px;border-radius:50%;box-shadow:-2px 1px #16d8db,2px -1px #ff4e79}
+.channel+.channel h4:before{box-shadow:none;background:#ff3a54}
+.pin p{font-weight:650}
+.gallery{grid-template-columns:2fr 3fr 3fr 3fr;gap:15px;align-items:start}
+.gallery .zoom,.poster .zoom,.channel .zoom{border:2px solid var(--ink);box-shadow:0 4px #ffffff}
+.gallery figcaption{padding:0 3px}.gallery b{white-space:nowrap}.gallery a{font-size:13px}
+.extras{grid-template-columns:1.16fr 2.7fr;gap:24px}.poster{grid-row:span 2}
+.wideart .zoom{border:2px solid var(--ink);box-shadow:0 4px white}
+.audio{grid-template-columns:1fr 1fr;gap:18px}
+audio{display:block;height:42px;width:100%;margin-top:7px}
+.tracks{background:#fff;padding:17px 20px;border-radius:20px;border:2px solid var(--ink)}
+.tracks small{display:block;margin-top:11px}
+footer{padding:18px 0 34px;border-top:2px dashed #82b9d1;font-weight:750;font-size:14px}
+dialog{padding:13px;border-radius:19px;max-width:95vw;max-height:95vh;border:2px solid var(--ink);color:var(--ink)}dialog::backdrop{background:#07293ede}
+dialog img{display:block;object-fit:contain;max-width:calc(95vw - 32px);max-height:76vh;border-radius:10px}dialog .row{margin-top:10px}
+.note{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:10;padding:11px 22px;background:var(--ink);color:white;font-weight:700;font-size:14px;border-radius:29px;opacity:0;transition:opacity .18s;pointer-events:none;max-width:92vw;white-space:nowrap}.note.show{opacity:1}
+@media(max-width:990px){.feature{gap:16px;padding:15px}.game{padding:0}.text{font-size:14px}.audio .row{flex-wrap:wrap;gap:0}.extras{grid-template-columns:1fr 2.3fr}.gallery{gap:10px}.gallery b,.gallery .file{font-size:13px}.gallery figcaption{gap:1px}.line{padding:16px}.brand span{display:none}.copy{padding:7px 11px}.story{grid-template-columns:33% 1fr}.channel{gap:11px;grid-template-columns:1fr 23%}.channel .file{font-size:13px}.channel .zoom{border-radius:12px}.feature:first-of-type{align-items:start}}
+@media(max-width:760px){header{flex-wrap:wrap;padding:15px 0 12px}nav{order:3;width:100%;gap:10px;justify-content:space-evenly;font-size:14px;margin-top:3px}.feature,.extras,.audio{grid-template-columns:1fr}.hero{border-radius:21px;margin-bottom:34px}.line{padding:16px}.gallery{grid-template-columns:1fr 1fr;gap:16px}.gallery figure:nth-child(1){grid-column:span 2;width:58%;justify-self:center}.gallery figure:nth-child(4){grid-column:span 2;width:78%;justify-self:center}.story>figure,.poster{max-width:300px;width:100%;margin:auto}.brand{font-size:16px;gap:6px}.brand svg{width:33px;height:33px}.zip{padding:7px 13px;font-size:14px;gap:5px}.story{padding:14px}.story .file{font-size:13px}.channel{grid-template-columns:1fr 25%}.channel figcaption{padding:0}.channel .ico{width:14px}.extras{gap:16px}.wideart{grid-row:1}.poster{grid-row:2}.game h3{font-size:19px}.play span{width:52px;height:52px}.play span:after{border-width:10px 0 10px 16px}h2{font-size:25px;gap:11px;margin-bottom:17px}h2:before{width:36px;height:32px;font-size:16px}section{margin-bottom:32px}.feature{border-radius:20px}.sky{height:750px}.cloud:nth-child(1){width:48%;top:10%}.cloud:nth-child(4){display:none}.gallery figcaption{padding:0}.tracks{padding:13px}footer{font-size:12px}}
+@media(max-width:570px){.hero img{aspect-ratio:1}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:13px}.gallery figure:nth-child(1){width:68%}.gallery figure:nth-child(4){width:100%}.channel .file{font-size:12px;gap:2px}.hero .tools{gap:7px}.copy{font-size:13px}.game .row{flex-wrap:wrap}.line p{font-size:15px}.brand.off span{display:block}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="cloud" viewBox="0 0 300 111"><path fill="#fff" d="M35 105C-8 105-5 53 28 48Q42 46 56 50C66 10 99-7 139 9Q167 17 173 47C204 24 242 34 246 63C293 52 309 103 270 105Z"/></symbol>
+<symbol id="spark" viewBox="0 0 45 45"><path fill="#ffda44" stroke="#fff" stroke-width="3" d="M22 2q2 18 20 20-18 2-20 20Q20 24 2 22 20 20 22 2Z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/></symbol>
+</defs></svg>
+<div class="sky" aria-hidden="true"><svg class="cloud" viewBox="0 0 300 111"><use href="#cloud"/></svg><svg class="cloud" viewBox="0 0 300 111"><use href="#cloud"/></svg><svg class="cloud" viewBox="0 0 300 111"><use href="#cloud"/></svg><svg class="cloud" viewBox="0 0 300 111"><use href="#cloud"/></svg><svg class="spark"><use href="#spark"/></svg><svg class="spark"><use href="#spark"/></svg></div>
+<header>
+<h1 class="brand"><svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><path fill="#ffda44" stroke="#123958" stroke-width="2.8" d="M24 3q7 0 13 9C48 29 45 44 24 44S0 29 11 12Q17 3 24 3Z"/><path d="M12 17q3-6 9-8" stroke="white" stroke-width="4" stroke-linecap="round" fill="none"/><path d="M14 24v3m19-3v3M21 28q3 3 6 0" stroke="#123958" stroke-width="3.3" stroke-linecap="round" fill="none"/><path d="M9 30h6m18 0h6" stroke="#ff9369" stroke-width="3.4" stroke-linecap="round"/></svg><span id="name" style="display:contents;font-size:inherit;letter-spacing:inherit">弹弓大拆家</span><span>工坊物料 · 03</span></h1>
+<nav aria-label="物料导航"><a href="#game">玩法片</a><a href="#story">小黄看房</a><a href="#gallery">工坊四图</a><a href="#art">海报与音轨</a></nav>
+<a href="./slingshot-v3.zip" download class="zip" hidden><svg class="ico" aria-hidden="true"><use href="#arrow"/></svg>整包下载</a>
+</header>
+<main>
+<section class="hero">
+<button class="zoom"><picture><source media="(max-width:570px)" srcset="01-workshop/01-cover.jpg"><img loading="lazy" decoding="async" src="04-art/06-banner.jpg" alt="弹弓大拆家"></picture></button>
+<div class="line"><p id="desc">把小黄弹出去！低射拆墙，高抛掀顶，手一滑就去游泳。单人也能闯15关！</p><div class="tools"><button class="copy" data-id="name">复制名称</button><button class="copy" data-id="desc">复制简介</button></div></div>
+</section>
+<section id="game"><h2 data-n="01">工坊实机试玩</h2>
+<div class="feature">
+<figure>
+<div class="stage"><video preload="none" playsinline controls hidden data-src="02-video/slingshot-12s.mp4" aria-label="横版实机玩法片"></video><button class="play" aria-label="播放横版实机玩法片"><img loading="lazy" decoding="async" src="01-workshop/03-impact.jpg" alt=""><span></span></button></div>
+<figcaption><small>横版　·　16∶9</small><a class="file" href="02-video/slingshot-12s.mp4" download>横版原片</a></figcaption>
+</figure>
+<div class="game"><div class="chip">实机混剪</div><div class="row"><h3 id="title">这一发，包拆吗？</h3><button class="copy" data-id="title">复制标题</button></div>
+<p class="text" id="post">队友让我瞄准墙脚。
+第一发，救生圈弹出来了。
+第二发，整块屋顶飞了。
+他现在只让我负责瞄准。
+
+#弹弓大拆家 #蛋仔派对 #蛋仔乐园
+红枫、雪山王两关实机混剪，声音为后期拟音。</p><button class="copy" data-id="post">复制配文</button></div>
+</div>
+</section>
+<section id="story"><h2 data-n="02">小黄看房</h2>
+<div class="feature story">
+<figure><div class="stage"><video playsinline controls hidden preload="none" data-src="03-social/sea-view.mp4" aria-label="小黄看房竖版短剧"></video><button class="play" aria-label="播放小黄看房"><img loading="lazy" decoding="async" src="03-social/douyin.jpg" alt=""><span></span></button></div>
+<figcaption><small>竖版　·　9∶16</small><a class="file" download href="03-social/sea-view.mp4">竖版原片</a></figcaption>
+<p class="muted">虚构剧情，实机画面配 AI 对白。</p></figure>
+<div><article class="channel"><div><div class="row"><h4>抖音</h4><button class="copy" data-id="dy">复制配文</button></div>
+<p class="text" id="dy">月租八百，出门就是海。我出门了，门呢？
+
+#小黄看房 #弹弓大拆家 #蛋仔派对 #蛋仔乐园
+游戏实录剪辑，剧情虚构，AI 配音。</p></div><figure><button class="zoom"><img loading="lazy" decoding="async" src="03-social/douyin.jpg" alt="抖音封面"></button><figcaption><a class="file" href="03-social/douyin.jpg" download>抖音封面</a></figcaption></figure></article>
+<article class="channel"><div><div class="row"><h4>小红书</h4><button class="copy" data-id="xt">复制标题</button></div>
+<p class="socialTitle" id="xt">月租八百的海景房，得等退潮才能看</p><p class="text" id="xp">中介说出门就是海。
+我是到了海里，才想起来没见过门。
+
+我说换一套，最好采光好点。
+他又把我往弹弓上放。
+这次我学聪明了，提前问他，屋顶算谁的？
+
+#小黄看房 #弹弓大拆家 #蛋仔派对 #蛋仔乐园
+《弹弓大拆家》多局试玩剪辑。看房是编的，落水是真的。AI 配音。</p><button class="copy" data-id="xp">复制正文</button></div>
+<figure><button class="zoom"><img loading="lazy" decoding="async" src="03-social/xhs.jpg" alt="小红书封面"></button><figcaption><a class="file" href="03-social/xhs.jpg" download>小红书封面</a></figcaption></figure></article>
+<div class="pin"><div class="row"><h4>置顶评论</h4><button class="copy" data-id="pin">复制评论</button></div><p class="text" id="pin">第三套要南北通透的，怎么说才能保住两面墙？</p></div></div>
+</div></section>
+<section id="gallery"><h2 data-n="03">工坊四图</h2>
+<div class="grid gallery">
+<figure><button class="zoom"><img loading="lazy" decoding="async" src="01-workshop/01-cover.jpg" alt="方形封面"></button><figcaption><b>01　主封面</b><a class="file" href="01-workshop/01-cover.jpg" download>原图</a></figcaption></figure>
+<figure><button class="zoom"><img loading="lazy" decoding="async" src="01-workshop/02-flight.jpg" alt="工坊配图二"></button><figcaption><b>02　轮播图</b><a class="file" href="01-workshop/02-flight.jpg" download>原图</a></figcaption></figure>
+<figure><button class="zoom"><img loading="lazy" decoding="async" src="01-workshop/03-impact.jpg" alt="工坊配图三"></button><figcaption><b>03　轮播图</b><a class="file" href="01-workshop/03-impact.jpg" download>原图</a></figcaption></figure>
+<figure><button class="zoom"><img loading="lazy" decoding="async" src="01-workshop/04-team.jpg" alt="工坊配图四"></button><figcaption><b>04　轮播图</b><a class="file" href="01-workshop/04-team.jpg" download>原图</a></figcaption></figure>
+</div></section>
+<section id="art"><h2 data-n="04">海报与音轨</h2>
+<div class="grid extras">
+<figure class="poster"><button class="zoom"><img loading="lazy" decoding="async" src="04-art/07-portrait.jpg" alt="竖版海报"></button><figcaption><b>竖版海报</b><a class="file" href="04-art/07-portrait.jpg" download>原图</a></figcaption></figure>
+<figure class="wideart"><button class="zoom"><img loading="lazy" decoding="async" src="04-art/06-banner.jpg" alt="宣传横幅"></button><figcaption><b>宣传横幅</b><a class="file" href="04-art/06-banner.jpg" download>原图</a></figcaption></figure>
+<div class="tracks"><div class="grid audio">
+<div><div class="row"><b>玩法拟音</b><a class="file" href="06-audio/gameplay-foley.m4a" download>M4A</a></div><audio preload="none" controls src="06-audio/gameplay-foley.m4a" aria-label="横版拟音"></audio></div>
+<div><div class="row"><b>对白与音效</b><a class="file" href="06-audio/sea-view-dialogue-fx.m4a" download>M4A</a></div><audio preload="none" controls src="06-audio/sea-view-dialogue-fx.m4a" aria-label="竖版对白及音效"></audio></div>
+</div><small>两支短片均已带声音，音轨可单独试听。</small></div>
+</div></section>
+</main>
+<footer><span>弹弓大拆家　·　工坊物料 03</span><a href="#top">返回顶部 ↑</a></footer>
+<div class="note" role="status" aria-live="polite"></div>
+<dialog><img loading="lazy" decoding="async" src="01-workshop/01-cover.jpg" alt=""><div class="row"><small></small><a class="file" download>原图</a><button class="copy" id="close">关闭</button></div></dialog>
+<script>
+const $=(s,r=document)=>r.querySelector(s),all=(s,r=document)=>[...r.querySelectorAll(s)]
+const offline=location.protocol==='file:'
+$('.zip').hidden=offline
+if(offline)for(const a of all('.file')){a.target='_blank';a.rel='noopener'}
+for(const a of all('.file,[data-id]')){
+ a.insertAdjacentHTML('afterbegin','<svg class="ico" aria-hidden="true"><use/></svg>')
+ $('use',a).setAttribute('href',a.dataset.id?'#copy':'#arrow')
+}
+let timer
+function note(s){const m=$('.note');m.textContent=s;m.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>m.classList.remove('show'),2000)}
+for(const btn of all('[data-id]'))btn.onclick=async()=>{
+ const el=document.getElementById(btn.dataset.id)
+ try{await navigator.clipboard.writeText(el.textContent)}catch{
+  const range=document.createRange(),sel=window.getSelection();range.selectNodeContents(el);sel.removeAllRanges();sel.addRange(range)
+  let ok=false;try{ok=document.execCommand('copy')}catch{}
+  if(!ok){note('已选中文字，请手动复制');return}
+  sel.removeAllRanges()
+ }
+ note(btn.textContent.slice(2)+'已复制')
+}
+const dialog=$('dialog'),pic=$('img',dialog)
+for(const btn of all('.zoom')){
+ const im=$('img',btn)
+ btn.setAttribute('aria-label','查看'+im.alt)
+ btn.onclick=()=>{const src=im.currentSrc||im.src;pic.src=src;pic.alt=im.alt;$('small',dialog).textContent=im.naturalWidth+' × '+im.naturalHeight;$('a',dialog).href=src;dialog.showModal()}
+}
+$('#close').onclick=()=>dialog.close()
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()}
+const media=all('audio,video')
+for(const m of media)m.addEventListener('play',()=>media.forEach(o=>{if(o!==m)o.pause()}))
+for(const btn of all('.play'))btn.onclick=async()=>{
+ const video=$('video',btn.parentElement)
+ video.src=video.dataset.src;btn.hidden=true;video.hidden=false
+ try{await video.play()}catch(e){if(!video.paused||e.name==='AbortError')return;btn.hidden=false;video.hidden=true;note('请点原片查看')}
+}
+</script>
+</body></html>
