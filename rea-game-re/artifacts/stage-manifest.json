@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-17-0411-map1-r95-wave-hud-s15-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 411,
+    "screenshots_and_sheets": 420,
     "videos": 63,
-    "screenshots_total_kb": 80595.0,
+    "screenshots_total_kb": 81993.9,
     "videos_total_mb": 217.16
   },
   "screenshots": [
@@ -494,6 +494,71 @@
       "size_kb": 146.1
     },
     {
+      "id": "r94-impact-s1-long",
+      "milestone": "R94",
+      "build": "88accda7",
+      "kind": "sequence-sheet",
+      "title": "长屏第一关高抛首撞同框帧条",
+      "caption": "过顶下行提前跟落点，球体与碰撞点同框后再推近，落点与首撞全程居中零出底边。",
+      "url": "/shots/r94-impact-s1-long.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0628-map1-r94-impact-frame-s15-pc-public",
+      "width": 1428,
+      "height": 668,
+      "size_kb": 116.9
+    },
+    {
+      "id": "r94-impact-s4-narrow",
+      "milestone": "R94",
+      "build": "88accda7",
+      "kind": "sequence-sheet",
+      "title": "窄屏第四关高抛首撞同框帧条",
+      "caption": "窄画幅下高抛落点与首撞点仍在安全视口内，普通低射物理逐位不变。",
+      "url": "/shots/r94-impact-s4-narrow.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0628-map1-r94-impact-frame-s15-pc-public",
+      "width": 1428,
+      "height": 668,
+      "size_kb": 141.5
+    },
+    {
+      "id": "r94-splash-stagger",
+      "milestone": "R94",
+      "build": "88accda7",
+      "kind": "sequence-sheet",
+      "title": "第十五关破甲播报与落水提示错峰连帧",
+      "caption": "王房破甲播报与入水提示前后错开，连续帧中不再出现文字重叠。",
+      "url": "/shots/r94-splash-stagger.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0628-map1-r94-impact-frame-s15-pc-public",
+      "width": 1428,
+      "height": 668,
+      "size_kb": 154.1
+    },
+    {
+      "id": "r94-reef-free-ring",
+      "milestone": "R94",
+      "build": "88accda7",
+      "kind": "sequence-sheet",
+      "title": "落水泳圈避开双礁实拍",
+      "caption": "泳圈锚定瀑布前开阔水面，左右礁石与浮木退居两侧，入水近景无穿礁。",
+      "url": "/shots/r94-reef-free-ring.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0628-map1-r94-impact-frame-s15-pc-public",
+      "width": 1428,
+      "height": 668,
+      "size_kb": 145.0
+    },
+    {
+      "id": "r94-s15-true-switch",
+      "milestone": "R94",
+      "build": "88accda7",
+      "kind": "sequence-sheet",
+      "title": "第十五关内殿实点切牌与错峰连帧",
+      "caption": "真实点按切牌跳过零伤害发，第二波切牌到第三波落水提示连帧零字叠。",
+      "url": "/shots/r94-s15-true-switch.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0628-map1-r94-impact-frame-s15-pc-public",
+      "width": 1428,
+      "height": 668,
+      "size_kb": 147.5
+    },
+    {
       "id": "r95-upgrade-icon-ab",
       "milestone": "R94",
       "build": "cdf58d43",
@@ -570,6 +635,58 @@
       "width": 1297,
       "height": 774,
       "size_kb": 109.3
+    },
+    {
+      "id": "r95-audio11-audit-board",
+      "milestone": "R94",
+      "build": "c6e7e1e7",
+      "kind": "comparison-sheet",
+      "title": "十一项自定义音频过审现场核查拼板",
+      "caption": "素材库逐项详情显示审核中提示已全部解除，十一项均可正常引用并在试玩中发声。",
+      "url": "/shots/r95-audio11-audit-board.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0840-map1-r95-audio11-pc-public",
+      "width": 1600,
+      "height": 876,
+      "size_kb": 94.9
+    },
+    {
+      "id": "r95-audio11-binding-complete",
+      "milestone": "R94",
+      "build": "c6e7e1e7",
+      "kind": "screenshot",
+      "title": "官方引用渠道十一项绑定完成画面",
+      "caption": "禁用引用触发器经官方渠道逐项绑定，保存重开后数量与绑定持久不变。",
+      "url": "/shots/r95-audio11-binding-complete.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0840-map1-r95-audio11-pc-public",
+      "width": 1600,
+      "height": 704,
+      "size_kb": 131.8
+    },
+    {
+      "id": "r95-audio11-video1-board",
+      "milestone": "R94",
+      "build": "c6e7e1e7",
+      "kind": "sequence-sheet",
+      "title": "大厅静听、开局发射到回厅声画同步帧条",
+      "caption": "未改系统音量、无后期配音的连续画面，配乐衔接平稳且回厅无双响。",
+      "url": "/shots/r95-audio11-video1-board.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0840-map1-r95-audio11-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 199.9
+    },
+    {
+      "id": "r95-audio11-video2-board",
+      "milestone": "R94",
+      "build": "c6e7e1e7",
+      "kind": "sequence-sheet",
+      "title": "大厅与正式攻防切曲及静音恢复帧条",
+      "caption": "预选与大厅用十四号曲，正式攻防与换边切十九号曲；静音彻底、解除与回厅准确恢复。",
+      "url": "/shots/r95-audio11-video2-board.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0840-map1-r95-audio11-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 267.3
     },
     {
       "id": "r90-pc-water-ring-before-after",
