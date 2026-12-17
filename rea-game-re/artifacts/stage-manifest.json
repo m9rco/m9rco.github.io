@@ -10,21 +10,60 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r95-zero-card-hud-board.webp",
-    "width": 962,
-    "height": 648,
-    "alt": "清波得分、保底播报与技能槽同步四格板",
+    "url": "/shots/r95-mute-voice-repro-29s.webp",
+    "width": 1296,
+    "height": 772,
+    "alt": "静音期角色原生语音误响复现实拍帧",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-17-0411-map1-r95-wave-hud-s15-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-17-1037-map1-r95-mix-voice-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 420,
+    "screenshots_and_sheets": 423,
     "videos": 63,
-    "screenshots_total_kb": 81993.9,
+    "screenshots_total_kb": 82463.3,
     "videos_total_mb": 217.16
   },
   "screenshots": [
+    {
+      "id": "r95-mute-voice-repro-29s",
+      "milestone": "R95",
+      "build": "a3de4d1f",
+      "kind": "screenshot",
+      "title": "静音期角色原生语音误响复现实拍帧",
+      "caption": "静音状态下待机时段现场复现的蛋仔原生催促语音画面，修后该声道随静音同步关闭、全程零误响。",
+      "url": "/shots/r95-mute-voice-repro-29s.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-1037-map1-r95-mix-voice-pc-public",
+      "width": 1296,
+      "height": 772,
+      "size_kb": 143.0
+    },
+    {
+      "id": "r95-mute-voice-repro-37s",
+      "milestone": "R95",
+      "build": "a3de4d1f",
+      "kind": "screenshot",
+      "title": "静音期角色语音误响复现实拍帧（攻击倒计时）",
+      "caption": "红队进攻静音期仍响起原生角色语音的复现画面，修后同步关闭角色配音且静音前排队的延时回调一并作废。",
+      "url": "/shots/r95-mute-voice-repro-37s.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-1037-map1-r95-mix-voice-pc-public",
+      "width": 1296,
+      "height": 772,
+      "size_kb": 120.0
+    },
+    {
+      "id": "r95-audio-cold-board",
+      "milestone": "R95",
+      "build": "a3de4d1f",
+      "kind": "sequence-sheet",
+      "title": "点试玩前静音到冷启进厅、首次拉弓撞塔与回厅连续帧条",
+      "caption": "修后开局直接平稳进入大厅配乐、零短爆声；常速原声实录覆盖首次真实拖弓发射撞塔与回厅延续配乐。",
+      "url": "/shots/r95-audio-cold-board.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-17-0940-map1-r95-audio-cold-pc-public",
+      "width": 1480,
+      "height": 1000,
+      "size_kb": 206.4
+    },
     {
       "id": "r95-zero-card-hud-board",
       "milestone": "R94",
