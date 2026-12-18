@@ -10,21 +10,47 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r101-s15-all-lv1-repro-win.webp",
+    "url": "/shots/r102-codex-s15-swap-win.webp",
     "width": 1297,
     "height": 774,
-    "alt": "第十五关纯全一级校准复现画面",
+    "alt": "第十五关一波换块后的三发实胜结算",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-18-0430-map1-r101-vs-mem-fix-s15-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-18-1200-map1-r102-codex-s15-swap-mem-audio-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 487,
+    "screenshots_and_sheets": 489,
     "videos": 64,
-    "screenshots_total_kb": 89197.9,
+    "screenshots_total_kb": 89414.8,
     "videos_total_mb": 223.9
   },
   "screenshots": [
+    {
+      "id": "r102-codex-s15-swap-win",
+      "milestone": "R102",
+      "build": "1a7882a",
+      "kind": "win-panel",
+      "title": "第十五关一波换块后的三发实胜结算",
+      "caption": "全一级实拖三发通关，四千二百零五分并余一发；第二、三波与计分弹药规则保持原样。",
+      "url": "/shots/r102-codex-s15-swap-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-1200-map1-r102-codex-s15-swap-mem-audio-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 107.7
+    },
+    {
+      "id": "r102-codex-s15-swap-loss",
+      "milestone": "R102",
+      "build": "1a7882a",
+      "kind": "loss-panel",
+      "title": "第十五关一波换块后的五发失败结算",
+      "caption": "同为全一级实拖，金色目标虽被击败但五发未尽功；单局胜负不等于稳定胜率。",
+      "url": "/shots/r102-codex-s15-swap-loss.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-1200-map1-r102-codex-s15-swap-mem-audio-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 109.2
+    },
     {
       "id": "r101-s15-all-lv1-repro-win",
       "milestone": "R101",
