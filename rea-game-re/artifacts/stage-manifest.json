@@ -10,21 +10,86 @@
   "hero": {
     "milestone": "R77",
     "build": "d66dc967",
-    "url": "/shots/r102-codex-s15-swap-win.webp",
-    "width": 1297,
-    "height": 774,
-    "alt": "第十五关一波换块后的三发实胜结算",
+    "url": "/shots/r103-ui8-copy-hall.webp",
+    "width": 970,
+    "height": 724,
+    "alt": "八图文案候选的大厅画面",
     "caption": "《把星火带回家》R77 最新双端实拍 · USB 小米实测（d66dc967）",
     "summary": "首关《把星火带回家》现已演进到 R77（d66dc967）：在上一轮草稿上补入换边状态守卫和切场残留点击吸收，同版六套电脑端门禁一次性全通过、脚本零报错，云端全片提交完成并优雅释放编辑器；地图仍是内部草稿，未公开发布。",
-    "evidence_url": "/src/project/week/evidence/2026-12-18-1200-map1-r102-codex-s15-swap-mem-audio-pc-public"
+    "evidence_url": "/src/project/week/evidence/2026-12-18-2126-map1-r103-ui8-copy-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 489,
+    "screenshots_and_sheets": 494,
     "videos": 64,
-    "screenshots_total_kb": 89414.8,
+    "screenshots_total_kb": 89833.5,
     "videos_total_mb": 223.9
   },
   "screenshots": [
+    {
+      "id": "r103-ui8-copy-hall",
+      "milestone": "R103",
+      "build": "589a623a",
+      "kind": "screenshot",
+      "title": "八图文案候选的大厅画面",
+      "caption": "最终候选的大厅实拍：签到、选关进度与场景入口同屏可见，运行日志无错误或警告。",
+      "url": "/shots/r103-ui8-copy-hall.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-2126-map1-r103-ui8-copy-pc-public",
+      "width": 970,
+      "height": 724,
+      "size_kb": 106.9
+    },
+    {
+      "id": "r103-ui8-copy-picker",
+      "milestone": "R103",
+      "build": "589a623a",
+      "kind": "sequence-sheet",
+      "title": "选关与模式页的累计通关文案",
+      "caption": "章节范围改用“至”，当前挑战明确写“累计通关 5/15”；关卡网格与入口保持不变。",
+      "url": "/shots/r103-ui8-copy-picker.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-2126-map1-r103-ui8-copy-pc-public",
+      "width": 970,
+      "height": 724,
+      "size_kb": 71.6
+    },
+    {
+      "id": "r103-ui8-copy-solo",
+      "milestone": "R103",
+      "build": "589a623a",
+      "kind": "sequence-sheet",
+      "title": "单人攻防入口的模式切换提示",
+      "caption": "单人先筑堡再拉弓的提示与多人选队分开；不改变攻防规则或存档。",
+      "url": "/shots/r103-ui8-copy-solo.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-2126-map1-r103-ui8-copy-pc-public",
+      "width": 970,
+      "height": 724,
+      "size_kb": 70.8
+    },
+    {
+      "id": "r103-ui8-copy-album",
+      "milestone": "R103",
+      "build": "589a623a",
+      "kind": "sequence-sheet",
+      "title": "集邮卡册的卡片说明与分类",
+      "caption": "卡片说明增加分隔，分类带卡片总数；未收录与已装备的判定保持原样。",
+      "url": "/shots/r103-ui8-copy-album.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-2126-map1-r103-ui8-copy-pc-public",
+      "width": 970,
+      "height": 724,
+      "size_kb": 62.2
+    },
+    {
+      "id": "r103-ui8-copy-back",
+      "milestone": "R103",
+      "build": "589a623a",
+      "kind": "screenshot",
+      "title": "回厅后的界面实拍",
+      "caption": "回厅画面与大厅、选关、集邮同批取得；候选未推送未发布，第六关等真机项仍待验。",
+      "url": "/shots/r103-ui8-copy-back.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-2126-map1-r103-ui8-copy-pc-public",
+      "width": 970,
+      "height": 724,
+      "size_kb": 107.2
+    },
     {
       "id": "r102-codex-s15-swap-win",
       "milestone": "R102",
