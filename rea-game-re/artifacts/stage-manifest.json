@@ -19,9 +19,9 @@
     "evidence_url": "/src/project/week/evidence/2026-12-18-0430-map1-r101-vs-mem-fix-s15-pc-public"
   },
   "counts": {
-    "screenshots_and_sheets": 479,
+    "screenshots_and_sheets": 487,
     "videos": 64,
-    "screenshots_total_kb": 88331.7,
+    "screenshots_total_kb": 89197.9,
     "videos_total_mb": 223.9
   },
   "screenshots": [
@@ -141,6 +141,110 @@
       "width": 1600,
       "height": 570,
       "size_kb": 128.3
+    },
+    {
+      "id": "r101-qa10559-s15-repro-01",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关固定输入复现首局",
+      "caption": "严格复用既有胜局七发原输入、不扫角；五局常速无声原片均保留真实发射与技能帧。",
+      "url": "/shots/r101-qa10559-s15-repro-01.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0812-map1-r101-qa10559-mem-microprobe-es080-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 107.9
+    },
+    {
+      "id": "r101-qa10559-s15-repro-03",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关固定输入复现分叉局",
+      "caption": "宝物选择五局一致但零局复现通关；首波角度敏感与第二波加速帧落后是两处首分叉。",
+      "url": "/shots/r101-qa10559-s15-repro-03.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0812-map1-r101-qa10559-mem-microprobe-es080-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 108.2
+    },
+    {
+      "id": "r101-qa10450-s15-3wave-win",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "win-panel",
+      "title": "第十五关纯全一级三波三星结算",
+      "caption": "从头录出七发、两次返弹、末波两发的三波通关结算，四千二百二十分并余弹一发。",
+      "url": "/shots/r101-qa10450-s15-3wave-win.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0717-map1-r101-qa10450-s15-win-mem-isolation-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 107.7
+    },
+    {
+      "id": "r101-qa10450-s15-p2-direct",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关残血守卫直点画面",
+      "caption": "末波残余守卫位于无顶敞口井，直点可稳定命中；此前两发分别飞越与误入传送门。",
+      "url": "/shots/r101-qa10450-s15-p2-direct.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0717-map1-r101-qa10450-s15-win-mem-isolation-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 108.7
+    },
+    {
+      "id": "r101-qa10450-s15-meteor-helm",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关震地破盔收尾画面",
+      "caption": "保留震地技能，俯冲无视钢盔一击清掉末波残血守卫，完成纯全一级三波实胜。",
+      "url": "/shots/r101-qa10450-s15-meteor-helm.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0717-map1-r101-qa10450-s15-win-mem-isolation-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 108.9
+    },
+    {
+      "id": "r101-qa10082-s15-gold-low-turbo",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关低抛冲刺压杀首波画面",
+      "caption": "纯全一级无声实拖：低抛冲刺撞中柱屋顶压杀金猪并触发返弹，两发清空首波。",
+      "url": "/shots/r101-qa10082-s15-gold-low-turbo.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0625-map1-r101-qa10082-s15-gold-route-camera-mem-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 108.8
+    },
+    {
+      "id": "r101-qa10082-s15-best-w3",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关第三波最佳推进画面",
+      "caption": "不改规则的新路线稳定推进到第三波，仅余一只残血守卫；连续三波实胜如实留为未过。",
+      "url": "/shots/r101-qa10082-s15-best-w3.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0625-map1-r101-qa10082-s15-gold-route-camera-mem-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 108.1
+    },
+    {
+      "id": "r101-qa10082-s15-hotpot-route",
+      "milestone": "R101",
+      "build": "641e70d0",
+      "kind": "screenshot",
+      "title": "第十五关返弹抽火锅路线留证",
+      "caption": "压杀金猪返弹并必抽火锅，配合下穿摆锤清后排；全部输入为常速无声实拖。",
+      "url": "/shots/r101-qa10082-s15-hotpot-route.webp",
+      "evidence_url": "/src/project/week/evidence/2026-12-18-0625-map1-r101-qa10082-s15-gold-route-camera-mem-pc-public",
+      "width": 1297,
+      "height": 774,
+      "size_kb": 107.9
     },
     {
       "id": "r100-s15-all-lv1-clean-route",
